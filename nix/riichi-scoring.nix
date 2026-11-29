@@ -147,4 +147,15 @@
       default = "r0";
     };
   };
+  "0.7.0.1" = {
+    sha256 = "e958237b38ce266e1e83cd5125c1da4c3c232806d5349d1cce235bb4934d4397";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/riichi-scoring-0.7.0.1-r0-8b01e0e5c49d25ea2a3a1da87ebeaad34c4e7d9ab665ec8bcae12b20e1d56048.nix;
+        revNum = 0;
+        sha256 = "8b01e0e5c49d25ea2a3a1da87ebeaad34c4e7d9ab665ec8bcae12b20e1d56048";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -153,4 +153,15 @@
       default = "r0";
     };
   };
+  "0.4.0" = {
+    sha256 = "e0c89f8df02f94c3944a0c69b9e5e6f1d3733dbc0adc50dd963c543e9d78dc5c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hsjuiz-0.4.0-r0-5efed4a393a1a1649c986e41a8d37cbff9101130daecb3bdbbae8297c0fd938e.nix;
+        revNum = 0;
+        sha256 = "5efed4a393a1a1649c986e41a8d37cbff9101130daecb3bdbbae8297c0fd938e";
+      };
+      default = "r0";
+    };
+  };
 }

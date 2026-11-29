@@ -148,4 +148,15 @@
       default = "r2";
     };
   };
+  "0.1.2.2" = {
+    sha256 = "b8c96c6a3f98be75bb8142217d063e3b81331a5c5fbd8ad1734223eb5985b266";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/vector-hashtables-0.1.2.2-r0-1e740eb67503a1e58e26f411fed45811137583ccdc378c1cff985110b5cd8a8a.nix;
+        revNum = 0;
+        sha256 = "1e740eb67503a1e58e26f411fed45811137583ccdc378c1cff985110b5cd8a8a";
+      };
+      default = "r0";
+    };
+  };
 }

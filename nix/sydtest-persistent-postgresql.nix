@@ -120,4 +120,15 @@
       default = "r0";
     };
   };
+  "0.5.3.1" = {
+    sha256 = "e2989127bdfea3b19a1f235357fcf8e40482fca9b53c8bde75127d790c507c67";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-persistent-postgresql-0.5.3.1-r0-ef2434a3379752888402534fe3288e76cc0fbb1bd4fd4e0f1cfe1162052ed2d5.nix;
+        revNum = 0;
+        sha256 = "ef2434a3379752888402534fe3288e76cc0fbb1bd4fd4e0f1cfe1162052ed2d5";
+      };
+      default = "r0";
+    };
+  };
 }

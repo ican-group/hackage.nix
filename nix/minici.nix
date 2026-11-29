@@ -1,4 +1,15 @@
 {
+  "0.1.10" = {
+    sha256 = "b5404833dab8188c5034f08aac0a344ca0befaff96eb12e14777b6d6d4efb2b3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/minici-0.1.10-r0-00dbc027cb50ef4e63abd5af2427caec15e647aeca3d4b4137219bf3e3c954ce.nix;
+        revNum = 0;
+        sha256 = "00dbc027cb50ef4e63abd5af2427caec15e647aeca3d4b4137219bf3e3c954ce";
+      };
+      default = "r0";
+    };
+  };
   "0.1.2" = {
     sha256 = "35a0c6bceee810eabebd1c109d435d6942bbf4f14576c7482109bd223cf1cb10";
     revisions = {
