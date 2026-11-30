@@ -13071,6 +13071,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "parco-parsec" = import ./nix/parco-parsec.nix;
   "parcom-lib" = import ./nix/parcom-lib.nix;
   "parconc-examples" = import ./nix/parconc-examples.nix;
+  "parentheses-less" = import ./nix/parentheses-less.nix;
   "pareto" = import ./nix/pareto.nix;
   "pareto-front" = import ./nix/pareto-front.nix;
   "paripari" = import ./nix/paripari.nix;
@@ -15470,6 +15471,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "semirings" = import ./nix/semirings.nix;
   "semver" = import ./nix/semver.nix;
   "semver-range" = import ./nix/semver-range.nix;
+  "senbei" = import ./nix/senbei.nix;
   "sendfile" = import ./nix/sendfile.nix;
   "sendgrid-haskell" = import ./nix/sendgrid-haskell.nix;
   "sendgrid-v3" = import ./nix/sendgrid-v3.nix;

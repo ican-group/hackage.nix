@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.0.3" = {
+    sha256 = "faaeda25d21175ccc96289294d6838761f3e68e1e9b406c59cef2c4757442e6a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/happy-arbitrary-0.0.3-r0-963a2bf4c57bda5b2e797748f0d2a6776bab72c24b282420a1878eb469af9be2.nix;
+        revNum = 0;
+        sha256 = "963a2bf4c57bda5b2e797748f0d2a6776bab72c24b282420a1878eb469af9be2";
+      };
+      default = "r0";
+    };
+  };
 }

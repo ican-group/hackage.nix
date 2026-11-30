@@ -152,4 +152,15 @@
       default = "r0";
     };
   };
+  "0.5.1.0" = {
+    sha256 = "c6629a4c9df02599e6d1b3ba12d9b9b26184f2c09b16b4ef7cae52fb01c8d64c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/memcache-0.5.1.0-r0-2e4e48ee2bdce3cc8d4e76c5f740eb0f859516dbd6d88969c08fbe8cb20398fe.nix;
+        revNum = 0;
+        sha256 = "2e4e48ee2bdce3cc8d4e76c5f740eb0f859516dbd6d88969c08fbe8cb20398fe";
+      };
+      default = "r0";
+    };
+  };
 }

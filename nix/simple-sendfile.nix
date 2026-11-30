@@ -579,6 +579,17 @@
       default = "r0";
     };
   };
+  "0.2.34" = {
+    sha256 = "d7ffb894a23a6382806850fc370cd837a224c6c2455638d42e50e72ce018c9b3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/simple-sendfile-0.2.34-r0-8dc2e61bca02ab1522ee1bb4c482b587c5308ec6dcb9ba30f37c098d8726b2aa.nix;
+        revNum = 0;
+        sha256 = "8dc2e61bca02ab1522ee1bb4c482b587c5308ec6dcb9ba30f37c098d8726b2aa";
+      };
+      default = "r0";
+    };
+  };
   "0.2.4" = {
     sha256 = "7d5de17f701813f9b717c39a22178bd1d299ae332307651ead05abb2e6aef1b0";
     revisions = {

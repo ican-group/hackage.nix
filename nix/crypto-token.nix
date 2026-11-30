@@ -132,4 +132,15 @@
       default = "r1";
     };
   };
+  "0.2.2" = {
+    sha256 = "da393c27415aff70adc52464578026871ec845e6b8cc2370fbcb06638de068be";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypto-token-0.2.2-r0-72b95efd36e25dc1f7d19264e3f635fd5ba9cade671c06a892eb1393165a13df.nix;
+        revNum = 0;
+        sha256 = "72b95efd36e25dc1f7d19264e3f635fd5ba9cade671c06a892eb1393165a13df";
+      };
+      default = "r0";
+    };
+  };
 }

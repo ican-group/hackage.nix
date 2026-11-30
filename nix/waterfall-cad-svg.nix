@@ -153,4 +153,15 @@
       default = "r0";
     };
   };
+  "0.9.0.0" = {
+    sha256 = "03d0fe618a4a7e46b1220ca52b9bc3e81dba8efa5d6ce9bc58d111229be483ee";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/waterfall-cad-svg-0.9.0.0-r0-3d0ab6315445b5d985dfa839acb434fadde896cd8217b3de81bd0e0a9fafd3c3.nix;
+        revNum = 0;
+        sha256 = "3d0ab6315445b5d985dfa839acb434fadde896cd8217b3de81bd0e0a9fafd3c3";
+      };
+      default = "r0";
+    };
+  };
 }

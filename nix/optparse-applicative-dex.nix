@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "1.0.2" = {
+    sha256 = "cf9e507684bc491aaecde273d1d98607428cf30cd9d6051e8a63c9dd677a70b6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/optparse-applicative-dex-1.0.2-r0-84dcbb9267fbfc8ae2297cd340e655ecbee2bd9a65ae058a4c8b1c027d0ce410.nix;
+        revNum = 0;
+        sha256 = "84dcbb9267fbfc8ae2297cd340e655ecbee2bd9a65ae058a4c8b1c027d0ce410";
+      };
+      default = "r0";
+    };
+  };
 }

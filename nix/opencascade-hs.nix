@@ -296,4 +296,15 @@
       default = "r0";
     };
   };
+  "0.9.0.0" = {
+    sha256 = "6c8a4a45f5a358ec30c980840736b8f0383f3fa59be42322bace5c44f23a1093";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/opencascade-hs-0.9.0.0-r0-491a92c122d371eeb17bdfd9fb64e6d763a669a75f00e7b15be7b9e9c04ccfdd.nix;
+        revNum = 0;
+        sha256 = "491a92c122d371eeb17bdfd9fb64e6d763a669a75f00e7b15be7b9e9c04ccfdd";
+      };
+      default = "r0";
+    };
+  };
 }
