@@ -264,7 +264,12 @@
         revNum = 12;
         sha256 = "ff365447ffa1d9123acbdaac5b590185f0b287268618e10c5f5bde38851cfe2c";
       };
-      default = "r12";
+      r13 = {
+        nix = import ../hackage/bhoogle-0.1.4.4-r13-7db31ef0dbf05b03b3b89049bc80a3c4abd045942826825988c727d69f1eea3a.nix;
+        revNum = 13;
+        sha256 = "7db31ef0dbf05b03b3b89049bc80a3c4abd045942826825988c727d69f1eea3a";
+      };
+      default = "r13";
     };
   };
 }

@@ -150,4 +150,15 @@
       default = "r0";
     };
   };
+  "1.2.0.0" = {
+    sha256 = "ada1ce39f74414bd2984eaa189da3e53078d9a24b89ab99499d59153274d8051";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tricorder-types-1.2.0.0-r0-70098be86981ca9fcbf6ce47638950a9e4ebee2cd219af7747254b6b8721fe6a.nix;
+        revNum = 0;
+        sha256 = "70098be86981ca9fcbf6ce47638950a9e4ebee2cd219af7747254b6b8721fe6a";
+      };
+      default = "r0";
+    };
+  };
 }

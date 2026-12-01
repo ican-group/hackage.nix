@@ -73,7 +73,12 @@
         revNum = 0;
         sha256 = "a7cefb9957d9ef35ec248d9ec920186ad35d0c7f547cb855374ab97f5426400b";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/monoidal-functors-0.3.0.0-r1-dc09bc5b5a50a0143cf17bd26739e9a18b7d3d10ba54a3927013aa8779adb20f.nix;
+        revNum = 1;
+        sha256 = "dc09bc5b5a50a0143cf17bd26739e9a18b7d3d10ba54a3927013aa8779adb20f";
+      };
+      default = "r1";
     };
   };
 }

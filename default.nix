@@ -2564,6 +2564,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "baikai-claude" = import ./nix/baikai-claude.nix;
   "baikai-effectful" = import ./nix/baikai-effectful.nix;
   "baikai-kit" = import ./nix/baikai-kit.nix;
+  "baikai-mcp" = import ./nix/baikai-mcp.nix;
   "baikai-openai" = import ./nix/baikai-openai.nix;
   "baikai-trace-otel" = import ./nix/baikai-trace-otel.nix;
   "baikai-typesafe" = import ./nix/baikai-typesafe.nix;
@@ -9163,6 +9164,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "hsmodetweaks" = import ./nix/hsmodetweaks.nix;
   "hsmrc" = import ./nix/hsmrc.nix;
   "hsmrc-marc8" = import ./nix/hsmrc-marc8.nix;
+  "hsmt" = import ./nix/hsmt.nix;
   "hsmtpclient" = import ./nix/hsmtpclient.nix;
   "hsndfile" = import ./nix/hsndfile.nix;
   "hsndfile-storablevector" = import ./nix/hsndfile-storablevector.nix;
@@ -9372,6 +9374,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "http-download" = import ./nix/http-download.nix;
   "http-encodings" = import ./nix/http-encodings.nix;
   "http-enumerator" = import ./nix/http-enumerator.nix;
+  "http-env" = import ./nix/http-env.nix;
+  "http-env-gen" = import ./nix/http-env-gen.nix;
   "http-exchange" = import ./nix/http-exchange.nix;
   "http-exchange-instantiations" = import ./nix/http-exchange-instantiations.nix;
   "http-grammar" = import ./nix/http-grammar.nix;
@@ -9844,6 +9848,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "input-parsers" = import ./nix/input-parsers.nix;
   "inquire" = import ./nix/inquire.nix;
   "insert-ordered-containers" = import ./nix/insert-ordered-containers.nix;
+  "insert-ordered-containers-lens" = import ./nix/insert-ordered-containers-lens.nix;
+  "insert-ordered-containers-optics" = import ./nix/insert-ordered-containers-optics.nix;
   "inserts" = import ./nix/inserts.nix;
   "inspection-proxy" = import ./nix/inspection-proxy.nix;
   "inspection-testing" = import ./nix/inspection-testing.nix;

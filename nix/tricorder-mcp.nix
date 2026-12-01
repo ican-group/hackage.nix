@@ -112,4 +112,15 @@
       default = "r0";
     };
   };
+  "1.0.1.0" = {
+    sha256 = "8fa452092db75c0e44d37f5a1b210832175fe8162cfdf9f120df29eb3a73ac70";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tricorder-mcp-1.0.1.0-r0-58516f4577b0fc660507bf23681d62972ac541450615aa47b3c24a90fa21fc57.nix;
+        revNum = 0;
+        sha256 = "58516f4577b0fc660507bf23681d62972ac541450615aa47b3c24a90fa21fc57";
+      };
+      default = "r0";
+    };
+  };
 }

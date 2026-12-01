@@ -199,4 +199,15 @@
       default = "r0";
     };
   };
+  "1.2.0.0" = {
+    sha256 = "7804b8582a8037853e3c2b444b7ea08a533953f0ee26bcbdcd1b3ca117f7ca0c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/atelier-core-1.2.0.0-r0-3a9a08e8e57f25139263268d59ceddcf429bb0142b5b8cecf9c784f45487678c.nix;
+        revNum = 0;
+        sha256 = "3a9a08e8e57f25139263268d59ceddcf429bb0142b5b8cecf9c784f45487678c";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "43bebd5dbbfe69b8a1aee1dd7f9883f6a036b84d1d78fe89f5943425a38cef91";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/raft-consensus-distributed-process-0.1.1.0-r0-53912643433629a65043994d4d193ee1bc61ea078beb4bd8a90ddc8907a5bad4.nix;
+        revNum = 0;
+        sha256 = "53912643433629a65043994d4d193ee1bc61ea078beb4bd8a90ddc8907a5bad4";
+      };
+      default = "r0";
+    };
+  };
 }

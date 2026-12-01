@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.5.14.3" = {
+    sha256 = "cb519a1d7eb9d8a9eb4d4a92019a0e0007fb898f42dd4f507fc0d9fa50ede21e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/gi-wireplumber-0.5.14.3-r0-2e198e84274f6ccc080ff8ef41d593010fd9a48c9b5a56129fc7c397844ff0be.nix;
+        revNum = 0;
+        sha256 = "2e198e84274f6ccc080ff8ef41d593010fd9a48c9b5a56129fc7c397844ff0be";
+      };
+      default = "r0";
+    };
+  };
 }

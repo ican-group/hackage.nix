@@ -470,4 +470,15 @@
       default = "r1";
     };
   };
+  "1.3.0.1" = {
+    sha256 = "9721a7743e52a8151c755226df308b0ffb234222257416bed951f1a10983ff0c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/reflex-vty-1.3.0.1-r0-3700cfa176c884a5b1b7ffaf996a4d74a5620ffca6aca783a5aa93d2fdb99921.nix;
+        revNum = 0;
+        sha256 = "3700cfa176c884a5b1b7ffaf996a4d74a5620ffca6aca783a5aa93d2fdb99921";
+      };
+      default = "r0";
+    };
+  };
 }

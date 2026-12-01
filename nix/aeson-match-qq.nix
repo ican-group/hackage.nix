@@ -230,4 +230,15 @@
       default = "r0";
     };
   };
+  "2.0.0" = {
+    sha256 = "b22b7d4ed47a5bed77b9eb28262d3d28d17cc790a9f66a13b9f9c0e077151737";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aeson-match-qq-2.0.0-r0-b15b0b01e540b32281d41b6ec54756bbe852fafd8158c5deb1d25efd822ce63e.nix;
+        revNum = 0;
+        sha256 = "b15b0b01e540b32281d41b6ec54756bbe852fafd8158c5deb1d25efd822ce63e";
+      };
+      default = "r0";
+    };
+  };
 }

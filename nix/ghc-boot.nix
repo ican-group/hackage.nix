@@ -245,6 +245,17 @@
       default = "r0";
     };
   };
+  "9.14.2" = {
+    sha256 = "af07a5da49325d49ab74dfdd4f83020e3c580ee67a56fc101a399b1f1cde7c9f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-boot-9.14.2-r0-99bfe7644dc43f5e46a3e6185764a7390df060f55386530572f41d96172ad567.nix;
+        revNum = 0;
+        sha256 = "99bfe7644dc43f5e46a3e6185764a7390df060f55386530572f41d96172ad567";
+      };
+      default = "r0";
+    };
+  };
   "9.2.1" = {
     sha256 = "e72ca138c39bf1c34c69142674afc0236a91433efd5b6fe410d1699982c839c4";
     revisions = {

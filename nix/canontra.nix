@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "006413a5322d17ae47b9e855b24ce590521936637d97fc5e116a313fd817d046";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/canontra-0.4.0.0-r0-6dc032e90d9a6e9e93b584b98adfd6275ea4244bdde7f54e3974e4bb9a1b12d2.nix;
+        revNum = 0;
+        sha256 = "6dc032e90d9a6e9e93b584b98adfd6275ea4244bdde7f54e3974e4bb9a1b12d2";
+      };
+      default = "r0";
+    };
+  };
 }

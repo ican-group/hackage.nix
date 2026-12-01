@@ -241,6 +241,17 @@
       default = "r0";
     };
   };
+  "9.14.2" = {
+    sha256 = "3f76963de38138c66021a42394d12ccc0ddb8b2c7ad3bdd09aa0492c02a09d3f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-9.14.2-r0-396d1a29aa76330922f8f7e616d7015f64c21c0bfe2d4d9cd687e84713a4d258.nix;
+        revNum = 0;
+        sha256 = "396d1a29aa76330922f8f7e616d7015f64c21c0bfe2d4d9cd687e84713a4d258";
+      };
+      default = "r0";
+    };
+  };
   "9.2.1" = {
     sha256 = "7d1650c0c8fa9cbf98df0ec7d61ccbfb3404d3e78c2615ffb2b0cf05f35e417e";
     revisions = {

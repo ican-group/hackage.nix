@@ -235,4 +235,15 @@
       default = "r0";
     };
   };
+  "0.4.1.7" = {
+    sha256 = "c7d7c65059fc2134dcbfa67691b486488a6fefb9e236f9337f08a616434901cd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/monad-logger-aeson-0.4.1.7-r0-106cbc9d457e1cc0a9aafd87f20c3a4c26026271516a6ac2eef655dea79a337d.nix;
+        revNum = 0;
+        sha256 = "106cbc9d457e1cc0a9aafd87f20c3a4c26026271516a6ac2eef655dea79a337d";
+      };
+      default = "r0";
+    };
+  };
 }

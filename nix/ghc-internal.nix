@@ -81,4 +81,15 @@
       default = "r0";
     };
   };
+  "9.1402.0" = {
+    sha256 = "161740f644904a627c63960d536e4b82e3d28a98bef368e7cbf256ed42039c73";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-internal-9.1402.0-r0-456a5fbce2f410ea8614e3df07e62bf1ac0cc7580686fc5a65d4995244a628af.nix;
+        revNum = 0;
+        sha256 = "456a5fbce2f410ea8614e3df07e62bf1ac0cc7580686fc5a65d4995244a628af";
+      };
+      default = "r0";
+    };
+  };
 }

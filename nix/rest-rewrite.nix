@@ -144,4 +144,15 @@
       default = "r1";
     };
   };
+  "0.5.0" = {
+    sha256 = "2c8aebc7b4f543a5b3c03d31b9c00927e04da6722e98fe58f66a06ff30338a34";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/rest-rewrite-0.5.0-r0-a434c6a68b4fd087e2acb5a1eebdf0ba1b568a8e5d402390d346edfa7e019b03.nix;
+        revNum = 0;
+        sha256 = "a434c6a68b4fd087e2acb5a1eebdf0ba1b568a8e5d402390d346edfa7e019b03";
+      };
+      default = "r0";
+    };
+  };
 }
