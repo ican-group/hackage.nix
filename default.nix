@@ -7994,6 +7994,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "haskell-ftp" = import ./nix/haskell-ftp.nix;
   "haskell-generate" = import ./nix/haskell-generate.nix;
   "haskell-gettext" = import ./nix/haskell-gettext.nix;
+  "haskell-gha" = import ./nix/haskell-gha.nix;
   "haskell-gi" = import ./nix/haskell-gi.nix;
   "haskell-gi-base" = import ./nix/haskell-gi-base.nix;
   "haskell-gi-overloading" = import ./nix/haskell-gi-overloading.nix;
@@ -10472,6 +10473,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "ks-test" = import ./nix/ks-test.nix;
   "ksystools" = import ./nix/ksystools.nix;
   "ktx" = import ./nix/ktx.nix;
+  "ktx-build" = import ./nix/ktx-build.nix;
   "ktx-codec" = import ./nix/ktx-codec.nix;
   "ktx-font" = import ./nix/ktx-font.nix;
   "kubernetes-api" = import ./nix/kubernetes-api.nix;
@@ -12036,6 +12038,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "msgpack-types" = import ./nix/msgpack-types.nix;
   "msh" = import ./nix/msh.nix;
   "msi-kb-backlit" = import ./nix/msi-kb-backlit.nix;
+  "mssmt" = import ./nix/mssmt.nix;
+  "mssmt-lmdb" = import ./nix/mssmt-lmdb.nix;
   "mssql-simple" = import ./nix/mssql-simple.nix;
   "mstate" = import ./nix/mstate.nix;
   "msu" = import ./nix/msu.nix;
@@ -19064,6 +19068,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "webapi" = import ./nix/webapi.nix;
   "webapp" = import ./nix/webapp.nix;
   "webauthn" = import ./nix/webauthn.nix;
+  "webauthn-client" = import ./nix/webauthn-client.nix;
   "webby" = import ./nix/webby.nix;
   "webcloud" = import ./nix/webcloud.nix;
   "webcolor-labels" = import ./nix/webcolor-labels.nix;

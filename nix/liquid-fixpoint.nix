@@ -302,7 +302,12 @@
         revNum = 0;
         sha256 = "4fa5c333c1238c776002dbb4840270478789a73eae0a5712a5d859e4bbd8ece5";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.2.5-r1-ee138610c745e93009d2344b82ba143a5da24978ae20bfc99eac1da2a215911c.nix;
+        revNum = 1;
+        sha256 = "ee138610c745e93009d2344b82ba143a5da24978ae20bfc99eac1da2a215911c";
+      };
+      default = "r1";
     };
   };
   "0.9.4.7" = {
@@ -313,7 +318,12 @@
         revNum = 0;
         sha256 = "63926bdb1f780c827c235e00358d0dfbe624d748670a694db6cd5c01c17ca55a";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.4.7-r1-bfb9f8fdb9c27c77eacdbec956bd423878a0a9fc8f0d4bc9e36db7667bf01e9c.nix;
+        revNum = 1;
+        sha256 = "bfb9f8fdb9c27c77eacdbec956bd423878a0a9fc8f0d4bc9e36db7667bf01e9c";
+      };
+      default = "r1";
     };
   };
   "0.9.6.3" = {
@@ -442,6 +452,17 @@
         sha256 = "045b54706f54d4c208ba79b44e3344362c22c6e49b7b9c4c04a4474776797b35";
       };
       default = "r1";
+    };
+  };
+  "0.9.6.3.8" = {
+    sha256 = "8b8732c3b3f4216bbf45a8af392a4c58312abaa120d6b008ad36ffb3835e52b5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/liquid-fixpoint-0.9.6.3.8-r0-aa1030c7330c4849fdf20653542664e29bf130ad466749c5c78ea509d871bee4.nix;
+        revNum = 0;
+        sha256 = "aa1030c7330c4849fdf20653542664e29bf130ad466749c5c78ea509d871bee4";
+      };
+      default = "r0";
     };
   };
   "8.10.7" = {

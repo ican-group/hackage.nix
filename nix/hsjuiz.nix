@@ -219,4 +219,37 @@
       default = "r0";
     };
   };
+  "0.8.1" = {
+    sha256 = "e0bbd36c18b0c5152ae71fb15d31568b30ba5824acd554e574c83216a94c12c4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hsjuiz-0.8.1-r0-6bff0e9fb9825ebe149594898fd7e1b8d63ec0d50767c325cc3dfe4f3d689daf.nix;
+        revNum = 0;
+        sha256 = "6bff0e9fb9825ebe149594898fd7e1b8d63ec0d50767c325cc3dfe4f3d689daf";
+      };
+      default = "r0";
+    };
+  };
+  "0.8.2" = {
+    sha256 = "6a4c9545778602fade41a50792a5844093ca35716e756f1f95f890633609f320";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hsjuiz-0.8.2-r0-98eb139d8e3229565a3f9a806fb5988b8b6cdb2e6ef3f765a52d6c0cc2ecc6e6.nix;
+        revNum = 0;
+        sha256 = "98eb139d8e3229565a3f9a806fb5988b8b6cdb2e6ef3f765a52d6c0cc2ecc6e6";
+      };
+      default = "r0";
+    };
+  };
+  "0.9.0" = {
+    sha256 = "094fd1f0f73ee3bece9d2f675463392eace08d72e1b2f7f76f89f346a1f8b2d9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hsjuiz-0.9.0-r0-6214b835a274938d0117ff8b7fc479d6a734649515a7ab7f53df11db29fc8dca.nix;
+        revNum = 0;
+        sha256 = "6214b835a274938d0117ff8b7fc479d6a734649515a7ab7f53df11db29fc8dca";
+      };
+      default = "r0";
+    };
+  };
 }

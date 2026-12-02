@@ -1263,4 +1263,15 @@
       default = "r0";
     };
   };
+  "2.5.0" = {
+    sha256 = "23245e7c119739cb3e627a0c306d3e67620cfd640dd10808b270095d7046ad64";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keter-2.5.0-r0-ef567bda692d7e640eec11dadf2f43032a7a1f3a04647ba81079870f7c1b7bfe.nix;
+        revNum = 0;
+        sha256 = "ef567bda692d7e640eec11dadf2f43032a7a1f3a04647ba81079870f7c1b7bfe";
+      };
+      default = "r0";
+    };
+  };
 }

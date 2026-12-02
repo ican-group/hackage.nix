@@ -535,6 +535,17 @@
       default = "r0";
     };
   };
+  "0.9.14.1.2" = {
+    sha256 = "30e5388106a4d913b7c05f29b47a14d038582a5827cd6746e5e0ed7965d06dc7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/liquidhaskell-0.9.14.1.2-r0-0fede2aa77ac0d5efa07908a6a1af5934714ec015850bdd7dcb7aa6bfa4f2e42.nix;
+        revNum = 0;
+        sha256 = "0fede2aa77ac0d5efa07908a6a1af5934714ec015850bdd7dcb7aa6bfa4f2e42";
+      };
+      default = "r0";
+    };
+  };
   "0.9.2.5.0" = {
     sha256 = "35664a0b70e79f0f6697cc314e28e20de343b9103fa4e9d227c9bf15e144a0a8";
     revisions = {

@@ -98,4 +98,25 @@
       default = "r0";
     };
   };
+  "1.0.0.0" = {
+    sha256 = "60f0e909619b568fe92299d068584d889a7c0c44370699b57770ebe8d9b956ab";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/layoutz-1.0.0.0-r0-e7c2fcf8d73a8762747e4f8c1a531e963b601ba7c4a78713125c90f1c89d659a.nix;
+        revNum = 0;
+        sha256 = "e7c2fcf8d73a8762747e4f8c1a531e963b601ba7c4a78713125c90f1c89d659a";
+      };
+      r1 = {
+        nix = import ../hackage/layoutz-1.0.0.0-r1-c662e94ce69f1a509ad50a55c036787a1d830f77bbb37daab99348008985fbfa.nix;
+        revNum = 1;
+        sha256 = "c662e94ce69f1a509ad50a55c036787a1d830f77bbb37daab99348008985fbfa";
+      };
+      r2 = {
+        nix = import ../hackage/layoutz-1.0.0.0-r2-595e58a51bbd4faff3aa04769ae8f9806b5fd8c91065c52ae01ec4a0ca5db72d.nix;
+        revNum = 2;
+        sha256 = "595e58a51bbd4faff3aa04769ae8f9806b5fd8c91065c52ae01ec4a0ca5db72d";
+      };
+      default = "r2";
+    };
+  };
 }

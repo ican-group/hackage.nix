@@ -65,6 +65,17 @@
       default = "r0";
     };
   };
+  "0.9.14.1.1" = {
+    sha256 = "cf6a7bfaf29aab9da3e8e0095f1ffed0b14b783587a30271adf50155eb66c139";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/liquid-prelude-0.9.14.1.1-r0-c7219e5a32411cbef72964a7e1cc09580664c6f9a7d7db2922f45a24ba982887.nix;
+        revNum = 0;
+        sha256 = "c7219e5a32411cbef72964a7e1cc09580664c6f9a7d7db2922f45a24ba982887";
+      };
+      default = "r0";
+    };
+  };
   "0.9.2.5" = {
     sha256 = "ed778aa7c20f60b61f7a876b75cf6fd5b445a00af648afd6af4433df05fa638c";
     revisions = {

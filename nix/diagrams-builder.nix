@@ -598,4 +598,15 @@
       default = "r3";
     };
   };
+  "0.8.1" = {
+    sha256 = "d98da82abf77ac2824e00b773af77ff92c7e002f6e66ea4821cc6faf04da3ca8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/diagrams-builder-0.8.1-r0-5d755e5e8077d1e1035c3a50614544f062db304250ec4ab498e44716d808252e.nix;
+        revNum = 0;
+        sha256 = "5d755e5e8077d1e1035c3a50614544f062db304250ec4ab498e44716d808252e";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -86,4 +86,26 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "cf4d28398b251a5a2e45a2f05b64a023618b98499f4dc6c64125b2007441f4dd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tilia-0.2.0.0-r0-9917bdcecb0618a4fec6cb7ac0e48c237eba7510ca2abb7226b9d89d0013717c.nix;
+        revNum = 0;
+        sha256 = "9917bdcecb0618a4fec6cb7ac0e48c237eba7510ca2abb7226b9d89d0013717c";
+      };
+      default = "r0";
+    };
+  };
+  "0.2.0.1" = {
+    sha256 = "f958e2bad7945e5761e68bf6a6ede9f6ea874f5e217558d0be0f200cf6624d1e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tilia-0.2.0.1-r0-142036d6e8f18e49fab5e3f3e65cbb8c05d4b5e552f10359bf92d1930bb399c2.nix;
+        revNum = 0;
+        sha256 = "142036d6e8f18e49fab5e3f3e65cbb8c05d4b5e552f10359bf92d1930bb399c2";
+      };
+      default = "r0";
+    };
+  };
 }

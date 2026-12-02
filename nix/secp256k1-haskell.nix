@@ -450,4 +450,26 @@
       default = "r0";
     };
   };
+  "3.1.0" = {
+    sha256 = "e41f24efac7db3bfd9777cd540391e7eba6f4aad74c6663588e187463b101129";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/secp256k1-haskell-3.1.0-r0-f333bc8fb0e848a0dd8ef913f22d4791cf8d3b62dbd305efa81b0b103411e31e.nix;
+        revNum = 0;
+        sha256 = "f333bc8fb0e848a0dd8ef913f22d4791cf8d3b62dbd305efa81b0b103411e31e";
+      };
+      default = "r0";
+    };
+  };
+  "3.1.1" = {
+    sha256 = "678575f92bf562c341f5821a9962c3461e0460551930ee4b1fca1b275b512827";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/secp256k1-haskell-3.1.1-r0-c2b902d7080331223534c7fbb6b631f161de5b6b648e3f29c05e9d0cc030b181.nix;
+        revNum = 0;
+        sha256 = "c2b902d7080331223534c7fbb6b631f161de5b6b648e3f29c05e9d0cc030b181";
+      };
+      default = "r0";
+    };
+  };
 }

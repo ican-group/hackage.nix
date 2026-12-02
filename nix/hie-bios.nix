@@ -262,6 +262,17 @@
       default = "r0";
     };
   };
+  "0.22.0" = {
+    sha256 = "a3c0d7687d75418b61f4b95289bd8b964aed15fe47fb5bd8f02385932fdbf9c5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hie-bios-0.22.0-r0-866016e4ba62e3d7782cd2a09995415c749e1b7d0179c697168e9230a278b819.nix;
+        revNum = 0;
+        sha256 = "866016e4ba62e3d7782cd2a09995415c749e1b7d0179c697168e9230a278b819";
+      };
+      default = "r0";
+    };
+  };
   "0.3.0" = {
     sha256 = "52346220c6c6a5141d244aed947897c29ff43d3aa9da36417d47b44248019013";
     revisions = {

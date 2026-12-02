@@ -404,4 +404,20 @@
       default = "r0";
     };
   };
+  "2.1.0" = {
+    sha256 = "35ea737f694f4610aa5e8dc83e5c0c60ab05184635d0b0929de3e106b0fdee03";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-interest-2.1.0-r0-af2561a9b71d243b1c039edfe91062ef3ed08fcce9ecba3a94c6717a7f93425d.nix;
+        revNum = 0;
+        sha256 = "af2561a9b71d243b1c039edfe91062ef3ed08fcce9ecba3a94c6717a7f93425d";
+      };
+      r1 = {
+        nix = import ../hackage/hledger-interest-2.1.0-r1-8e638ebf0afc8e9e08ebd21922ffc64a4974d9182b29b911a6329ce715efa962.nix;
+        revNum = 1;
+        sha256 = "8e638ebf0afc8e9e08ebd21922ffc64a4974d9182b29b911a6329ce715efa962";
+      };
+      default = "r1";
+    };
+  };
 }

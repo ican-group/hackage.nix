@@ -87,6 +87,17 @@
       default = "r0";
     };
   };
+  "0.15.0.0" = {
+    sha256 = "aee7fd17610c6700d9e4f19355cdabcf408dd1c62e14e4ec17f2070b7cd6bb36";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/kioku-core-0.15.0.0-r0-d91586deddf24ee46ef0263c7dd40bafe7065e28f9b3a4172e232b193ddb3f55.nix;
+        revNum = 0;
+        sha256 = "d91586deddf24ee46ef0263c7dd40bafe7065e28f9b3a4172e232b193ddb3f55";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "ce90173fe9f2300be33a3b6acd5ae59ec196f7e5f3254a56d4fe0b2c1c0c6f87";
     revisions = {

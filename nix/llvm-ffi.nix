@@ -153,6 +153,17 @@
       default = "r0";
     };
   };
+  "21.0.0.3" = {
+    sha256 = "fafdf729cdb4c8b3a7eb3b2cf463bc7284b61e357f73aba7baafe9f76998693d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/llvm-ffi-21.0.0.3-r0-15f6a93b677e6de389e27d922dc7738b836742b38ffb54a0ccfd5da070289c3d.nix;
+        revNum = 0;
+        sha256 = "15f6a93b677e6de389e27d922dc7738b836742b38ffb54a0ccfd5da070289c3d";
+      };
+      default = "r0";
+    };
+  };
   "3.0.0" = {
     sha256 = "9b012f897d95f852e69221b87225d0b16ecfe06685007d65bef581c98f250b1e";
     revisions = {

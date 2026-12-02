@@ -269,7 +269,23 @@
         revNum = 13;
         sha256 = "7db31ef0dbf05b03b3b89049bc80a3c4abd045942826825988c727d69f1eea3a";
       };
-      default = "r13";
+      r14 = {
+        nix = import ../hackage/bhoogle-0.1.4.4-r14-b29aa4488728f08e95d44b3f8cb3121fccde6e7bb347b556b04f568cb782a814.nix;
+        revNum = 14;
+        sha256 = "b29aa4488728f08e95d44b3f8cb3121fccde6e7bb347b556b04f568cb782a814";
+      };
+      default = "r14";
+    };
+  };
+  "0.1.4.5" = {
+    sha256 = "1a427aff6a65349a76585b6a7a71fd1d21ad94e7324b1520038b2fe0eea1ad46";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/bhoogle-0.1.4.5-r0-04ce4ffe7be19068597a4aee5e2879b25959c3c86286952108dda865fb469f33.nix;
+        revNum = 0;
+        sha256 = "04ce4ffe7be19068597a4aee5e2879b25959c3c86286952108dda865fb469f33";
+      };
+      default = "r0";
     };
   };
 }
