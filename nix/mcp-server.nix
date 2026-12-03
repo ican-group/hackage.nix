@@ -304,7 +304,12 @@
         revNum = 0;
         sha256 = "a7b2c17e8d6958bf6a9ddeb9de87c943a3efd93b5716ac891cbb2bcc918b14d5";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/mcp-server-0.3.0.2-r1-5ff12fe1a372306e4d16efab28237f02f630a2fe58c062e92aa893a6b525a72c.nix;
+        revNum = 1;
+        sha256 = "5ff12fe1a372306e4d16efab28237f02f630a2fe58c062e92aa893a6b525a72c";
+      };
+      default = "r1";
     };
   };
 }

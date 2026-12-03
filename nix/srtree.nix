@@ -334,4 +334,15 @@
       default = "r0";
     };
   };
+  "3.1.0.0" = {
+    sha256 = "e6a7d2de9a0c51627a7b1891bb1247a1b09ac6e72fbe54314b8be5f4da9d5093";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/srtree-3.1.0.0-r0-1f261a92193958a26b34c537f0415e47d0733cbb3b8c37f67275e64631edfc34.nix;
+        revNum = 0;
+        sha256 = "1f261a92193958a26b34c537f0415e47d0733cbb3b8c37f67275e64631edfc34";
+      };
+      default = "r0";
+    };
+  };
 }

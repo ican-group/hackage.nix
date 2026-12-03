@@ -76,6 +76,17 @@
       default = "r0";
     };
   };
+  "0.2.11.0" = {
+    sha256 = "d7b598c4fcb08e7c96014fdf2844bb222fa7045330f4f2b721f49671a2bdd1f7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-cli-0.2.11.0-r0-84341953915e6ade7c74122071296c2d686120253fc1b90f24af0107cd81bc19.nix;
+        revNum = 0;
+        sha256 = "84341953915e6ade7c74122071296c2d686120253fc1b90f24af0107cd81bc19";
+      };
+      default = "r0";
+    };
+  };
   "0.2.2.0" = {
     sha256 = "acdda72905fa7804838be6da52a85ee138835a64886d4e52b406e1b1be970316";
     revisions = {

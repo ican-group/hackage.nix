@@ -109,6 +109,17 @@
       default = "r0";
     };
   };
+  "0.17.4.0" = {
+    sha256 = "e2569cf8d8ad3a814805858145281ef7cbffd6c360d72688ab4b59d8af66af7a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/MicroHs-0.17.4.0-r0-ef44c9f794e05d8e28fd90c5c23ad0e294075a526843063df101027f35c0aa4b.nix;
+        revNum = 0;
+        sha256 = "ef44c9f794e05d8e28fd90c5c23ad0e294075a526843063df101027f35c0aa4b";
+      };
+      default = "r0";
+    };
+  };
   "0.8" = {
     sha256 = "7d3962e3885df37e7e54abc142a59a481106e4d5225970457f6d95367fc84c72";
     revisions = {

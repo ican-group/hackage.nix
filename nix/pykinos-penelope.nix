@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "5fb559c1fee36a034d83cbbf01158cb8d4986fc4b73d7255e8ac03581aa7b061";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pykinos-penelope-0.1.1.0-r0-4142539d23e1f3856284f2cad193b54a84ea608f60b219dd8d0dd7011e8c9f93.nix;
+        revNum = 0;
+        sha256 = "4142539d23e1f3856284f2cad193b54a84ea608f60b219dd8d0dd7011e8c9f93";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -87,6 +87,17 @@
       default = "r0";
     };
   };
+  "0.14.0.0" = {
+    sha256 = "6e5a0960d6a89e0e521a59353a1843ddcd01a002f9126032c9e26e91381a3934";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/okf-core-0.14.0.0-r0-889ac0cd6aef7c16c613c9bf924a5a4fbd608bbd76439f9529861551baa50afa.nix;
+        revNum = 0;
+        sha256 = "889ac0cd6aef7c16c613c9bf924a5a4fbd608bbd76439f9529861551baa50afa";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "59c999256ead03e917e10770752a76b7d541e8c4cc481492b68a6091654433db";
     revisions = {

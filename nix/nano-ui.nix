@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "0c5d48fcbf225530ca79602878018e3020658feca8556991a58b441a4a27100f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/nano-ui-0.2.0.0-r0-8f3277ea29d707727b04fb7626b8c1de71f0b32e897dfab6ecd9955ff63b6e43.nix;
+        revNum = 0;
+        sha256 = "8f3277ea29d707727b04fb7626b8c1de71f0b32e897dfab6ecd9955ff63b6e43";
+      };
+      default = "r0";
+    };
+  };
 }

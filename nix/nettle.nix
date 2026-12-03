@@ -138,4 +138,26 @@
       default = "r0";
     };
   };
+  "0.4.2" = {
+    sha256 = "4243caf1956c43ce1a4e3a80a6fb9f334a71de6e8accfb0ffd2c7366430efaf4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/nettle-0.4.2-r0-1c84bcc81fb27c6fee77b29054bf4d3b9be902b6604c7c6fd58105a21a600c18.nix;
+        revNum = 0;
+        sha256 = "1c84bcc81fb27c6fee77b29054bf4d3b9be902b6604c7c6fd58105a21a600c18";
+      };
+      default = "r0";
+    };
+  };
+  "0.4.2.1" = {
+    sha256 = "68486a4af057ec6f84acf4a26571e8b1f984b27130543278a8eae3cf7a9c1a31";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/nettle-0.4.2.1-r0-00bea1fd3b2c464ae5618cf758d93a117ba671b7c2a2b036cb72bdcdd2950a26.nix;
+        revNum = 0;
+        sha256 = "00bea1fd3b2c464ae5618cf758d93a117ba671b7c2a2b036cb72bdcdd2950a26";
+      };
+      default = "r0";
+    };
+  };
 }

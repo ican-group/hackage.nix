@@ -1,4 +1,15 @@
 {
+  "0.10.0" = {
+    sha256 = "3afdd909f2b0732af2631f1d98014b634408c66535a401032eec67ae3e12dfef";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hsjuiz-0.10.0-r0-e1b0dd7793477c68f50944a43b56794bedf0ec5c46297a9a52cf7ec78071a211.nix;
+        revNum = 0;
+        sha256 = "e1b0dd7793477c68f50944a43b56794bedf0ec5c46297a9a52cf7ec78071a211";
+      };
+      default = "r0";
+    };
+  };
   "0.2.10" = {
     sha256 = "493e526d5661c709ef1b6f3d416c7e677b89a62b2af44d26d6b7d0d42c21a3a0";
     revisions = {

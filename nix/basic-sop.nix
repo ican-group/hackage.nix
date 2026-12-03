@@ -125,4 +125,15 @@
       default = "r0";
     };
   };
+  "0.3.1" = {
+    sha256 = "ec35388afece74c2861a61d2d677f737d0c904df9c88fc84193c4ea956f8d7a2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/basic-sop-0.3.1-r0-6a8fcbf59fe7ae95244fb71bbf00930e327e24276fbc637f0f327923f742a7b3.nix;
+        revNum = 0;
+        sha256 = "6a8fcbf59fe7ae95244fb71bbf00930e327e24276fbc637f0f327923f742a7b3";
+      };
+      default = "r0";
+    };
+  };
 }

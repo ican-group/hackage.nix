@@ -87,6 +87,17 @@
       default = "r0";
     };
   };
+  "0.14.0.0" = {
+    sha256 = "fd7d91424e710a9d741a7463b3ce6f35332be44c0b8513568121f148c98135fe";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/okf-cli-0.14.0.0-r0-7e1bef9dd74778537040cae28ea5901b8743d6453ebce9ea60cc079b19b79d68.nix;
+        revNum = 0;
+        sha256 = "7e1bef9dd74778537040cae28ea5901b8743d6453ebce9ea60cc079b19b79d68";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "357ad9d982f3f342b108071a31379d117f3fbfc5f8176319d538bb993e07b1b6";
     revisions = {

@@ -123,4 +123,15 @@
       default = "r0";
     };
   };
+  "0.4.0.2" = {
+    sha256 = "df14d2a40bf18661f5d465f7633ab5e10c5e7df9d34bee588205537dd02369f4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/servant-event-stream-0.4.0.2-r0-76db1880d5c5bc4c8eb11b1dfbed5fa0222fb9f3553282a6c8d4ffe23452b1d5.nix;
+        revNum = 0;
+        sha256 = "76db1880d5c5bc4c8eb11b1dfbed5fa0222fb9f3553282a6c8d4ffe23452b1d5";
+      };
+      default = "r0";
+    };
+  };
 }

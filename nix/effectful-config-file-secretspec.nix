@@ -109,4 +109,15 @@
       default = "r0";
     };
   };
+  "0.1.3.0" = {
+    sha256 = "e525660a8f2150eddaad329d1418329bb78e5419140a999ba02277cd1a314c19";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-config-file-secretspec-0.1.3.0-r0-5141c97c2180323245e3bf01f592f55c7f21e2228f47dd05c5ea9d5bc3bdee51.nix;
+        revNum = 0;
+        sha256 = "5141c97c2180323245e3bf01f592f55c7f21e2228f47dd05c5ea9d5bc3bdee51";
+      };
+      default = "r0";
+    };
+  };
 }

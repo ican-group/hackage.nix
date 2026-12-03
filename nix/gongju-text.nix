@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.2.0" = {
+    sha256 = "2906814d1345809ae6af3d80cf4d6796415cdbbe7ad5adbbeba7ea588e06f9f5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/gongju-text-0.1.2.0-r0-cad4c8c38257470eb3c9b26c388f4cd5518b74ab75568553310eeafbea385423.nix;
+        revNum = 0;
+        sha256 = "cad4c8c38257470eb3c9b26c388f4cd5518b74ab75568553310eeafbea385423";
+      };
+      default = "r0";
+    };
+  };
 }

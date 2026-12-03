@@ -7394,6 +7394,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "goldplate" = import ./nix/goldplate.nix;
   "golds-gym" = import ./nix/golds-gym.nix;
   "gongju" = import ./nix/gongju.nix;
+  "gongju-dissect" = import ./nix/gongju-dissect.nix;
   "gongju-text" = import ./nix/gongju-text.nix;
   "gooey" = import ./nix/gooey.nix;
   "google-cloud" = import ./nix/google-cloud.nix;
@@ -11249,6 +11250,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "lxd-client" = import ./nix/lxd-client.nix;
   "lxd-client-config" = import ./nix/lxd-client-config.nix;
   "lye" = import ./nix/lye.nix;
+  "lynceus" = import ./nix/lynceus.nix;
   "lz4" = import ./nix/lz4.nix;
   "lz4-bytes" = import ./nix/lz4-bytes.nix;
   "lz4-conduit" = import ./nix/lz4-conduit.nix;
@@ -12236,8 +12238,16 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "nano-svg" = import ./nix/nano-svg.nix;
   "nano-ui" = import ./nix/nano-ui.nix;
   "nano-ui-diagrams" = import ./nix/nano-ui-diagrams.nix;
+  "nano-ui-emit" = import ./nix/nano-ui-emit.nix;
   "nano-ui-form" = import ./nix/nano-ui-form.nix;
+  "nano-ui-markdown" = import ./nix/nano-ui-markdown.nix;
+  "nano-ui-rgfw" = import ./nix/nano-ui-rgfw.nix;
+  "nano-ui-rgfw-bindings" = import ./nix/nano-ui-rgfw-bindings.nix;
   "nano-ui-sdl" = import ./nix/nano-ui-sdl.nix;
+  "nano-ui-sdl-web" = import ./nix/nano-ui-sdl-web.nix;
+  "nano-ui-shader" = import ./nix/nano-ui-shader.nix;
+  "nano-ui-svg" = import ./nix/nano-ui-svg.nix;
+  "nano-ui-ttf" = import ./nix/nano-ui-ttf.nix;
   "nanoAgda" = import ./nix/nano_Agda.nix;
   "nanocurses" = import ./nix/nanocurses.nix;
   "nanomsg" = import ./nix/nanomsg.nix;
@@ -14281,6 +14291,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "pxsl-tools" = import ./nix/pxsl-tools.nix;
   "pyffi" = import ./nix/pyffi.nix;
   "pyfi" = import ./nix/pyfi.nix;
+  "pykinos-containers" = import ./nix/pykinos-containers.nix;
   "pykinos-core" = import ./nix/pykinos-core.nix;
   "pykinos-penelope" = import ./nix/pykinos-penelope.nix;
   "python-pickle" = import ./nix/python-pickle.nix;
@@ -19239,6 +19250,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "wordsearch" = import ./nix/wordsearch.nix;
   "wordsetdiff" = import ./nix/wordsetdiff.nix;
   "work-time" = import ./nix/work-time.nix;
+  "workcell" = import ./nix/workcell.nix;
   "workdays" = import ./nix/workdays.nix;
   "workflow-extra" = import ./nix/workflow-extra.nix;
   "workflow-osx" = import ./nix/workflow-osx.nix;

@@ -524,6 +524,17 @@
       default = "r0";
     };
   };
+  "1.14.4.0" = {
+    sha256 = "64b9090bb60b4a8634ab740f947d4d28030f2677badc973642049686f925a068";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-exactprint-1.14.4.0-r0-727a59a1026fecf5b9f80109df30c6150225c8fb7255ed2ee3ee585cea9946df.nix;
+        revNum = 0;
+        sha256 = "727a59a1026fecf5b9f80109df30c6150225c8fb7255ed2ee3ee585cea9946df";
+      };
+      default = "r0";
+    };
+  };
   "1.2.0" = {
     sha256 = "9344ef68ef9b7cbd53d638025c93d2a5aeb39c64bf7c0e1fccef34bc0f87b237";
     revisions = {
