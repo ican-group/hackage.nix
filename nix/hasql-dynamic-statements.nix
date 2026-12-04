@@ -268,4 +268,15 @@
       default = "r0";
     };
   };
+  "0.5.1.4" = {
+    sha256 = "a324eeb545c1a65378c26cb6221d8e680ab7c0af9144d487343b0bc361e22771";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasql-dynamic-statements-0.5.1.4-r0-1cdaaf9193fe965db616f258049639424668b0ea94efea20e12abda5e4b3a907.nix;
+        revNum = 0;
+        sha256 = "1cdaaf9193fe965db616f258049639424668b0ea94efea20e12abda5e4b3a907";
+      };
+      default = "r0";
+    };
+  };
 }

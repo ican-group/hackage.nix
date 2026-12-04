@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.1.1.2" = {
+    sha256 = "7f58362c56de41baec84b5b210ad19407f480077b0f57258f76b46a0a47997c3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasql-mapping-0.1.1.2-r0-4d1492c5079a2099b02f1040734e4189895e4a4f6a0c089678ae0234f056b0f3.nix;
+        revNum = 0;
+        sha256 = "4d1492c5079a2099b02f1040734e4189895e4a4f6a0c089678ae0234f056b0f3";
+      };
+      default = "r0";
+    };
+  };
 }

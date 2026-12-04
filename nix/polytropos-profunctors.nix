@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.0.4" = {
+    sha256 = "ca63ab1167d4aa94bbe053ed39d897a0f583e0380baf2e77b1aba329a309f3e5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/polytropos-profunctors-0.1.0.4-r0-76a78c096818d6209b533c76da702f72a19a8b7643d03743e1e90787db4c44e1.nix;
+        revNum = 0;
+        sha256 = "76a78c096818d6209b533c76da702f72a19a8b7643d03743e1e90787db4c44e1";
+      };
+      default = "r0";
+    };
+  };
 }

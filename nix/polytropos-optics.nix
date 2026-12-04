@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.0.4" = {
+    sha256 = "1d996511b81de52c95ace187c5b1d66ed812361324306f5ca5be59d2b83cf656";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/polytropos-optics-0.1.0.4-r0-98cf72773bdd644aa7d2bb5eee82854425a3551ce7ec99c8496b280d94da16a0.nix;
+        revNum = 0;
+        sha256 = "98cf72773bdd644aa7d2bb5eee82854425a3551ce7ec99c8496b280d94da16a0";
+      };
+      default = "r0";
+    };
+  };
 }

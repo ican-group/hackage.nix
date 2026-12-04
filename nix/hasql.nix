@@ -1693,4 +1693,15 @@
       default = "r0";
     };
   };
+  "2.2.0.0" = {
+    sha256 = "ef7f32b2f4cbe7fcd6695b1ab3cc61ca28b25d71340bad9cbc26f3fe99d52d34";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasql-2.2.0.0-r0-34b8e056c23abab02795864a14bbcd271926c777c7f308d81b12f0003f2dc34a.nix;
+        revNum = 0;
+        sha256 = "34b8e056c23abab02795864a14bbcd271926c777c7f308d81b12f0003f2dc34a";
+      };
+      default = "r0";
+    };
+  };
 }

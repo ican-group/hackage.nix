@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "e89bcee0377d5774025ff9640944ab24af05f47ec218eed125363b63dd56e069";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/linearizable-0.2.0.0-r0-3a7be5c6f3c37b076b0a31d2cf5c03225f896738d1b097afa28136a2157502a3.nix;
+        revNum = 0;
+        sha256 = "3a7be5c6f3c37b076b0a31d2cf5c03225f896738d1b097afa28136a2157502a3";
+      };
+      default = "r0";
+    };
+  };
 }

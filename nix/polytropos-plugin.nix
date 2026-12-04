@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.2.1" = {
+    sha256 = "cd3247a76d22e52f4fcc32dd175cc08560edc955e415aa49f8e7537dfd6c5f81";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/polytropos-plugin-0.1.2.1-r0-062ec2f6e071eb2d9be2a2f83c501639cb8f9f179922845fd7768ddd73f6a18b.nix;
+        revNum = 0;
+        sha256 = "062ec2f6e071eb2d9be2a2f83c501639cb8f9f179922845fd7768ddd73f6a18b";
+      };
+      default = "r0";
+    };
+  };
 }

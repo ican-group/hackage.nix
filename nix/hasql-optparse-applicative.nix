@@ -373,4 +373,15 @@
       default = "r0";
     };
   };
+  "0.9.1.3" = {
+    sha256 = "b7151195807ce3637b5efcacbb51eb5874cab69e801f6a2bf8eaa377e9a824d4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasql-optparse-applicative-0.9.1.3-r0-32ac0ff3de3286e321d0478e1518ae3e10748a8d9f6aaead1161f936df5cc963.nix;
+        revNum = 0;
+        sha256 = "32ac0ff3de3286e321d0478e1518ae3e10748a8d9f6aaead1161f936df5cc963";
+      };
+      default = "r0";
+    };
+  };
 }

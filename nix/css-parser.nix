@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.0.2" = {
+    sha256 = "d89035a61d11a8a4ea001a75a7e8d01692fd5bda4a8c786dd0c0f1cb5401d55f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/css-parser-0.0.2-r0-dafdffe727f51e3f2ff52c7f2102e7a80d58ce2d2b73f539bf0129b74a94ab60.nix;
+        revNum = 0;
+        sha256 = "dafdffe727f51e3f2ff52c7f2102e7a80d58ce2d2b73f539bf0129b74a94ab60";
+      };
+      default = "r0";
+    };
+  };
 }

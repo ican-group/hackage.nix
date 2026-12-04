@@ -189,7 +189,12 @@
         revNum = 0;
         sha256 = "ebbb52cf34f9ac791b7a3a6055711587afbbe180497c88e3087cbdfc232a536b";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/ShellCheck-0.4.0-r1-0c1d70c33a81aef5fae1970599c9ba0ee67a35ceef0f111c3fd6beb2acfcb8ed.nix;
+        revNum = 1;
+        sha256 = "0c1d70c33a81aef5fae1970599c9ba0ee67a35ceef0f111c3fd6beb2acfcb8ed";
+      };
+      default = "r1";
     };
   };
   "0.4.1" = {
