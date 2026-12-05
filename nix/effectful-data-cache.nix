@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.2.2.3" = {
+    sha256 = "643aa592643b3c18b382ea08d9534a570b6f122c890f4499dfc40c9a4a093057";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-data-cache-0.2.2.3-r0-9164a431d3951c416a2d2285fe063126f070aa531057fe2da5020dafb201f9e4.nix;
+        revNum = 0;
+        sha256 = "9164a431d3951c416a2d2285fe063126f070aa531057fe2da5020dafb201f9e4";
+      };
+      default = "r0";
+    };
+  };
 }

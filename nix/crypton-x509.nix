@@ -59,6 +59,17 @@
       default = "r1";
     };
   };
+  "1.11.1" = {
+    sha256 = "e30654bf9858f2090269d87c0a18b76eadc781facaeb60912402d529fd468588";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-x509-1.11.1-r0-85436ef594d4433da5f83d00e76cab0b96127286829cfd56224dce0fef282ee7.nix;
+        revNum = 0;
+        sha256 = "85436ef594d4433da5f83d00e76cab0b96127286829cfd56224dce0fef282ee7";
+      };
+      default = "r0";
+    };
+  };
   "1.7.6" = {
     sha256 = "ebb74aca2d00261e2fb4927d211ba1a174e190e5257f309e190f019727f8caff";
     revisions = {

@@ -136,4 +136,15 @@
       default = "r0";
     };
   };
+  "0.4.1.0" = {
+    sha256 = "fad57e136756eabd4e0d70aad2342050f324facc8ba1257b5d257051e182ebc2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/geomancy-0.4.1.0-r0-c7ba28a505fdf75a086df65bf2e2a00d46e5b7ad66a395235f3954d65450d003.nix;
+        revNum = 0;
+        sha256 = "c7ba28a505fdf75a086df65bf2e2a00d46e5b7ad66a395235f3954d65450d003";
+      };
+      default = "r0";
+    };
+  };
 }

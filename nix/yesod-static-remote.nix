@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.0.0.1" = {
+    sha256 = "0ea4b856941b6db62a3a0a298148effae3564766ec9ba8750c27ef73a4b779d3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/yesod-static-remote-0.0.0.1-r0-de8e1b6b331b68d3c1d541c96c246581dd256870eef42d65c1aff8b292f8576a.nix;
+        revNum = 0;
+        sha256 = "de8e1b6b331b68d3c1d541c96c246581dd256870eef42d65c1aff8b292f8576a";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -175,4 +175,15 @@
       default = "r0";
     };
   };
+  "1.0.0.2" = {
+    sha256 = "279b45f70759200386ac3245684e74045f0cd71a6eeff700f5fb629fbfe68788";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/genvalidity-text-1.0.0.2-r0-a4da7b878f3507c5aa00c550084b778a1cabcca595109435a786b530ea2c340f.nix;
+        revNum = 0;
+        sha256 = "a4da7b878f3507c5aa00c550084b778a1cabcca595109435a786b530ea2c340f";
+      };
+      default = "r0";
+    };
+  };
 }

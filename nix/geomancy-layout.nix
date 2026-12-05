@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.2.1" = {
+    sha256 = "8031304baf67c925343a83cf7be77b9a620c8753f54a0faf995c0df96b144c50";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/geomancy-layout-0.2.1-r0-beedced4742ccf93f395e10e7d33822841ce83d16e5c2d1b4f5620bb9fc85389.nix;
+        revNum = 0;
+        sha256 = "beedced4742ccf93f395e10e7d33822841ce83d16e5c2d1b4f5620bb9fc85389";
+      };
+      default = "r0";
+    };
+  };
 }

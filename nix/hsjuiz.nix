@@ -10,6 +10,17 @@
       default = "r0";
     };
   };
+  "0.10.1" = {
+    sha256 = "b35ba4a59d0e8522c9f317d7a07bfbc3d6bf5cb4221fab3e1b0ebbfa9fd41cf0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hsjuiz-0.10.1-r0-6f8cace9815a52507b1e5913239ae6b9f0f4409349892c21a20b5d7d75050c2c.nix;
+        revNum = 0;
+        sha256 = "6f8cace9815a52507b1e5913239ae6b9f0f4409349892c21a20b5d7d75050c2c";
+      };
+      default = "r0";
+    };
+  };
   "0.2.10" = {
     sha256 = "493e526d5661c709ef1b6f3d416c7e677b89a62b2af44d26d6b7d0d42c21a3a0";
     revisions = {

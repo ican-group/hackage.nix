@@ -87,4 +87,15 @@
       default = "r0";
     };
   };
+  "0.1.0.2" = {
+    sha256 = "a2981da987e37171782469f5379cd252387be615743b7aec43dffb1413cf3619";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/autodocodec-swagger2-0.1.0.2-r0-4fb9fafd1caa14503aae40dbe4c923959911c6042f0ca77bbd2ac174748c058b.nix;
+        revNum = 0;
+        sha256 = "4fb9fafd1caa14503aae40dbe4c923959911c6042f0ca77bbd2ac174748c058b";
+      };
+      default = "r0";
+    };
+  };
 }

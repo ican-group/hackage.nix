@@ -516,6 +516,17 @@
       default = "r0";
     };
   };
+  "0.15.1" = {
+    sha256 = "f7d7225377c6cab7666d8a2207eb7122fd2c031144a334b3a03ef732e1191b05";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/skylighting-0.15.1-r0-4016a91a141c5f69d446e9536d27e6afbf494d2be5721b97fd4efa969473510f.nix;
+        revNum = 0;
+        sha256 = "4016a91a141c5f69d446e9536d27e6afbf494d2be5721b97fd4efa969473510f";
+      };
+      default = "r0";
+    };
+  };
   "0.2" = {
     sha256 = "5703746f5355218b96bcebb7c1a9277d9baf3c119534b011f062f71bb3590244";
     revisions = {

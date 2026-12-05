@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.4.3.1" = {
+    sha256 = "40ff4389a7eeef9059f84399a783eddaa5ee6dae6c30104786f01c1a5506c142";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-mutation-driver-0.4.3.1-r0-4418766591d5bc29ba2b39917112684dbc94066346c65d1f8b40ca9df3d9884f.nix;
+        revNum = 0;
+        sha256 = "4418766591d5bc29ba2b39917112684dbc94066346c65d1f8b40ca9df3d9884f";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.0.0" = {
+    sha256 = "0f2e75f17bfcae0090ee6a64e931513aa4297515299fc1e4f671a851f5257e60";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-webdriver-0.1.0.0-r0-f769bc7cfb5dacfc9d6cc09e53302f658e8da0af6b72ea0f3c2c9f5ff2c2fefc.nix;
+        revNum = 0;
+        sha256 = "f769bc7cfb5dacfc9d6cc09e53302f658e8da0af6b72ea0f3c2c9f5ff2c2fefc";
+      };
+      default = "r0";
+    };
+  };
 }

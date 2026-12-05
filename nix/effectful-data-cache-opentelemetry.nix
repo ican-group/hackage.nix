@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.2.2.3" = {
+    sha256 = "82a45d74792d12dd38a44d286f22d1f9cee0b1bac25afb65c10edcc837d82e0e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-data-cache-opentelemetry-0.2.2.3-r0-759cc42a2ddc525a5d4f5f9c97aa5f38ad3498a35f3fd7523daff82478067b0c.nix;
+        revNum = 0;
+        sha256 = "759cc42a2ddc525a5d4f5f9c97aa5f38ad3498a35f3fd7523daff82478067b0c";
+      };
+      default = "r0";
+    };
+  };
 }

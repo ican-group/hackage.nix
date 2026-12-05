@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "3d0f3bdc25adc9a8a30171b8cd49498800f7307f77516bd5acc73c4718132b3e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/genvalidity-mergeless-0.4.0.0-r0-007828be6d6fdd8d4083c895dcead22125647c0e4e095fbae0cf39abbbae6167.nix;
+        revNum = 0;
+        sha256 = "007828be6d6fdd8d4083c895dcead22125647c0e4e095fbae0cf39abbbae6167";
+      };
+      default = "r0";
+    };
+  };
 }

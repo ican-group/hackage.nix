@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.2.2.3" = {
+    sha256 = "0ab6d2ef62170827bbe91315005da9e11564793fbef25c1306e3759f502112b8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-data-cache-memcache-0.2.2.3-r0-ab8866b777b2e7d571e4aa0d57e1d1a5fc4ed8ad6ffcc2fc5c9fd440e5baba28.nix;
+        revNum = 0;
+        sha256 = "ab8866b777b2e7d571e4aa0d57e1d1a5fc4ed8ad6ffcc2fc5c9fd440e5baba28";
+      };
+      default = "r0";
+    };
+  };
 }
