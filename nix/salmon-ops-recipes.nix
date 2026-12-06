@@ -32,4 +32,26 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "03af301e667cf840f758c2f84a7bb83c94b3daa5d3ae58e94ca62fc44ea97d0e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/salmon-ops-recipes-0.4.0.0-r0-5991e25d54d1b1c5cbe452f167616ea04ff0aee7bce3ad7f8b9d5d7937e7e61d.nix;
+        revNum = 0;
+        sha256 = "5991e25d54d1b1c5cbe452f167616ea04ff0aee7bce3ad7f8b9d5d7937e7e61d";
+      };
+      default = "r0";
+    };
+  };
+  "0.4.0.1" = {
+    sha256 = "646028e23d9d4ab05d1987530996b43bb0101f703cdec8034ae8e14e78217fe8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/salmon-ops-recipes-0.4.0.1-r0-5bf29594a6e8d9bb5abdb278b8b41b85479187f31efd0406b38fba5d263f5a5a.nix;
+        revNum = 0;
+        sha256 = "5bf29594a6e8d9bb5abdb278b8b41b85479187f31efd0406b38fba5d263f5a5a";
+      };
+      default = "r0";
+    };
+  };
 }

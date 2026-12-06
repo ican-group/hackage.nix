@@ -12,7 +12,12 @@
         revNum = 1;
         sha256 = "11ef67347e0aae4755d0de758f70ae8552de39635538531892e8f43c225e3917";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/cpu-features-0.1.0.0-r2-d159e3a48ece112c4625fcb03fa7dff62fef32cded3bf13ccdf695ab55f28dbb.nix;
+        revNum = 2;
+        sha256 = "d159e3a48ece112c4625fcb03fa7dff62fef32cded3bf13ccdf695ab55f28dbb";
+      };
+      default = "r2";
     };
   };
 }

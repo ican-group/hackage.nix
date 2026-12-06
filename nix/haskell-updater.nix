@@ -400,4 +400,15 @@
       default = "r1";
     };
   };
+  "1.5.1.0" = {
+    sha256 = "a921cfba146f3fea59d8ff12cc64c51f116047f9b50bd2c68a1cb417d686ba7c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskell-updater-1.5.1.0-r0-e31396628a753ddbaa8080c8fe9f99d8f4ba829011d883844b78f93ae7fbea9b.nix;
+        revNum = 0;
+        sha256 = "e31396628a753ddbaa8080c8fe9f99d8f4ba829011d883844b78f93ae7fbea9b";
+      };
+      default = "r0";
+    };
+  };
 }

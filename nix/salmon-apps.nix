@@ -32,4 +32,26 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "bdc282bcb1d4ee214295a3c0a173c81ba68f180c7405ffd0bc52a535ae0b3f68";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/salmon-apps-0.4.0.0-r0-516046a18042871fb55a602056dad4479e1ae33efab9a21b9c5a510644384314.nix;
+        revNum = 0;
+        sha256 = "516046a18042871fb55a602056dad4479e1ae33efab9a21b9c5a510644384314";
+      };
+      default = "r0";
+    };
+  };
+  "0.4.0.1" = {
+    sha256 = "0a548a1a6ea1f19edd4c859841675444dfcdd1da0b1d912430c02ebae55a1dae";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/salmon-apps-0.4.0.1-r0-6c5e52aa98a264d0dc2136d943b7cc551f6b39f9112c6842d37258648bad0962.nix;
+        revNum = 0;
+        sha256 = "6c5e52aa98a264d0dc2136d943b7cc551f6b39f9112c6842d37258648bad0962";
+      };
+      default = "r0";
+    };
+  };
 }

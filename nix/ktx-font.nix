@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.5.0.0" = {
+    sha256 = "41265c00ed2e622b22e051b434c66b3684ea93267065b9df980154fe27a98e5c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ktx-font-0.5.0.0-r0-cfb71d10418784bb1c042c69a6efb2f01525f8c56cff5408132c1d992e526b7d.nix;
+        revNum = 0;
+        sha256 = "cfb71d10418784bb1c042c69a6efb2f01525f8c56cff5408132c1d992e526b7d";
+      };
+      default = "r0";
+    };
+  };
 }

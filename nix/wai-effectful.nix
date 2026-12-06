@@ -37,4 +37,15 @@
       default = "r0";
     };
   };
+  "1.1.0" = {
+    sha256 = "509d8500f18f42bfa82f899c34d1dea68f400d4b4a0e127ade7985d4f3650ffc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wai-effectful-1.1.0-r0-55aa22ff7d0b018efb4f2ed62026dfd6d3ea0b5e9fbc5414d8e79c54b8706346.nix;
+        revNum = 0;
+        sha256 = "55aa22ff7d0b018efb4f2ed62026dfd6d3ea0b5e9fbc5414d8e79c54b8706346";
+      };
+      default = "r0";
+    };
+  };
 }

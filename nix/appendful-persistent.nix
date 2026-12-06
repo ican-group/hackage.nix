@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "d318e59d2867e6997e9c307bb18294746c6f637991d6db5d6face24f448c5c73";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/appendful-persistent-0.2.0.0-r0-0a42995cd43da52ee65136cb116ae6a4b46ad0ccf0c144e1c114e84ebb146f55.nix;
+        revNum = 0;
+        sha256 = "0a42995cd43da52ee65136cb116ae6a4b46ad0ccf0c144e1c114e84ebb146f55";
+      };
+      default = "r0";
+    };
+  };
 }

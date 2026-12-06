@@ -55,7 +55,12 @@
         revNum = 1;
         sha256 = "db01f41e9922f5cdf9f117870313f6c81392ab4db8484494e5f387f12c970959";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/liquidhaskell-boot-0.9.12.2.1-r2-d28bc1dbe6e794b8b65e886cf4ceef31812318af8f3a098c2e43e317609f6b1a.nix;
+        revNum = 2;
+        sha256 = "d28bc1dbe6e794b8b65e886cf4ceef31812318af8f3a098c2e43e317609f6b1a";
+      };
+      default = "r2";
     };
   };
   "0.9.14.1" = {

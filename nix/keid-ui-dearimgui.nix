@@ -125,4 +125,15 @@
       default = "r0";
     };
   };
+  "0.2.1.0" = {
+    sha256 = "3af1a5aa8ef5daf001ff398069caa6c667ba3037621cde74c1498770dd5b8131";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keid-ui-dearimgui-0.2.1.0-r0-a2fe5123e962c94780dce5fa63b01e2b8505932a64573b3db5cca83b26f38283.nix;
+        revNum = 0;
+        sha256 = "a2fe5123e962c94780dce5fa63b01e2b8505932a64573b3db5cca83b26f38283";
+      };
+      default = "r0";
+    };
+  };
 }

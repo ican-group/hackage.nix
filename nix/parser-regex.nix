@@ -59,4 +59,15 @@
       default = "r1";
     };
   };
+  "0.3.1.0" = {
+    sha256 = "8482680b882672be2c031c12ccc7203d0aef61884113e19d8163eedb601d2dd1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/parser-regex-0.3.1.0-r0-1748a12bc76580a8f65830f6934405f697d6256bd2f31032ec3b6fe2f33a65e5.nix;
+        revNum = 0;
+        sha256 = "1748a12bc76580a8f65830f6934405f697d6256bd2f31032ec3b6fe2f33a65e5";
+      };
+      default = "r0";
+    };
+  };
 }

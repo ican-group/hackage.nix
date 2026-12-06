@@ -251,4 +251,15 @@
       default = "r0";
     };
   };
+  "0.2.1.0" = {
+    sha256 = "93fe4cb8ebe682b14e9f450496cff6c20a2067c55f73c0ead87d69c7d7797e45";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keid-core-0.2.1.0-r0-0cc274fba6b553783bb639a6cb5d14c884440804e0817799cabc36b186535fc1.nix;
+        revNum = 0;
+        sha256 = "0cc274fba6b553783bb639a6cb5d14c884440804e0817799cabc36b186535fc1";
+      };
+      default = "r0";
+    };
+  };
 }

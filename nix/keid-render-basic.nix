@@ -208,4 +208,15 @@
       default = "r0";
     };
   };
+  "0.2.1.0" = {
+    sha256 = "06a60901dc2c1001c0f35d88b4c6753629dca81fee2781e50fe3b3a149357d10";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keid-render-basic-0.2.1.0-r0-9658f6beac317895c9cdb7e304fe78ac0d5e886d682d09521ca4fbc3cee9965b.nix;
+        revNum = 0;
+        sha256 = "9658f6beac317895c9cdb7e304fe78ac0d5e886d682d09521ca4fbc3cee9965b";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -48,4 +48,15 @@
       default = "r0";
     };
   };
+  "0.1.2" = {
+    sha256 = "5d53eef1f3436d02016286e9b8bace8a2e51ef5f4ec655c4ec8f5a90d4dbbffb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hash-tree-0.1.2-r0-9f551c72599b2d2036874049f73da8394d367567f9361e17a664a4719fad0d7f.nix;
+        revNum = 0;
+        sha256 = "9f551c72599b2d2036874049f73da8394d367567f9361e17a664a4719fad0d7f";
+      };
+      default = "r0";
+    };
+  };
 }

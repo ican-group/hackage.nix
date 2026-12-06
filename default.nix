@@ -2961,6 +2961,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "blaze-htmx" = import ./nix/blaze-htmx.nix;
   "blaze-json" = import ./nix/blaze-json.nix;
   "blaze-markup" = import ./nix/blaze-markup.nix;
+  "blaze-markup-linear" = import ./nix/blaze-markup-linear.nix;
   "blaze-shields" = import ./nix/blaze-shields.nix;
   "blaze-svg" = import ./nix/blaze-svg.nix;
   "blaze-textual" = import ./nix/blaze-textual.nix;
@@ -10367,6 +10368,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "keid-resource-gltf" = import ./nix/keid-resource-gltf.nix;
   "keid-sound-openal" = import ./nix/keid-sound-openal.nix;
   "keid-ui-dearimgui" = import ./nix/keid-ui-dearimgui.nix;
+  "keid-ui-layout-basic" = import ./nix/keid-ui-layout-basic.nix;
   "keiki" = import ./nix/keiki.nix;
   "keiki-codec-json" = import ./nix/keiki-codec-json.nix;
   "keiki-codec-json-test" = import ./nix/keiki-codec-json-test.nix;
@@ -11709,6 +11711,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "missing-foreign" = import ./nix/missing-foreign.nix;
   "missing-py2" = import ./nix/missing-py2.nix;
   "mit-3qvpPyAi6mH" = import ./nix/mit-3qvp_Py_Ai6m_H.nix;
+  "mitchell-gravity-set" = import ./nix/mitchell-gravity-set.nix;
   "miv" = import ./nix/miv.nix;
   "mix-arrows" = import ./nix/mix-arrows.nix;
   "mixed-strategies" = import ./nix/mixed-strategies.nix;
@@ -12050,6 +12053,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "mssmt" = import ./nix/mssmt.nix;
   "mssmt-lmdb" = import ./nix/mssmt-lmdb.nix;
   "mssql-simple" = import ./nix/mssql-simple.nix;
+  "mssql-simple-entra" = import ./nix/mssql-simple-entra.nix;
   "mstate" = import ./nix/mstate.nix;
   "msu" = import ./nix/msu.nix;
   "mt19937" = import ./nix/mt19937.nix;
