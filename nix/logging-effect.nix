@@ -331,7 +331,12 @@
         revNum = 0;
         sha256 = "8d3a05efd24698b5ecdda93e6e048ba401cbb17c78d3a760d0da462a79d098aa";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/logging-effect-1.4.2-r1-152e2e6714ecfbdce66d452cae53323751971033aa7b85b0038e4253ad2e606b.nix;
+        revNum = 1;
+        sha256 = "152e2e6714ecfbdce66d452cae53323751971033aa7b85b0038e4253ad2e606b";
+      };
+      default = "r1";
     };
   };
 }

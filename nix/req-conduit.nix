@@ -137,7 +137,12 @@
         revNum = 0;
         sha256 = "c331d9e7a7bda1b611af5d176fe7f962e08b2ff3be0aa26febb75efaebd8eda0";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/req-conduit-1.0.2-r1-079e59a5e27f505fd77c77869539e23fb2c51641a9e317326f2012340e0405dd.nix;
+        revNum = 1;
+        sha256 = "079e59a5e27f505fd77c77869539e23fb2c51641a9e317326f2012340e0405dd";
+      };
+      default = "r1";
     };
   };
 }

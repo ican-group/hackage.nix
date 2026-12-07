@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.0.0.1" = {
+    sha256 = "09ea2f619e92209276f917024ed38b063fcf60386166ed13e2a07c3e5f2cf828";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/zip2tar-0.0.0.1-r0-0080301fcdfa72433bb3e237eefa65ed8eeabad1a0fa1e6c2baf124ca884bdfe.nix;
+        revNum = 0;
+        sha256 = "0080301fcdfa72433bb3e237eefa65ed8eeabad1a0fa1e6c2baf124ca884bdfe";
+      };
+      default = "r0";
+    };
+  };
 }

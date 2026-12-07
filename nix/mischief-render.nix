@@ -43,4 +43,26 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "5b3e788cabbfee576c252ca1a68731e63ab6eaa77a4ebcc87e7582b0bfacd0f6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mischief-render-0.2.0.0-r0-25ac17cccd58c34d7cd80c6a0158db60e8c4abe9c4e672ba92d610cb44fbc2a9.nix;
+        revNum = 0;
+        sha256 = "25ac17cccd58c34d7cd80c6a0158db60e8c4abe9c4e672ba92d610cb44fbc2a9";
+      };
+      default = "r0";
+    };
+  };
+  "0.2.0.1" = {
+    sha256 = "be2400361095eca9a75782c4e9ef5d2c4234bd955c1b3d0f04727a6665d93dff";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mischief-render-0.2.0.1-r0-9990c062a3987c4e253dd7d3c555281430f309223d4d06ffb6620c1c082a4698.nix;
+        revNum = 0;
+        sha256 = "9990c062a3987c4e253dd7d3c555281430f309223d4d06ffb6620c1c082a4698";
+      };
+      default = "r0";
+    };
+  };
 }

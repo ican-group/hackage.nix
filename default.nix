@@ -4064,6 +4064,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "conala-dataset" = import ./nix/conala-dataset.nix;
   "concatenative" = import ./nix/concatenative.nix;
   "conceit" = import ./nix/conceit.nix;
+  "concierge" = import ./nix/concierge.nix;
   "concise" = import ./nix/concise.nix;
   "concoct" = import ./nix/concoct.nix;
   "concorde" = import ./nix/concorde.nix;
@@ -5534,12 +5535,14 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "effectful-plugin" = import ./nix/effectful-plugin.nix;
   "effectful-poolboy" = import ./nix/effectful-poolboy.nix;
   "effectful-postgresql" = import ./nix/effectful-postgresql.nix;
+  "effectful-river" = import ./nix/effectful-river.nix;
   "effectful-st" = import ./nix/effectful-st.nix;
   "effectful-streamly" = import ./nix/effectful-streamly.nix;
   "effectful-streamly-http" = import ./nix/effectful-streamly-http.nix;
   "effectful-streamly-http-tls" = import ./nix/effectful-streamly-http-tls.nix;
   "effectful-th" = import ./nix/effectful-th.nix;
   "effectful-tracing" = import ./nix/effectful-tracing.nix;
+  "effectful-wayland" = import ./nix/effectful-wayland.nix;
   "effectful-websockets" = import ./nix/effectful-websockets.nix;
   "effectful-websockets-tls" = import ./nix/effectful-websockets-tls.nix;
   "effectful-zoo" = import ./nix/effectful-zoo.nix;
@@ -14818,6 +14821,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "regions-monadsfd" = import ./nix/regions-monadsfd.nix;
   "regions-monadstf" = import ./nix/regions-monadstf.nix;
   "regions-mtl" = import ./nix/regions-mtl.nix;
+  "regisseur" = import ./nix/regisseur.nix;
   "register-machine-typelevel" = import ./nix/register-machine-typelevel.nix;
   "registry" = import ./nix/registry.nix;
   "registry-aeson" = import ./nix/registry-aeson.nix;
@@ -15012,6 +15016,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "rhine-bayes" = import ./nix/rhine-bayes.nix;
   "rhine-gloss" = import ./nix/rhine-gloss.nix;
   "rhine-terminal" = import ./nix/rhine-terminal.nix;
+  "rhinebar" = import ./nix/rhinebar.nix;
   "rhythm-game-tutorial" = import ./nix/rhythm-game-tutorial.nix;
   "rhythmic-sequences" = import ./nix/rhythmic-sequences.nix;
   "riak" = import ./nix/riak.nix;
@@ -15043,6 +15048,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "rio-prettyprint" = import ./nix/rio-prettyprint.nix;
   "rio-process-pool" = import ./nix/rio-process-pool.nix;
   "riot" = import ./nix/riot.nix;
+  "ripp" = import ./nix/ripp.nix;
   "ripple" = import ./nix/ripple.nix;
   "ripple-federation" = import ./nix/ripple-federation.nix;
   "risc-v" = import ./nix/risc-v.nix;
@@ -15050,6 +15056,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "riscv-isa" = import ./nix/riscv-isa.nix;
   "risk-weaver" = import ./nix/risk-weaver.nix;
   "rison" = import ./nix/rison.nix;
+  "river-bindings" = import ./nix/river-bindings.nix;
+  "river-codegen" = import ./nix/river-codegen.nix;
+  "river-rhine" = import ./nix/river-rhine.nix;
   "rivers" = import ./nix/rivers.nix;
   "rivet" = import ./nix/rivet.nix;
   "rivet-adaptor-postgresql" = import ./nix/rivet-adaptor-postgresql.nix;
@@ -19047,6 +19056,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "wavefront-obj" = import ./nix/wavefront-obj.nix;
   "wavesurfer" = import ./nix/wavesurfer.nix;
   "wavy" = import ./nix/wavy.nix;
+  "wayland-client" = import ./nix/wayland-client.nix;
+  "wayland-codegen" = import ./nix/wayland-codegen.nix;
   "waypoint" = import ./nix/waypoint.nix;
   "wcwidth" = import ./nix/wcwidth.nix;
   "wd" = import ./nix/wd.nix;

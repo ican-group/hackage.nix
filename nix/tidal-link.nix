@@ -87,4 +87,15 @@
       default = "r0";
     };
   };
+  "1.2.3" = {
+    sha256 = "8d86f3469621169825d9ef2b35348776cc23333f84d61bcd9e3d7453a0d363b5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tidal-link-1.2.3-r0-30829b47a418adb7639ba10d399561d9c0aa509a0b32c8b07f71880f6e999ece.nix;
+        revNum = 0;
+        sha256 = "30829b47a418adb7639ba10d399561d9c0aa509a0b32c8b07f71880f6e999ece";
+      };
+      default = "r0";
+    };
+  };
 }

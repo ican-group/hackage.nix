@@ -364,6 +364,17 @@
       default = "r0";
     };
   };
+  "2.18.6" = {
+    sha256 = "138948b8ab4f2823fcf82695e06bdea90bdd15d47a2f225ac76f378c217b31b7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/darcs-2.18.6-r0-14403152662d1a3abf9b067567dbce7d2334894769b38c21a8b289123c6a09a3.nix;
+        revNum = 0;
+        sha256 = "14403152662d1a3abf9b067567dbce7d2334894769b38c21a8b289123c6a09a3";
+      };
+      default = "r0";
+    };
+  };
   "2.2.0" = {
     sha256 = "af8f83134f3fe559913d93137d4c6a2b9bf5270dc557bc979f6b247cc7e6d196";
     revisions = {

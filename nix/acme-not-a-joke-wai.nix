@@ -7,7 +7,12 @@
         revNum = 0;
         sha256 = "95e0562b227e6ff5a7cbc68f960e7187ec657df01e376a63871a4e10ed43f70d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/acme-not-a-joke-wai-0.1.0.0-r1-2ac88c0cc17bf0bb8a80fc10c5b0c0c209862b48cb4ff27984a6edbe153a0365.nix;
+        revNum = 1;
+        sha256 = "2ac88c0cc17bf0bb8a80fc10c5b0c0c209862b48cb4ff27984a6edbe153a0365";
+      };
+      default = "r1";
     };
   };
 }

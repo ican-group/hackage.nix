@@ -457,7 +457,12 @@
         revNum = 1;
         sha256 = "097ff59671538ebd00ddd4ab03eaf33707e6e1913d0ed7106df3108786f6c281";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/gi-soup-3.0.4-r2-8e4683f8c6e97583fca17aa7f02703523e4a33bca444609f55d41976f9d73f5b.nix;
+        revNum = 2;
+        sha256 = "8e4683f8c6e97583fca17aa7f02703523e4a33bca444609f55d41976f9d73f5b";
+      };
+      default = "r2";
     };
   };
 }

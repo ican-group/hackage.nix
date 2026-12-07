@@ -677,7 +677,12 @@
         revNum = 1;
         sha256 = "161d6405a5d73732f9b307cd90270a3a00716aa8e67104d2e6cc43790a2c3715";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/gi-javascriptcore-6.0.5-r2-39594884f2fa06d344ccc8ae94987eb276b72b6892215e5cb43deb0f6310552f.nix;
+        revNum = 2;
+        sha256 = "39594884f2fa06d344ccc8ae94987eb276b72b6892215e5cb43deb0f6310552f";
+      };
+      default = "r2";
     };
   };
 }

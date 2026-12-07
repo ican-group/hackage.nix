@@ -98,4 +98,15 @@
       default = "r0";
     };
   };
+  "4.2.1" = {
+    sha256 = "fb15e2cf83ac32c9137f6d6380d82eb1550f06899ae4ad729572bad6252ba591";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/plexus-synapse-4.2.1-r0-63e5b1d5596ec88a2a0d4b413dc8f7bbb96136eb501be0b4cac161a500973fb6.nix;
+        revNum = 0;
+        sha256 = "63e5b1d5596ec88a2a0d4b413dc8f7bbb96136eb501be0b4cac161a500973fb6";
+      };
+      default = "r0";
+    };
+  };
 }

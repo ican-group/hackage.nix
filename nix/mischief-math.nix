@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "d7dc1437953fb458014a3e1a91498f90574736f7dc2225f1818f2bade3decfa3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mischief-math-0.2.0.0-r0-dbe3c6fe6178f01b669e2648486156e560b52913a5c5023290ac0ac094ba2147.nix;
+        revNum = 0;
+        sha256 = "dbe3c6fe6178f01b669e2648486156e560b52913a5c5023290ac0ac094ba2147";
+      };
+      default = "r0";
+    };
+  };
 }

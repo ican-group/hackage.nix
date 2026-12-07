@@ -78,7 +78,12 @@
         revNum = 1;
         sha256 = "3c47771076e68338cc11b958f1080024af72d057eb0725b6e46917558e49ff59";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/yaya-quickcheck-1.0.0.0-r2-04f20ba01e585b94ed3e771910ef1d27a18059762d397e8b257da5193bee61d0.nix;
+        revNum = 2;
+        sha256 = "04f20ba01e585b94ed3e771910ef1d27a18059762d397e8b257da5193bee61d0";
+      };
+      default = "r2";
     };
   };
 }

@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.3.0.1" = {
+    sha256 = "36b212b63ee2498e602e42e71e490c70293d38d8b288d9d8d9d3b59febb88c0b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/linkcheck-0.3.0.1-r0-c25601a07948a1df117386db1131838faca36d90356b2665db459b8240919228.nix;
+        revNum = 0;
+        sha256 = "c25601a07948a1df117386db1131838faca36d90356b2665db459b8240919228";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -578,6 +578,17 @@
       default = "r0";
     };
   };
+  "2999.20.2.2" = {
+    sha256 = "1c6b096c80ced0eaf68f2a52292bbedd3cf588fff0e129cff3872eb5bf12773d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/graphviz-2999.20.2.2-r0-8f6e79c72d712749dc575a61c35fd1333d7e055ba51d922abf2edc4a48dcf1ca.nix;
+        revNum = 0;
+        sha256 = "8f6e79c72d712749dc575a61c35fd1333d7e055ba51d922abf2edc4a48dcf1ca";
+      };
+      default = "r0";
+    };
+  };
   "2999.5.0.0" = {
     sha256 = "50df82bd98228c0aa7cd05ed043c9f8958e2fde6594aff43dd3ac424b894c7b3";
     revisions = {

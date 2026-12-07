@@ -446,7 +446,12 @@
         revNum = 1;
         sha256 = "43f7e6f2d71a4f6b8b2b17c1790ba3a9f4f5bd781a2713d0343a9a491010957e";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/gi-gdk-4.0.10-r2-65562eb879b343f84323cddb3258de0e424384156395d2002bfa28a42ebeb865.nix;
+        revNum = 2;
+        sha256 = "65562eb879b343f84323cddb3258de0e424384156395d2002bfa28a42ebeb865";
+      };
+      default = "r2";
     };
   };
   "4.0.2" = {

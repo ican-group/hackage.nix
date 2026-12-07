@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "418cf084c1948286e4f04160b1b0a9c77417ee5dbbbfbc4e77c9cd96db593e78";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mischief-0.2.0.0-r0-dd3f36e20b999dd08a0ac9811a4da43c0cb2e1d84db397bc11d028afd35ad5fd.nix;
+        revNum = 0;
+        sha256 = "dd3f36e20b999dd08a0ac9811a4da43c0cb2e1d84db397bc11d028afd35ad5fd";
+      };
+      default = "r0";
+    };
+  };
 }
