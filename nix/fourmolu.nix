@@ -291,6 +291,17 @@
       default = "r0";
     };
   };
+  "0.21.1.0" = {
+    sha256 = "5c7e4cb1b5933c0c158ab177baa43b19e8d9ab71ff4106ee0f7e2ee7a7f7717e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fourmolu-0.21.1.0-r0-e55d90c322af34c1326b67fd974f679322d4f44a2605672d7de9ea2be25de726.nix;
+        revNum = 0;
+        sha256 = "e55d90c322af34c1326b67fd974f679322d4f44a2605672d7de9ea2be25de726";
+      };
+      default = "r0";
+    };
+  };
   "0.3.0.0" = {
     sha256 = "ba7201c78ee61665eaf1fce10cd297dd5383d36053cd3984e41a5094d96e096d";
     revisions = {

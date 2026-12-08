@@ -406,4 +406,26 @@
       default = "r0";
     };
   };
+  "0.3.8.0" = {
+    sha256 = "edf61a928cc23179d8783ba559c83e70997f188cd881569fba4d22e0471c2af1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/yamlscript-0.3.8.0-r0-18d1799ba4dc004dc91167357351ca738879bd1531113480430e80d01922b32d.nix;
+        revNum = 0;
+        sha256 = "18d1799ba4dc004dc91167357351ca738879bd1531113480430e80d01922b32d";
+      };
+      default = "r0";
+    };
+  };
+  "0.3.9.0" = {
+    sha256 = "faccc9d3e4be1e305c07bdf51d91a227c693f1c948a56ed1f56c79355dfdac27";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/yamlscript-0.3.9.0-r0-32fa502aa0aea3d28ce881476407f40c4851924fe0c554f5563b88ce684eabfd.nix;
+        revNum = 0;
+        sha256 = "32fa502aa0aea3d28ce881476407f40c4851924fe0c554f5563b88ce684eabfd";
+      };
+      default = "r0";
+    };
+  };
 }

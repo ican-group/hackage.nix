@@ -144,7 +144,12 @@
         revNum = 0;
         sha256 = "b92607e3161c57c2cc7561caf13448a45f17399064e2aeaf5fbe8f5f9b3e3481";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/ms-tds-0.4.1.0-r1-27a434b62822dd02423437b52257da7ca017656c16bddea39a7642501c2eeb6f.nix;
+        revNum = 1;
+        sha256 = "27a434b62822dd02423437b52257da7ca017656c16bddea39a7642501c2eeb6f";
+      };
+      default = "r1";
     };
   };
   "0.5.0.0" = {
@@ -155,7 +160,12 @@
         revNum = 0;
         sha256 = "98addc167882b8bbcd0ef8ef422f79a780719f160612e9dbfe698808dbd101c4";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/ms-tds-0.5.0.0-r1-c0c31cb0ee6c3a3930baed9d3956bd29679aeefc650161531c2a33daa78fdb6f.nix;
+        revNum = 1;
+        sha256 = "c0c31cb0ee6c3a3930baed9d3956bd29679aeefc650161531c2a33daa78fdb6f";
+      };
+      default = "r1";
     };
   };
 }

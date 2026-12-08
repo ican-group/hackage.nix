@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "0.2.1.0" = {
+    sha256 = "6f93ee182def3c892e7d5c00f365a485a0a82c28fef640f772a21e48d063345d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mitchell-gravity-set-0.2.1.0-r0-396993a7c94b112ebe6ee9731d5da4ca15ef0a72cdfec549768f24bbaedd3c9f.nix;
+        revNum = 0;
+        sha256 = "396993a7c94b112ebe6ee9731d5da4ca15ef0a72cdfec549768f24bbaedd3c9f";
+      };
+      default = "r0";
+    };
+  };
 }

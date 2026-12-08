@@ -1,0 +1,24 @@
+{
+  "0.1.0.0" = {
+    sha256 = "aeaeb0b71088129f48825b7a8bd3430c3e86f3db04d79032acee4ed5499776f3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fixfold-blocks-0.1.0.0-r0-f03e419f332c978a71dcab5d866d96661f2dabadc71950a8f64badaa87ed6c46.nix;
+        revNum = 0;
+        sha256 = "f03e419f332c978a71dcab5d866d96661f2dabadc71950a8f64badaa87ed6c46";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.1.0" = {
+    sha256 = "c17eb1bd73b0963798e263898e529255b07ee49a4c1485dba76de723701c4c77";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fixfold-blocks-0.1.1.0-r0-7094704a1358511346bd3d2f95ba258e4cdefa73124b0757328e203de150fa4f.nix;
+        revNum = 0;
+        sha256 = "7094704a1358511346bd3d2f95ba258e4cdefa73124b0757328e203de150fa4f";
+      };
+      default = "r0";
+    };
+  };
+}

@@ -681,4 +681,15 @@
       default = "r0";
     };
   };
+  "4.5.0" = {
+    sha256 = "6e712d1c2650320fffc84daf0d8ca6e9085a2d1f7d266fb92d90d2c1a8711afc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cpsa-4.5.0-r0-ff49b6ecee3f06b0e6aa9914846933448f3d7f8a2cf73ef7db4386cc8db51819.nix;
+        revNum = 0;
+        sha256 = "ff49b6ecee3f06b0e6aa9914846933448f3d7f8a2cf73ef7db4386cc8db51819";
+      };
+      default = "r0";
+    };
+  };
 }

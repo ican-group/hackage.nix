@@ -164,4 +164,15 @@
       default = "r0";
     };
   };
+  "0.5.3.0" = {
+    sha256 = "81c7d75d453f55e9a370541b31184d30e124c746c42b51fa0a7faf29cde61ba1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/monoidmap-internal-0.5.3.0-r0-8a4d3366d796b02166abcacc30d7845ead8c3b414292830a913af75a2cdcc7cb.nix;
+        revNum = 0;
+        sha256 = "8a4d3366d796b02166abcacc30d7845ead8c3b414292830a913af75a2cdcc7cb";
+      };
+      default = "r0";
+    };
+  };
 }

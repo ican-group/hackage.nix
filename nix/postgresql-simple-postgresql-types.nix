@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "116d2deea2cbc4e8a986150503dc78084937c0e3f670509419008d9030593722";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/postgresql-simple-postgresql-types-0.2.0.0-r0-d432e8fddb60b7bbc403cea0418c5f62f250695c0a17fce84fb5248fd0870c46.nix;
+        revNum = 0;
+        sha256 = "d432e8fddb60b7bbc403cea0418c5f62f250695c0a17fce84fb5248fd0870c46";
+      };
+      default = "r0";
+    };
+  };
 }

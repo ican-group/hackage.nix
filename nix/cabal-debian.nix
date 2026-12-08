@@ -1189,4 +1189,15 @@
       default = "r1";
     };
   };
+  "5.5.2" = {
+    sha256 = "1567a92c47d4b59f45d6b885ee34d018caa85f95f315f8fbeb6a4ddd8ce84b5e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cabal-debian-5.5.2-r0-8222872fa09935eaad0affa42f09d28a9cc06e5b9388949a9d1b24f27647e7c9.nix;
+        revNum = 0;
+        sha256 = "8222872fa09935eaad0affa42f09d28a9cc06e5b9388949a9d1b24f27647e7c9";
+      };
+      default = "r0";
+    };
+  };
 }

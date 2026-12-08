@@ -263,4 +263,15 @@
       default = "r0";
     };
   };
+  "0.5.0.4" = {
+    sha256 = "7283d70738f3f8f444ecd41873acf88fbf7ae367faf32b86cae96573b5f3f376";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/postgresql-syntax-0.5.0.4-r0-6a978f0c9e51ba230464818ebc27b4e65fbf865df9c9784f28e294b6bcdcbf27.nix;
+        revNum = 0;
+        sha256 = "6a978f0c9e51ba230464818ebc27b4e65fbf865df9c9784f28e294b6bcdcbf27";
+      };
+      default = "r0";
+    };
+  };
 }

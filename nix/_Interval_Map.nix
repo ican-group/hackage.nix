@@ -318,4 +318,15 @@
       default = "r0";
     };
   };
+  "0.7.0.0" = {
+    sha256 = "3c0784adda4b7a77d7f9ef354b351a6b6288450b15fd55e658a5df0c08a31239";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/IntervalMap-0.7.0.0-r0-b6c42f1ff17e4fa8e73dc8115538cbf8cbdb4d35f9e319c0a3af82eeeb2a9e27.nix;
+        revNum = 0;
+        sha256 = "b6c42f1ff17e4fa8e73dc8115538cbf8cbdb4d35f9e319c0a3af82eeeb2a9e27";
+      };
+      default = "r0";
+    };
+  };
 }

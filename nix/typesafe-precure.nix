@@ -98,6 +98,17 @@
       default = "r0";
     };
   };
+  "0.13.0.1" = {
+    sha256 = "97563a194de509252f9518c7a8fb90d5f01ff17f085759fdef5c9db23f6cd928";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/typesafe-precure-0.13.0.1-r0-947ce3094f9b0be7327a861816f97f7de34960cb72b7e6eb10cf2d979b392084.nix;
+        revNum = 0;
+        sha256 = "947ce3094f9b0be7327a861816f97f7de34960cb72b7e6eb10cf2d979b392084";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "f024a0c5a135b2ffbaf4ae97d9614d6f0d09652327061ba134f1c4b38e4b130e";
     revisions = {

@@ -329,4 +329,15 @@
       default = "r0";
     };
   };
+  "0.2.3.1" = {
+    sha256 = "ddd07502094f6bfd700bc8c8f85b4006896dcea771db5b09aa28c7e8ea9ac178";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/benchpress-0.2.3.1-r0-18c2bf27a91691b94368c84168994038600fa7f1a5eaf739cb5564418a368fe2.nix;
+        revNum = 0;
+        sha256 = "18c2bf27a91691b94368c84168994038600fa7f1a5eaf739cb5564418a368fe2";
+      };
+      default = "r0";
+    };
+  };
 }

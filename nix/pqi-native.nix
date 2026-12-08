@@ -241,6 +241,17 @@
       default = "r0";
     };
   };
+  "1.0.1.19" = {
+    sha256 = "83695a63014f6a7fd1066dc2150f5b8a17b8da508858bdc3667aaab2b9585c5c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pqi-native-1.0.1.19-r0-982f7a55325b6f7c8f54d579c00b364b1064689a3a45fb1814f57ec48f4961da.nix;
+        revNum = 0;
+        sha256 = "982f7a55325b6f7c8f54d579c00b364b1064689a3a45fb1814f57ec48f4961da";
+      };
+      default = "r0";
+    };
+  };
   "1.0.1.2" = {
     sha256 = "0a868d3d14841ebe554f301ea1eaf5305e558748460b0b4808c13b6b0081e4ca";
     revisions = {

@@ -215,7 +215,12 @@
         revNum = 0;
         sha256 = "9e6c64db6fe220d72532a37e91d534987bc9f4a55247df601f704e3dc76e7c2f";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/mssql-simple-0.6.1.0-r1-7a9bc4697725d5e98a7d4cffc5c68967f5dbf2ce2301dba6c1447184e7949129.nix;
+        revNum = 1;
+        sha256 = "7a9bc4697725d5e98a7d4cffc5c68967f5dbf2ce2301dba6c1447184e7949129";
+      };
+      default = "r1";
     };
   };
   "0.7.0.0" = {
@@ -226,7 +231,12 @@
         revNum = 0;
         sha256 = "24755080b3c4ca3b03d5eaf3e48e4dee1227f9acd26ea7862e56496631062cdb";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/mssql-simple-0.7.0.0-r1-2c9ff546dfa476908a7b8794889b48e1a7898d4053a4a641ff61231336b9d817.nix;
+        revNum = 1;
+        sha256 = "2c9ff546dfa476908a7b8794889b48e1a7898d4053a4a641ff61231336b9d817";
+      };
+      default = "r1";
     };
   };
   "0.7.1.0" = {
@@ -236,6 +246,33 @@
         nix = import ../hackage/mssql-simple-0.7.1.0-r0-3c92854ea9f49e74e6eae2af7a087fafb6bdfecc2cc9c50118538bf7816e239b.nix;
         revNum = 0;
         sha256 = "3c92854ea9f49e74e6eae2af7a087fafb6bdfecc2cc9c50118538bf7816e239b";
+      };
+      r1 = {
+        nix = import ../hackage/mssql-simple-0.7.1.0-r1-0aa6e48b36b4b64f1e0c4cafffebbbdf29cf00a599cb0da4ad86a1e97f5a06fd.nix;
+        revNum = 1;
+        sha256 = "0aa6e48b36b4b64f1e0c4cafffebbbdf29cf00a599cb0da4ad86a1e97f5a06fd";
+      };
+      default = "r1";
+    };
+  };
+  "0.7.1.1" = {
+    sha256 = "4ab7fb0deb25d978fa0ba19c0a029ef89cd8b328968dbbb1ff4641e076a43551";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mssql-simple-0.7.1.1-r0-443bb77eb671ed35157fdc182e533eb52efd706705d85cf004d21c23c116c479.nix;
+        revNum = 0;
+        sha256 = "443bb77eb671ed35157fdc182e533eb52efd706705d85cf004d21c23c116c479";
+      };
+      default = "r0";
+    };
+  };
+  "0.7.2.0" = {
+    sha256 = "b81221cdd04ab6af6139d2a6b9d1e649372a73d45a419fc8acfd891930ca1796";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mssql-simple-0.7.2.0-r0-f435fe99373401e7e00bdf47d9da63003bad5e0dedc560a4125a8cf433e46fd9.nix;
+        revNum = 0;
+        sha256 = "f435fe99373401e7e00bdf47d9da63003bad5e0dedc560a4125a8cf433e46fd9";
       };
       default = "r0";
     };

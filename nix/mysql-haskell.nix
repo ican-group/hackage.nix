@@ -422,4 +422,15 @@
       default = "r0";
     };
   };
+  "1.6.1" = {
+    sha256 = "870727a17e61757a2a5a4bed0e472da115c884a65e0e2ec24a0e8ee14ff14f7f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mysql-haskell-1.6.1-r0-353555f57e84d397214ca60df4215bc536ce50558a4ee5d1081c4de7a38f47dc.nix;
+        revNum = 0;
+        sha256 = "353555f57e84d397214ca60df4215bc536ce50558a4ee5d1081c4de7a38f47dc";
+      };
+      default = "r0";
+    };
+  };
 }

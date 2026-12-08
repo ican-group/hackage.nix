@@ -481,6 +481,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "HCard" = import ./nix/_H_Card.nix;
   "HCodecs" = import ./nix/_H_Codecs.nix;
   "HDBC" = import ./nix/_H_D_B_C.nix;
+  "HDBC-mssql" = import ./nix/_H_D_B_C-mssql.nix;
   "HDBC-mysql" = import ./nix/_H_D_B_C-mysql.nix;
   "HDBC-odbc" = import ./nix/_H_D_B_C-odbc.nix;
   "HDBC-postgresql" = import ./nix/_H_D_B_C-postgresql.nix;
@@ -4242,6 +4243,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "control" = import ./nix/control.nix;
   "control-block" = import ./nix/control-block.nix;
   "control-bool" = import ./nix/control-bool.nix;
+  "control-claude" = import ./nix/control-claude.nix;
   "control-dotdotdot" = import ./nix/control-dotdotdot.nix;
   "control-dsl" = import ./nix/control-dsl.nix;
   "control-event" = import ./nix/control-event.nix;
@@ -6218,6 +6220,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "fixedwidth-hs" = import ./nix/fixedwidth-hs.nix;
   "fixer" = import ./nix/fixer.nix;
   "fixfile" = import ./nix/fixfile.nix;
+  "fixfold" = import ./nix/fixfold.nix;
+  "fixfold-blocks" = import ./nix/fixfold-blocks.nix;
   "fixhs" = import ./nix/fixhs.nix;
   "fixie" = import ./nix/fixie.nix;
   "fixplate" = import ./nix/fixplate.nix;
@@ -13330,6 +13334,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "persistent-map" = import ./nix/persistent-map.nix;
   "persistent-migration" = import ./nix/persistent-migration.nix;
   "persistent-mongoDB" = import ./nix/persistent-mongo_D_B.nix;
+  "persistent-mssql" = import ./nix/persistent-mssql.nix;
   "persistent-mtl" = import ./nix/persistent-mtl.nix;
   "persistent-mysql" = import ./nix/persistent-mysql.nix;
   "persistent-mysql-haskell" = import ./nix/persistent-mysql-haskell.nix;
@@ -14519,6 +14524,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "random-tree" = import ./nix/random-tree.nix;
   "random-variates" = import ./nix/random-variates.nix;
   "randomgen" = import ./nix/randomgen.nix;
+  "randomized-median" = import ./nix/randomized-median.nix;
   "randproc" = import ./nix/randproc.nix;
   "randsolid" = import ./nix/randsolid.nix;
   "range" = import ./nix/range.nix;
@@ -16079,6 +16085,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "skylighting-format-typst" = import ./nix/skylighting-format-typst.nix;
   "skylighting-lucid" = import ./nix/skylighting-lucid.nix;
   "skylighting-modding" = import ./nix/skylighting-modding.nix;
+  "skyline" = import ./nix/skyline.nix;
   "skype4hs" = import ./nix/skype4hs.nix;
   "skypelogexport" = import ./nix/skypelogexport.nix;
   "slab" = import ./nix/slab.nix;
