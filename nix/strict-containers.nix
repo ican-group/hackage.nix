@@ -42,4 +42,15 @@
       default = "r0";
     };
   };
+  "0.2.2" = {
+    sha256 = "c9e50780651f717fd3071cdfddb8df73fd893e1c11a5216aa268d73de4472fd9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/strict-containers-0.2.2-r0-f2b0201b872a66b5d32a308bc9026cfd54ef48bbbb072215c065a180dd0d5bf1.nix;
+        revNum = 0;
+        sha256 = "f2b0201b872a66b5d32a308bc9026cfd54ef48bbbb072215c065a180dd0d5bf1";
+      };
+      default = "r0";
+    };
+  };
 }

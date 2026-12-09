@@ -109,4 +109,15 @@
       default = "r0";
     };
   };
+  "0.4.4.0" = {
+    sha256 = "14a5e640fcaa23ee0eaa2f1d2b0c05ce79ebfd1fb198fe4216f79633823cec56";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/llm-simple-0.4.4.0-r0-2b65eb805be9c66177f94b61b2dcbfdab4d6073314d5a92017171d448771040b.nix;
+        revNum = 0;
+        sha256 = "2b65eb805be9c66177f94b61b2dcbfdab4d6073314d5a92017171d448771040b";
+      };
+      default = "r0";
+    };
+  };
 }

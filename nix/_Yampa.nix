@@ -417,6 +417,17 @@
       default = "r0";
     };
   };
+  "0.15.2" = {
+    sha256 = "faecda8699bfe8bb94768b2a19664c4aa1c89a565a877c83776e1e7c27946093";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/Yampa-0.15.2-r0-414b3a6bccefa67fc97ceb016d80184a2a4f58700bee61863e38ac9944bfdebb.nix;
+        revNum = 0;
+        sha256 = "414b3a6bccefa67fc97ceb016d80184a2a4f58700bee61863e38ac9944bfdebb";
+      };
+      default = "r0";
+    };
+  };
   "0.9.1.1" = {
     sha256 = "79d7e0eda11b6b56a092a094a1e5968905b517526a0dcbd3e8c84ea14c659588";
     revisions = {

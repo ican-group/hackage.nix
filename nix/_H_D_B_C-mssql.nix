@@ -10,4 +10,26 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "945e75f7c3fec6ddc07ffcc1cd995ad80fbde11d9a9d2eb53aa6eb2e9fd9666e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/HDBC-mssql-0.1.1.0-r0-b2fca6f51110cf11add2ef0f0ba96a52706fdc3d70a632e138ba39201f941dd7.nix;
+        revNum = 0;
+        sha256 = "b2fca6f51110cf11add2ef0f0ba96a52706fdc3d70a632e138ba39201f941dd7";
+      };
+      default = "r0";
+    };
+  };
+  "0.2.0.0" = {
+    sha256 = "8bc3ee2bf3180c06aa4f591fb17ab40cf66559e05d65c49b9af6530f30d7855b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/HDBC-mssql-0.2.0.0-r0-8e6bfd5e9f6c83dfa34b90d5b50eec1d15017b87b4d48b43cd5b18fe23e055d7.nix;
+        revNum = 0;
+        sha256 = "8e6bfd5e9f6c83dfa34b90d5b50eec1d15017b87b4d48b43cd5b18fe23e055d7";
+      };
+      default = "r0";
+    };
+  };
 }

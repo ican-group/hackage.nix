@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "a3bf235b07a785702f63cb1c5ce6db711f3a0b4ca8ad3237eb5f2b946280bc47";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/holeyexp-0.4.0.0-r0-c447a3486c4d9580deffc11d2ab74b244717571decec473c4d24bea4b034a6ef.nix;
+        revNum = 0;
+        sha256 = "c447a3486c4d9580deffc11d2ab74b244717571decec473c4d24bea4b034a6ef";
+      };
+      default = "r0";
+    };
+  };
 }

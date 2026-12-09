@@ -97,4 +97,15 @@
       default = "r0";
     };
   };
+  "1.3.0" = {
+    sha256 = "d84374439881894625805de193f2939d0e87a815aa28f92119c177e026878795";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/grapesy-1.3.0-r0-9a51f081e57c6159c7e1bf37c82419ea764b432c0d1952c870a1ceadd8b1728d.nix;
+        revNum = 0;
+        sha256 = "9a51f081e57c6159c7e1bf37c82419ea764b432c0d1952c870a1ceadd8b1728d";
+      };
+      default = "r0";
+    };
+  };
 }

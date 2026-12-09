@@ -252,6 +252,17 @@
       default = "r0";
     };
   };
+  "0.15.2" = {
+    sha256 = "85f12bc7633668dd2c970cf34e6d470bae8e59e0c35558f1491dc166cb8746d4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/yampa-test-0.15.2-r0-91214ca12cac0c7215bb80fb4c1316b3b342e7e2c2aedd6a2f8ad3ea19e8ebe0.nix;
+        revNum = 0;
+        sha256 = "91214ca12cac0c7215bb80fb4c1316b3b342e7e2c2aedd6a2f8ad3ea19e8ebe0";
+      };
+      default = "r0";
+    };
+  };
   "0.2" = {
     sha256 = "bb6c0e35ace84c7af078e9a5bcba8822f86092ee6b1380af06d0266ffb540d0c";
     revisions = {

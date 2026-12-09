@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "aead216cb32ef607c9d65728523917c47c6d528956e896f51a90596ec2f788b5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wav-0.3.0.0-r0-a8f5e7fd927e6e815ca8b968918fba603f55551b6a109f552373ed27d07f4aa1.nix;
+        revNum = 0;
+        sha256 = "a8f5e7fd927e6e815ca8b968918fba603f55551b6a109f552373ed27d07f4aa1";
+      };
+      default = "r0";
+    };
+  };
 }

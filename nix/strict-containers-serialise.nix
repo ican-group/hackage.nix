@@ -26,4 +26,15 @@
       default = "r1";
     };
   };
+  "0.2.1" = {
+    sha256 = "9bd1ffe36ccd803064caee424294e7ab1b08c835a7a7d7f51c99a55bacf2c4f3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/strict-containers-serialise-0.2.1-r0-15fec195bc25e9b57796e7a00e72eed919bfc4f605d0d34dec34fa2d517dc8f7.nix;
+        revNum = 0;
+        sha256 = "15fec195bc25e9b57796e7a00e72eed919bfc4f605d0d34dec34fa2d517dc8f7";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -2302,6 +2302,14 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "asic" = import ./nix/asic.nix;
   "asif" = import ./nix/asif.nix;
   "asil" = import ./nix/asil.nix;
+  "ask" = import ./nix/ask.nix;
+  "ask-cli" = import ./nix/ask-cli.nix;
+  "ask-core" = import ./nix/ask-core.nix;
+  "ask-db" = import ./nix/ask-db.nix;
+  "ask-db-postgres" = import ./nix/ask-db-postgres.nix;
+  "ask-db-sqlite" = import ./nix/ask-db-sqlite.nix;
+  "ask-http" = import ./nix/ask-http.nix;
+  "ask-validation" = import ./nix/ask-validation.nix;
   "asn" = import ./nix/asn.nix;
   "asn1-ber-syntax" = import ./nix/asn1-ber-syntax.nix;
   "asn1-codec" = import ./nix/asn1-codec.nix;
@@ -2354,9 +2362,12 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "asynchronous-exceptions" = import ./nix/asynchronous-exceptions.nix;
   "atelier-core" = import ./nix/atelier-core.nix;
   "atelier-db" = import ./nix/atelier-db.nix;
+  "atelier-filesystem" = import ./nix/atelier-filesystem.nix;
   "atelier-monitoring" = import ./nix/atelier-monitoring.nix;
+  "atelier-path" = import ./nix/atelier-path.nix;
   "atelier-prelude" = import ./nix/atelier-prelude.nix;
   "atelier-testing" = import ./nix/atelier-testing.nix;
+  "atelier-time-units-json" = import ./nix/atelier-time-units-json.nix;
   "atelier-typed-process" = import ./nix/atelier-typed-process.nix;
   "aterm" = import ./nix/aterm.nix;
   "aterm-utils" = import ./nix/aterm-utils.nix;

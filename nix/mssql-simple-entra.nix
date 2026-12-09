@@ -7,7 +7,12 @@
         revNum = 0;
         sha256 = "666ba629e70b71f70114c05459caf908862cb20e7d33875db719bb802193a031";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/mssql-simple-entra-0.1.0.0-r1-6a4f2311bb6e702a1932ed0b22541de03696d9e5a18569346e3dd9743b115b1e.nix;
+        revNum = 1;
+        sha256 = "6a4f2311bb6e702a1932ed0b22541de03696d9e5a18569346e3dd9743b115b1e";
+      };
+      default = "r1";
     };
   };
 }

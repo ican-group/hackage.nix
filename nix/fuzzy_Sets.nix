@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "1.1.1" = {
+    sha256 = "bca884677043680600ab36ebe77acb0c7bd61de800854bd3e3f81c46736b2e81";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fuzzySets-1.1.1-r0-10a8b2b478278ee24d59a4a21af8688f252c5ded4d3db8abbb4df00e5d440220.nix;
+        revNum = 0;
+        sha256 = "10a8b2b478278ee24d59a4a21af8688f252c5ded4d3db8abbb4df00e5d440220";
+      };
+      default = "r0";
+    };
+  };
 }

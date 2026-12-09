@@ -64,6 +64,17 @@
       default = "r1";
     };
   };
+  "0.5.0.0" = {
+    sha256 = "e44cd83f8efa78639f3419b2dd322dd84bdd1e29107a3bab48661b20c1816695";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/atelier-core-0.5.0.0-r0-291db110b430d75fbf930a4a3d89f6b759a32761a6cb45747feb24487df8ee7a.nix;
+        revNum = 0;
+        sha256 = "291db110b430d75fbf930a4a3d89f6b759a32761a6cb45747feb24487df8ee7a";
+      };
+      default = "r0";
+    };
+  };
   "0.6.0.0" = {
     sha256 = "25233d0da4b0caa25553f5175219504f916775e5c27bdd202570d8267a7d3044";
     revisions = {

@@ -593,6 +593,17 @@
       default = "r1";
     };
   };
+  "1.3.24" = {
+    sha256 = "5880fd0be878f1c4f2d33b16932d684cb8146ad973b8dd6d13d9214ae6d5dabb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-iadd-1.3.24-r0-3de3a4e494212cb131acd54fdb82b009d0d9b1f6037f079dae4ca81f14430c6c.nix;
+        revNum = 0;
+        sha256 = "3de3a4e494212cb131acd54fdb82b009d0d9b1f6037f079dae4ca81f14430c6c";
+      };
+      default = "r0";
+    };
+  };
   "1.3.3" = {
     sha256 = "3d025a17c7e973a42dca8aee8925f97c6574de52c50de10f0ec6bcecb1f0a53a";
     revisions = {

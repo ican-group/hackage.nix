@@ -125,4 +125,15 @@
       default = "r0";
     };
   };
+  "1.1.5.0" = {
+    sha256 = "f59383c03561507a9dcb8ae3f1c70779b5ae29716bcae412989127bfeb6ff35f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/futhark-data-1.1.5.0-r0-2c5a997b1d218a6c1f9622d956cd33d32fb12dcb734554710ec8696c805fee23.nix;
+        revNum = 0;
+        sha256 = "2c5a997b1d218a6c1f9622d956cd33d32fb12dcb734554710ec8696c805fee23";
+      };
+      default = "r0";
+    };
+  };
 }

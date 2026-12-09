@@ -194,4 +194,15 @@
       default = "r0";
     };
   };
+  "1.6.2.0" = {
+    sha256 = "009185932ab2597db719975959d89b201b0e77f06ae5e31a92de4ca5cccde6d1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-parquet-1.6.2.0-r0-f47aeaff31fe3b8a5cbcc7acb4edfdd181474f66833fc6fe471a5faaaacd8141.nix;
+        revNum = 0;
+        sha256 = "f47aeaff31fe3b8a5cbcc7acb4edfdd181474f66833fc6fe471a5faaaacd8141";
+      };
+      default = "r0";
+    };
+  };
 }
