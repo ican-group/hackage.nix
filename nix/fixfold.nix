@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "089e881d4eccde6794a589e8c6c20fde28536d730b4c7574e58655dec6e82132";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fixfold-0.2.0.0-r0-636afecd00fdec84878aa2e8d8a21e24823eed5083d2bc405f72498e7c7b9eda.nix;
+        revNum = 0;
+        sha256 = "636afecd00fdec84878aa2e8d8a21e24823eed5083d2bc405f72498e7c7b9eda";
+      };
+      default = "r0";
+    };
+  };
 }

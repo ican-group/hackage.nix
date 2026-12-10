@@ -458,4 +458,26 @@
       default = "r0";
     };
   };
+  "1.8.1" = {
+    sha256 = "64fd2422dd5a30659ea43d14e6665b708fe82da7f8a928da2fd617115409eeb7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/iproute-1.8.1-r0-7d746c1f291faba3d93359a269fc9e2bee9e29e0263c2fc6e3445fad20ec0477.nix;
+        revNum = 0;
+        sha256 = "7d746c1f291faba3d93359a269fc9e2bee9e29e0263c2fc6e3445fad20ec0477";
+      };
+      default = "r0";
+    };
+  };
+  "1.8.2" = {
+    sha256 = "5a0a702557ff62ed08db4ec7f3a90d2948297e8897b9ddfa02f6f7567640143e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/iproute-1.8.2-r0-06608bc4fde75625c14c75ba794d0d4602467b35e64326be28f209733b0ce920.nix;
+        revNum = 0;
+        sha256 = "06608bc4fde75625c14c75ba794d0d4602467b35e64326be28f209733b0ce920";
+      };
+      default = "r0";
+    };
+  };
 }

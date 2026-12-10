@@ -21,4 +21,26 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "e7b222bffcf6048daf3d29426124304247235ff5fd9e5a669e738e7cdd2b65b3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/packstream-bolt-0.1.1.0-r0-e529990c25754c63ae6c68ad81fa83dac9d2b8e2188925f587dcdd470a56685d.nix;
+        revNum = 0;
+        sha256 = "e529990c25754c63ae6c68ad81fa83dac9d2b8e2188925f587dcdd470a56685d";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.2.0" = {
+    sha256 = "5e5cb7cdaf7c2f2458de11460426b62684524a6243382e286777d1dbf99baad5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/packstream-bolt-0.1.2.0-r0-71bd9f3b7b8e3458f05fe40c2df9c6bf576fab565b5dcfbe99ebdbe6bf89a2ba.nix;
+        revNum = 0;
+        sha256 = "71bd9f3b7b8e3458f05fe40c2df9c6bf576fab565b5dcfbe99ebdbe6bf89a2ba";
+      };
+      default = "r0";
+    };
+  };
 }

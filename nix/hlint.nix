@@ -2725,6 +2725,17 @@
       default = "r0";
     };
   };
+  "3.11" = {
+    sha256 = "22203a596f73b9041b7345a5716ab81a3bdcff00abe97ca9d45e8066451fdc76";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hlint-3.11-r0-d898f2e85100afeaba8e812b57b560720c7ff60511bc258eed4a1ac35a5da01d.nix;
+        revNum = 0;
+        sha256 = "d898f2e85100afeaba8e812b57b560720c7ff60511bc258eed4a1ac35a5da01d";
+      };
+      default = "r0";
+    };
+  };
   "3.2" = {
     sha256 = "3ff4143310971e3f9d3c37c4507dd1d8cbe901f5f9aae597105b64dec0f06a3c";
     revisions = {

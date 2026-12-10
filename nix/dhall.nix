@@ -971,7 +971,12 @@
         revNum = 1;
         sha256 = "2ccea5f3b70aee76e7815dd7dc3a93cda76863586ce93fb7c11dd7a236ef9d1f";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/dhall-1.42.3-r2-cffee81283c03d97228cb00c345d57ec479f1833a408d5bfa41269600a822965.nix;
+        revNum = 2;
+        sha256 = "cffee81283c03d97228cb00c345d57ec479f1833a408d5bfa41269600a822965";
+      };
+      default = "r2";
     };
   };
   "1.5.0" = {

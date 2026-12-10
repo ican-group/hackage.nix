@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "05b1e90df39e08834af1f785704922a2ba56bb4a0a14ec2095f48c0eabb43272";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/bolty-0.3.0.0-r0-1c2f7b2bc77d04561c23dec8fa5f7231d5af29bef5a7384109a1f89da77616cd.nix;
+        revNum = 0;
+        sha256 = "1c2f7b2bc77d04561c23dec8fa5f7231d5af29bef5a7384109a1f89da77616cd";
+      };
+      default = "r0";
+    };
+  };
 }

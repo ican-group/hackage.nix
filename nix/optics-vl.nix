@@ -42,4 +42,15 @@
       default = "r1";
     };
   };
+  "0.3" = {
+    sha256 = "eeeadc7858975a42b08943b7fcd72066b349eb7c26cf2df6fde40ffb4cea4092";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/optics-vl-0.3-r0-49cbf4eebab724f15d345900131abc466f996ce64f0b8cec473a7c1a76ce7af7.nix;
+        revNum = 0;
+        sha256 = "49cbf4eebab724f15d345900131abc466f996ce64f0b8cec473a7c1a76ce7af7";
+      };
+      default = "r0";
+    };
+  };
 }

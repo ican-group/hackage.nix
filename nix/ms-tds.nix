@@ -181,7 +181,12 @@
         revNum = 0;
         sha256 = "6720f62567a96294d312af4de4900a837705ac8cb5b1b52c53ce58fa5c3ea37d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/ms-tds-0.5.1.0-r1-1b85587ebaf67a0e262ef3bdf6112b0dde25e1c3c219f7c514fb3fe1d8e5450d.nix;
+        revNum = 1;
+        sha256 = "1b85587ebaf67a0e262ef3bdf6112b0dde25e1c3c219f7c514fb3fe1d8e5450d";
+      };
+      default = "r1";
     };
   };
 }

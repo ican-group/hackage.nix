@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "204124dc81849c133efa083401a84af566cff094a4eaaa41a918a068d213177d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wec-0.3.0.0-r0-fb4944a914d8457f3923c024c98da3af90b1c972bb77654e73fad8fe1eb8334a.nix;
+        revNum = 0;
+        sha256 = "fb4944a914d8457f3923c024c98da3af90b1c972bb77654e73fad8fe1eb8334a";
+      };
+      default = "r0";
+    };
+  };
 }

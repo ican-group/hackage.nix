@@ -1072,4 +1072,15 @@
       default = "r0";
     };
   };
+  "4.2.2" = {
+    sha256 = "b74972f2367e8465c468f02e91e4951a9ca266f658454515a8b1fd18a1e9f735";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dns-4.2.2-r0-8fb1873eef93d81f0dd409201fe49cd4aff37da85e10d5adad81c316806f928e.nix;
+        revNum = 0;
+        sha256 = "8fb1873eef93d81f0dd409201fe49cd4aff37da85e10d5adad81c316806f928e";
+      };
+      default = "r0";
+    };
+  };
 }

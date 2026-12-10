@@ -37,4 +37,15 @@
       default = "r0";
     };
   };
+  "0.4" = {
+    sha256 = "253b092c259a2e303a8d47e947ef15eb36479db1b57030611035ca282b51de26";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/template-haskell-optics-0.4-r0-9a0b65a8a2753ec6edb86ec9b39a0637121f58e99aca0d5d835faa6117109846.nix;
+        revNum = 0;
+        sha256 = "9a0b65a8a2753ec6edb86ec9b39a0637121f58e99aca0d5d835faa6117109846";
+      };
+      default = "r0";
+    };
+  };
 }

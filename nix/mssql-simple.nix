@@ -312,7 +312,12 @@
         revNum = 0;
         sha256 = "db94e1049594a65f77da1aeffa63f22d02df6320f6dafd15de80a7356dd06a86";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/mssql-simple-0.7.5.0-r1-49474757af65f0fbeb3e4d11ca4a696c0c2cbe8b9700c51319fbaa5e8a8b3928.nix;
+        revNum = 1;
+        sha256 = "49474757af65f0fbeb3e4d11ca4a696c0c2cbe8b9700c51319fbaa5e8a8b3928";
+      };
+      default = "r1";
     };
   };
 }

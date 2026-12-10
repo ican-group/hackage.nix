@@ -2361,8 +2361,11 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "asyncapi3" = import ./nix/asyncapi3.nix;
   "asynchronous-exceptions" = import ./nix/asynchronous-exceptions.nix;
   "atelier-core" = import ./nix/atelier-core.nix;
+  "atelier-daemons" = import ./nix/atelier-daemons.nix;
   "atelier-db" = import ./nix/atelier-db.nix;
+  "atelier-delay" = import ./nix/atelier-delay.nix;
   "atelier-filesystem" = import ./nix/atelier-filesystem.nix;
+  "atelier-fsnotify" = import ./nix/atelier-fsnotify.nix;
   "atelier-monitoring" = import ./nix/atelier-monitoring.nix;
   "atelier-path" = import ./nix/atelier-path.nix;
   "atelier-prelude" = import ./nix/atelier-prelude.nix;

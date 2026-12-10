@@ -119,4 +119,15 @@
       default = "r0";
     };
   };
+  "1.24.0.0" = {
+    sha256 = "2ca8c0da73b644e64616244c39bd95bcbf1791a3b61ab06f17443f75fbf3e434";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskell-src-exts-simple-1.24.0.0-r0-73c3a3c26325f9fcb4f878fb3dfa6ffed59373b426e866753eb13c9635d8caa4.nix;
+        revNum = 0;
+        sha256 = "73c3a3c26325f9fcb4f878fb3dfa6ffed59373b426e866753eb13c9635d8caa4";
+      };
+      default = "r0";
+    };
+  };
 }
