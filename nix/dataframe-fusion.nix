@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.3.0.1" = {
+    sha256 = "412084f4f972d745e4243fc86ebf5558441f760beddbce560d41754e846ada43";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-fusion-0.3.0.1-r0-9b522395deb6ef962baa6799b635deda0ffd6d8b00cabfc07cacefa1402cfaa3.nix;
+        revNum = 0;
+        sha256 = "9b522395deb6ef962baa6799b635deda0ffd6d8b00cabfc07cacefa1402cfaa3";
+      };
+      default = "r0";
+    };
+  };
 }

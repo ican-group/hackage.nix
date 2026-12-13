@@ -356,4 +356,15 @@
       default = "r1";
     };
   };
+  "0.4.6" = {
+    sha256 = "3525a2e9846977f525bab6c372d90d1e417d921b8d04750c3c9f3bd20412bf00";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mime-mail-ses-0.4.6-r0-d2660f6999e70b2536ef1fb93cd9b39bb4c8bbd8f79c16ebb660f103a4828507.nix;
+        revNum = 0;
+        sha256 = "d2660f6999e70b2536ef1fb93cd9b39bb4c8bbd8f79c16ebb660f103a4828507";
+      };
+      default = "r0";
+    };
+  };
 }

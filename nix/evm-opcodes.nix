@@ -87,4 +87,48 @@
       default = "r0";
     };
   };
+  "0.4.0" = {
+    sha256 = "263b81d2cd24cf61d665d2802e016f456f32dd7ae487b6b219220be11d60c9c0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/evm-opcodes-0.4.0-r0-31484a148059914cdaee951b1d09a26df103f7ea0654abc206070d97f898b6ab.nix;
+        revNum = 0;
+        sha256 = "31484a148059914cdaee951b1d09a26df103f7ea0654abc206070d97f898b6ab";
+      };
+      default = "r0";
+    };
+  };
+  "0.4.1" = {
+    sha256 = "508a24b0afd25c7e8415eb4d6542cd787991fff32141975c52f3d54690df45d6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/evm-opcodes-0.4.1-r0-945be18961180899734612def7df4ba129f4081d04fd3f6d5a52a0683751e469.nix;
+        revNum = 0;
+        sha256 = "945be18961180899734612def7df4ba129f4081d04fd3f6d5a52a0683751e469";
+      };
+      default = "r0";
+    };
+  };
+  "0.5.0" = {
+    sha256 = "46d2ced4e0bbfd7938f35ab23fdface2bc71bb7ceb08c9158e6045c4a2a0ea24";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/evm-opcodes-0.5.0-r0-7750140cc179fe2b0468168dc3e05d8579f59b8c9a905b9c5794b38ec61287b3.nix;
+        revNum = 0;
+        sha256 = "7750140cc179fe2b0468168dc3e05d8579f59b8c9a905b9c5794b38ec61287b3";
+      };
+      default = "r0";
+    };
+  };
+  "0.6.0" = {
+    sha256 = "11ce5de0b384be6dbefb6c4f6998d38bbf5e96edbbbb3b7007220ff2c1ed3247";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/evm-opcodes-0.6.0-r0-b6996293cad6e510572b9b19abfa98ac1c09da1fffe29a02f26abfa0105c3514.nix;
+        revNum = 0;
+        sha256 = "b6996293cad6e510572b9b19abfa98ac1c09da1fffe29a02f26abfa0105c3514";
+      };
+      default = "r0";
+    };
+  };
 }

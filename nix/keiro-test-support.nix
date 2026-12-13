@@ -175,4 +175,15 @@
       default = "r0";
     };
   };
+  "0.28.0.0" = {
+    sha256 = "e6a5350be0323a4becd04d35305df07317751b720f2f00102bf05cc0e1e12721";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keiro-test-support-0.28.0.0-r0-a555917ac0f693aec59aafd3e80aede5a5e5456bfe8f3d2797fcf0d877d22d18.nix;
+        revNum = 0;
+        sha256 = "a555917ac0f693aec59aafd3e80aede5a5e5456bfe8f3d2797fcf0d877d22d18";
+      };
+      default = "r0";
+    };
+  };
 }

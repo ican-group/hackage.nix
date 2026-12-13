@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.2.0.5" = {
+    sha256 = "3040b98d2380fc9588342050e0e37ed58930baeebd4319444088b77ca5726d2d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hstratus-auth-0.2.0.5-r0-2135c7342ed08ff7b66ebad018d333b6d916ebb12134c838a1f07111a7c12874.nix;
+        revNum = 0;
+        sha256 = "2135c7342ed08ff7b66ebad018d333b6d916ebb12134c838a1f07111a7c12874";
+      };
+      default = "r0";
+    };
+  };
 }

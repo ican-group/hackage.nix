@@ -190,4 +190,31 @@
       default = "r0";
     };
   };
+  "2.7.0.0" = {
+    sha256 = "46048adac879530064935c8298320ea6146c6d76104f8b58973d6e961d2693af";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-learn-2.7.0.0-r0-114bbebc7553cd3f21b9f274e47f85eddf9d16ede034799376698d6800ac6e0c.nix;
+        revNum = 0;
+        sha256 = "114bbebc7553cd3f21b9f274e47f85eddf9d16ede034799376698d6800ac6e0c";
+      };
+      r1 = {
+        nix = import ../hackage/dataframe-learn-2.7.0.0-r1-8eebc3f4f2cd574e4659147acc33877fa592340727ff5b5c5b6314ea40fe4820.nix;
+        revNum = 1;
+        sha256 = "8eebc3f4f2cd574e4659147acc33877fa592340727ff5b5c5b6314ea40fe4820";
+      };
+      default = "r1";
+    };
+  };
+  "2.7.0.1" = {
+    sha256 = "bbf6cc223fd854607a069b71c449ea4faac1fdc6a4bc61648ff492986d9eaccb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-learn-2.7.0.1-r0-a44a859068fa30ab21d63c0b06f532e2f793c1288d53cd027dd29fcaad93ea7f.nix;
+        revNum = 0;
+        sha256 = "a44a859068fa30ab21d63c0b06f532e2f793c1288d53cd027dd29fcaad93ea7f";
+      };
+      default = "r0";
+    };
+  };
 }

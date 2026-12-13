@@ -84,4 +84,15 @@
       default = "r0";
     };
   };
+  "0.2.4.0" = {
+    sha256 = "54f847cd1a21094af085a23064e2c0f25c7ff9aa9bded6c9646dd4e58967d2ad";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cbor-tool-0.2.4.0-r0-fc33adb46b33af33009ed1d80c680e9a8648c7769777e0a73b1ba116c981a230.nix;
+        revNum = 0;
+        sha256 = "fc33adb46b33af33009ed1d80c680e9a8648c7769777e0a73b1ba116c981a230";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -230,6 +230,17 @@
       default = "r0";
     };
   };
+  "0.28.0.0" = {
+    sha256 = "30ea80c9d261abe7a0d1370077a78a176f04b505153a0547734713b82456d700";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keiro-migrations-0.28.0.0-r0-555ead1fd2b3014635e1edc6ee449a3945927627d3710141a7de8ed410c812f5.nix;
+        revNum = 0;
+        sha256 = "555ead1fd2b3014635e1edc6ee449a3945927627d3710141a7de8ed410c812f5";
+      };
+      default = "r0";
+    };
+  };
   "0.3.0.0" = {
     sha256 = "89a1d3d3660e49c7c54bfabb761621bb025b40f37e3546b628d7a2266df16335";
     revisions = {

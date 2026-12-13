@@ -427,4 +427,15 @@
       default = "r0";
     };
   };
+  "0.9.1.2" = {
+    sha256 = "8e15cc484fd296a0a1444b20f6106d2604db9c998a4cd14f1f28d3b9cf700527";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/vector-algorithms-0.9.1.2-r0-b4a3cbd91aa4f508d31f36bf5ca5f34e5c7de69c93498729a96f672eda148fdc.nix;
+        revNum = 0;
+        sha256 = "b4a3cbd91aa4f508d31f36bf5ca5f34e5c7de69c93498729a96f672eda148fdc";
+      };
+      default = "r0";
+    };
+  };
 }

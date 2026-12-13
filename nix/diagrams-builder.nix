@@ -606,7 +606,12 @@
         revNum = 0;
         sha256 = "5d755e5e8077d1e1035c3a50614544f062db304250ec4ab498e44716d808252e";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/diagrams-builder-0.8.1-r1-8e1f48150bba6cd02b0aa9ce47bb2dfe17df9a83933f6866e082330218c70405.nix;
+        revNum = 1;
+        sha256 = "8e1f48150bba6cd02b0aa9ce47bb2dfe17df9a83933f6866e082330218c70405";
+      };
+      default = "r1";
     };
   };
 }

@@ -526,6 +526,48 @@
         revNum = 0;
         sha256 = "7a69122e04c0ca74c741504c37a28af102b5032d585fdf5936a02a606eaf1478";
       };
+      r1 = {
+        nix = import ../hackage/mmark-0.1.0.0-r1-f301dad064302253e3d51dea6a9848bd978028f101663a4d42e2a173fe015953.nix;
+        revNum = 1;
+        sha256 = "f301dad064302253e3d51dea6a9848bd978028f101663a4d42e2a173fe015953";
+      };
+      r2 = {
+        nix = import ../hackage/mmark-0.1.0.0-r2-821e90592b90f9d87ada6700e922bb79200847d31d66c21f68d730a9e141238e.nix;
+        revNum = 2;
+        sha256 = "821e90592b90f9d87ada6700e922bb79200847d31d66c21f68d730a9e141238e";
+      };
+      default = "r2";
+    };
+  };
+  "0.1.0.1" = {
+    sha256 = "c174721e27222a315d7dd213fe8183047728036cd78babfbe80ca302424a045e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mmark-0.1.0.1-r0-c915c67b170937f71d165e212f7896b600224a8965a70f8178cf0ae3508c7f75.nix;
+        revNum = 0;
+        sha256 = "c915c67b170937f71d165e212f7896b600224a8965a70f8178cf0ae3508c7f75";
+      };
+      r1 = {
+        nix = import ../hackage/mmark-0.1.0.1-r1-5ef949ad2d5073422f91e9d215ae739f6d22f464b0bb20649ed8db20bb2266c0.nix;
+        revNum = 1;
+        sha256 = "5ef949ad2d5073422f91e9d215ae739f6d22f464b0bb20649ed8db20bb2266c0";
+      };
+      r2 = {
+        nix = import ../hackage/mmark-0.1.0.1-r2-4cadf45f84f56de901b29896297d9832b7cb70774798d8942bf5c101b1d93414.nix;
+        revNum = 2;
+        sha256 = "4cadf45f84f56de901b29896297d9832b7cb70774798d8942bf5c101b1d93414";
+      };
+      default = "r2";
+    };
+  };
+  "0.1.0.2" = {
+    sha256 = "d5b9ba6d2b1f4207dafcc45a37344cddc98b390a436fbfa056413bea96debf98";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mmark-0.1.0.2-r0-6dca34f76be4340f4ca42e2831b319e8f79c73b5ff8946127bef02628d28f8df.nix;
+        revNum = 0;
+        sha256 = "6dca34f76be4340f4ca42e2831b319e8f79c73b5ff8946127bef02628d28f8df";
+      };
       default = "r0";
     };
   };

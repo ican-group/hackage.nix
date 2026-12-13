@@ -76,6 +76,17 @@
       default = "r0";
     };
   };
+  "0.1.0.15" = {
+    sha256 = "58185559c6eb73352eec01ddeb8aba08a8b6db9ad1fcfd9cec29b77eb79a7da0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/attoparsec-framer-0.1.0.15-r0-4126ed1c246be8778bea5548a3d1147163d20a72d9329710b471f03fba2c46d8.nix;
+        revNum = 0;
+        sha256 = "4126ed1c246be8778bea5548a3d1147163d20a72d9329710b471f03fba2c46d8";
+      };
+      default = "r0";
+    };
+  };
   "0.1.0.2" = {
     sha256 = "270611caebeb41163421c689baaa4d84e6f1bae067712da53428d3dd05a9ceef";
     revisions = {

@@ -1638,6 +1638,17 @@
       default = "r0";
     };
   };
+  "0.0.175" = {
+    sha256 = "dfaf601d8e473d81c8d14331d7531c67e3cf49019318a16cd2ce6b0de3281a6f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/phino-0.0.175-r0-b32f8adca16951e1ad76c17640c80e146cd7de039a78fa25971fdafcbd39a43c.nix;
+        revNum = 0;
+        sha256 = "b32f8adca16951e1ad76c17640c80e146cd7de039a78fa25971fdafcbd39a43c";
+      };
+      default = "r0";
+    };
+  };
   "0.0.76" = {
     sha256 = "cf0cef3469709fdd12f7242bed62068ef3ad893338be3e61f20e9ec8c9f4503a";
     revisions = {

@@ -232,7 +232,12 @@
         revNum = 0;
         sha256 = "82818f659c4324f1ef7d008803ee362669cbcef66c93bd00367e3370d547a813";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/network-transport-tcp-0.8.6-r1-35dd7d73b18d6c3f59532194e511a276a12a5a7a1f0a42160b2cf98dbfc41bfa.nix;
+        revNum = 1;
+        sha256 = "35dd7d73b18d6c3f59532194e511a276a12a5a7a1f0a42160b2cf98dbfc41bfa";
+      };
+      default = "r1";
     };
   };
 }

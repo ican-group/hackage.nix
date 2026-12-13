@@ -274,4 +274,15 @@
       default = "r0";
     };
   };
+  "0.8.0.2" = {
+    sha256 = "f97af67aa6e4df1bdd49b3495ee3d66145a94fce406264c689246760c18f80da";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tmp-proc-0.8.0.2-r0-4bd3592715a3f95663cc080743240b9af79ad7046fad8ba940d67b6a17d8cee0.nix;
+        revNum = 0;
+        sha256 = "4bd3592715a3f95663cc080743240b9af79ad7046fad8ba940d67b6a17d8cee0";
+      };
+      default = "r0";
+    };
+  };
 }

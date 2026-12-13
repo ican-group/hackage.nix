@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "d7cd5d6dae0341b4950f0a216976551cd71ea8483fafb29cac6cbc28dc3ce90b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/bolty-streamly-0.3.0.0-r0-5c4723a687a671bdb3ceedb788a5763d39e6b8ada95ce88155f6fab4d50b549c.nix;
+        revNum = 0;
+        sha256 = "5c4723a687a671bdb3ceedb788a5763d39e6b8ada95ce88155f6fab4d50b549c";
+      };
+      default = "r0";
+    };
+  };
 }

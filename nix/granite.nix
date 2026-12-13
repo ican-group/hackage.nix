@@ -268,4 +268,15 @@
       default = "r0";
     };
   };
+  "0.7.4.1" = {
+    sha256 = "06967105b3bd5945339895bcc1c6c85864e2ca3fbb9b5490006ffc9a3fcd9e63";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/granite-0.7.4.1-r0-4afdf9a466b27a42894b4120603de18890110926b003a58b39b33d0654d88e27.nix;
+        revNum = 0;
+        sha256 = "4afdf9a466b27a42894b4120603de18890110926b003a58b39b33d0654d88e27";
+      };
+      default = "r0";
+    };
+  };
 }

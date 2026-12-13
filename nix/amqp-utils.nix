@@ -334,4 +334,15 @@
       default = "r0";
     };
   };
+  "0.6.9.1" = {
+    sha256 = "6de8a461e0b9d1249b50b372307bc93c9f7a7ee07e9a9510fcc4ebcd464e9fe8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amqp-utils-0.6.9.1-r0-d177a0ac54af2c47e7d99e29bc685d1e7180b22068ab46440ffe9ba566512c83.nix;
+        revNum = 0;
+        sha256 = "d177a0ac54af2c47e7d99e29bc685d1e7180b22068ab46440ffe9ba566512c83";
+      };
+      default = "r0";
+    };
+  };
 }

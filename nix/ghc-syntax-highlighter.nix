@@ -65,6 +65,17 @@
       default = "r0";
     };
   };
+  "0.0.15.0" = {
+    sha256 = "1533cfadae9cf53902ad027ec53910d05afb8171b414450e4eeb846d5080f324";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-syntax-highlighter-0.0.15.0-r0-4faf4b18cfb406aa483ec2d471991023a2fb72a00c7bd67e7d191117470202a5.nix;
+        revNum = 0;
+        sha256 = "4faf4b18cfb406aa483ec2d471991023a2fb72a00c7bd67e7d191117470202a5";
+      };
+      default = "r0";
+    };
+  };
   "0.0.2.0" = {
     sha256 = "cf335c2d5c789dd6dac948edba4cef89b3b8595b5150c21ee735c82b97868dbd";
     revisions = {

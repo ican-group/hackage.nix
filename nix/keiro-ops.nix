@@ -197,4 +197,15 @@
       default = "r0";
     };
   };
+  "0.28.0.0" = {
+    sha256 = "249d1fb1057ceb4e548b938dc91749ff869204853e703319af8de794129e3b3b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keiro-ops-0.28.0.0-r0-ed27f279374bcbb3aa6254fea30c1f8ceb379df6f11072d67fa0728abe62635a.nix;
+        revNum = 0;
+        sha256 = "ed27f279374bcbb3aa6254fea30c1f8ceb379df6f11072d67fa0728abe62635a";
+      };
+      default = "r0";
+    };
+  };
 }

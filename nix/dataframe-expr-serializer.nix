@@ -86,4 +86,15 @@
       default = "r0";
     };
   };
+  "1.5.0.0" = {
+    sha256 = "e7cd4d8eb4868d7bbd5ad3b77d4fd945706169d9d1b175c6e1983fcc34762742";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-expr-serializer-1.5.0.0-r0-2636cea465744e8fc0552bf00e6920602f6907c39c56166d23299b80bd591522.nix;
+        revNum = 0;
+        sha256 = "2636cea465744e8fc0552bf00e6920602f6907c39c56166d23299b80bd591522";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -1065,6 +1065,17 @@
       default = "r0";
     };
   };
+  "0.3.28" = {
+    sha256 = "e16b1a83adc3b67a561f44f93eb1b8b0337ef243cdd903c22558318507b36e36";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/quic-0.3.28-r0-4be9c54cc0f657c96b667a2d7f5100fbe140d205570799b0fa8212f10622666e.nix;
+        revNum = 0;
+        sha256 = "4be9c54cc0f657c96b667a2d7f5100fbe140d205570799b0fa8212f10622666e";
+      };
+      default = "r0";
+    };
+  };
   "0.3.3" = {
     sha256 = "fd0b72351655e6487991b5054bc3071a7d3d777429474e7371a94c5ac133d85d";
     revisions = {
@@ -1143,6 +1154,17 @@
         nix = import ../hackage/quic-0.3.9-r0-621da8a1d2b9a886dfbc18ff89ba65230a584b19b798851dafd653ef298a1247.nix;
         revNum = 0;
         sha256 = "621da8a1d2b9a886dfbc18ff89ba65230a584b19b798851dafd653ef298a1247";
+      };
+      default = "r0";
+    };
+  };
+  "0.4.0" = {
+    sha256 = "ac92a43722b04022f9c59f272683f96e24b15bb374eee3ccf50eae848bdcd9ed";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/quic-0.4.0-r0-65aef1a6f8e6c2339baddd1ba1d0b4f2684a4ef3a9540efdb874c7b21d01ba49.nix;
+        revNum = 0;
+        sha256 = "65aef1a6f8e6c2339baddd1ba1d0b4f2684a4ef3a9540efdb874c7b21d01ba49";
       };
       default = "r0";
     };

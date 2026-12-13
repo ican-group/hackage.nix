@@ -202,6 +202,17 @@
       default = "r0";
     };
   };
+  "0.4.3" = {
+    sha256 = "350ad03215824cc91d8c41e433e26a8fbb1912a968901201de5501b683f9ded5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/time-manager-0.4.3-r0-0806cc36ba18eb91d6062c452ee5a8b20ca755ef72649cd34b0e3665e77c78f7.nix;
+        revNum = 0;
+        sha256 = "0806cc36ba18eb91d6062c452ee5a8b20ca755ef72649cd34b0e3665e77c78f7";
+      };
+      default = "r0";
+    };
+  };
   "0.5.0" = {
     sha256 = "1a999dcb3b99d5826a4a6a46548bd322658e2a4aa165519ec89d7c148f0b53c2";
     revisions = {
@@ -231,6 +242,17 @@
         nix = import ../hackage/time-manager-0.5.2-r0-06acb3c3f50d3078f1c5dda9af09a42d0bfdbcd5d8dcd520d45544028c08e02d.nix;
         revNum = 0;
         sha256 = "06acb3c3f50d3078f1c5dda9af09a42d0bfdbcd5d8dcd520d45544028c08e02d";
+      };
+      default = "r0";
+    };
+  };
+  "0.5.3" = {
+    sha256 = "ac4a5c984ac63c6da81e0b44fc1df8a72fcd22a08fb3a49c2f20976b7d539ca3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/time-manager-0.5.3-r0-25e5001d5978e5b95402a4ed2f85d6c9896eab5a84824eefae3cc87a746244de.nix;
+        revNum = 0;
+        sha256 = "25e5001d5978e5b95402a4ed2f85d6c9896eab5a84824eefae3cc87a746244de";
       };
       default = "r0";
     };

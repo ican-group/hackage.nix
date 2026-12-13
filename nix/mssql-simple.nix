@@ -320,4 +320,20 @@
       default = "r1";
     };
   };
+  "0.7.6.0" = {
+    sha256 = "5f99d4086c2f49b49f67878583c32d66c8c3f01d8fe465f94da410b7cce45e17";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mssql-simple-0.7.6.0-r0-96d9779708248b7ac9e129d5a591f6ee106ed4f09c83805c12daad9fa7dbcff9.nix;
+        revNum = 0;
+        sha256 = "96d9779708248b7ac9e129d5a591f6ee106ed4f09c83805c12daad9fa7dbcff9";
+      };
+      r1 = {
+        nix = import ../hackage/mssql-simple-0.7.6.0-r1-34956525339a1e50018e34beb3a21970f0fad2fd9544f8041150c301bb70ad37.nix;
+        revNum = 1;
+        sha256 = "34956525339a1e50018e34beb3a21970f0fad2fd9544f8041150c301bb70ad37";
+      };
+      default = "r1";
+    };
+  };
 }

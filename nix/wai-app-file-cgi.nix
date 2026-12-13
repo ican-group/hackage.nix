@@ -865,7 +865,12 @@
         revNum = 0;
         sha256 = "a727d4ec24c99178ba77819fd2f77594bac2bff1d357ff73dcb9db1f8c2af6a7";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/wai-app-file-cgi-3.3.0-r1-5a6c4c5f01326fecf02e4eb308bba85011dfd6932accd1472854c2240cd4cae5.nix;
+        revNum = 1;
+        sha256 = "5a6c4c5f01326fecf02e4eb308bba85011dfd6932accd1472854c2240cd4cae5";
+      };
+      default = "r1";
     };
   };
 }

@@ -137,4 +137,15 @@
       default = "r4";
     };
   };
+  "0.2.7.0" = {
+    sha256 = "575aa8e92e9c5529d3f9d7783adca40d5d862ed7949c8cb028d7fa9b803cb731";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cborg-json-0.2.7.0-r0-2a7f524a7fa01b512df62025911df7b5db45b8946305a3e71dd218bf0222e4d4.nix;
+        revNum = 0;
+        sha256 = "2a7f524a7fa01b512df62025911df7b5db45b8946305a3e71dd218bf0222e4d4";
+      };
+      default = "r0";
+    };
+  };
 }

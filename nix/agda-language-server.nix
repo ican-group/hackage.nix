@@ -103,6 +103,17 @@
       default = "r0";
     };
   };
+  "12" = {
+    sha256 = "f113a024ab5fae767ef2a3d0da677855a200a9ad67d4b563a86828a797ed191d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/agda-language-server-12-r0-d4a7f7cb85566288080f6cf49ee03ecb2841a6c39abb5f5481bf8c4e70ef868c.nix;
+        revNum = 0;
+        sha256 = "d4a7f7cb85566288080f6cf49ee03ecb2841a6c39abb5f5481bf8c4e70ef868c";
+      };
+      default = "r0";
+    };
+  };
   "7" = {
     sha256 = "d9fec1967c829220371609d0f18a8c3b76abe53e532c2aeb898a37e63524eb0e";
     revisions = {

@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.1.0.3" = {
+    sha256 = "e1ac0e9c68177ab16f68b74a953ff607de524af3ef3727b9d1691656fe346d37";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/data-bword-0.1.0.3-r0-95e4cffc9f6871dbfa76817c5f1eefb852aff9e18c493d2a115f1ec5e37a8a61.nix;
+        revNum = 0;
+        sha256 = "95e4cffc9f6871dbfa76817c5f1eefb852aff9e18c493d2a115f1ec5e37a8a61";
+      };
+      default = "r0";
+    };
+  };
 }

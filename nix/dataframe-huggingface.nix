@@ -31,4 +31,15 @@
       default = "r2";
     };
   };
+  "1.2.0.4" = {
+    sha256 = "5da622660850a15b24b2854835e349c66f7c4caf7dd8ffd9ef52458da6ba45a7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-huggingface-1.2.0.4-r0-0027c4404c0f39626e550e6f722b3eb0d4be89ab28289a1fb53dabe7ba83a958.nix;
+        revNum = 0;
+        sha256 = "0027c4404c0f39626e550e6f722b3eb0d4be89ab28289a1fb53dabe7ba83a958";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.0.0" = {
+    sha256 = "8da6cbde4125dedf12049724232d61c6db497045ca132590a1c41e21650ef0c8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pandocz-0.1.0.0-r0-5a80930d901b1469ef6583d74292abd23190da3354094f37f47768e83380c7b2.nix;
+        revNum = 0;
+        sha256 = "5a80930d901b1469ef6583d74292abd23190da3354094f37f47768e83380c7b2";
+      };
+      default = "r0";
+    };
+  };
 }

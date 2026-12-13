@@ -319,7 +319,12 @@
         revNum = 10;
         sha256 = "837f9b8ac0a64c36a83c1bdc92c394dff4715d37497e6f0ac04d69e8549c6b84";
       };
-      default = "r10";
+      r11 = {
+        nix = import ../hackage/tz-0.1.3.6-r11-5d6e343dd45dd6c8ccbfbbe7b8ca3970d65362f767e32ac209d1fc05999fc3fc.nix;
+        revNum = 11;
+        sha256 = "5d6e343dd45dd6c8ccbfbbe7b8ca3970d65362f767e32ac209d1fc05999fc3fc";
+      };
+      default = "r11";
     };
   };
 }

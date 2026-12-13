@@ -297,6 +297,17 @@
       default = "r0";
     };
   };
+  "0.16.3" = {
+    sha256 = "d94aec595d230820ae36331cc4f9764231a4b73edb728b4f3f8988b60c3760b4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/arch-hs-0.16.3-r0-587f82c54f88b141238dfabdc1be865b1b4ef0cfadabae385f8cfeb0118b5756.nix;
+        revNum = 0;
+        sha256 = "587f82c54f88b141238dfabdc1be865b1b4ef0cfadabae385f8cfeb0118b5756";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "c8f9698e7bf31ceb53ccef923965e27842c9c541155a481cd3210621ab74f222";
     revisions = {

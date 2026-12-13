@@ -140,7 +140,12 @@
         revNum = 4;
         sha256 = "5e47c9ff31a365ca56e3c7eea23087ad4574b9b5e2fbfd6ba500ed72e5fa8341";
       };
-      default = "r4";
+      r5 = {
+        nix = import ../hackage/crypton-connection-0.4.6-r5-5380aceb546c775f797b9e356d49b2f5f8885badca723f41557cf600595306fc.nix;
+        revNum = 5;
+        sha256 = "5380aceb546c775f797b9e356d49b2f5f8885badca723f41557cf600595306fc";
+      };
+      default = "r5";
     };
   };
 }

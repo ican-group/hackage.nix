@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "1.0.3.3" = {
+    sha256 = "8fea0908090e1e42e959579d35fb37d78ff5cfcc2b6d8026e5a0ba4bc2472526";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-arrow-1.0.3.3-r0-af5f90158cb1a49392511dbdf53e2d6a26ee53523a340989584550508cf2ede3.nix;
+        revNum = 0;
+        sha256 = "af5f90158cb1a49392511dbdf53e2d6a26ee53523a340989584550508cf2ede3";
+      };
+      default = "r0";
+    };
+  };
 }

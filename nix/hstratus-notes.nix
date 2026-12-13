@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.1.2.1" = {
+    sha256 = "a056a97c482e8c211a4200c3d91ee8fb599e1806a81a1ed9f55e556512333089";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hstratus-notes-0.1.2.1-r0-90cb787229169b71ce307c85c2a85cc4a47151a5cd56ac38f58d5a29f6298625.nix;
+        revNum = 0;
+        sha256 = "90cb787229169b71ce307c85c2a85cc4a47151a5cd56ac38f58d5a29f6298625";
+      };
+      default = "r0";
+    };
+  };
 }

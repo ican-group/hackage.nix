@@ -205,4 +205,26 @@
       default = "r0";
     };
   };
+  "1.6.2.1" = {
+    sha256 = "86a4788e033dd3a7bac9f2eb671ecf2e1811097977fec86d1d82d8bd223a7444";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-parquet-1.6.2.1-r0-f385e762fc61dfa76c474e07451abec0275bc26e0c6cd0802112144e9b6fb53f.nix;
+        revNum = 0;
+        sha256 = "f385e762fc61dfa76c474e07451abec0275bc26e0c6cd0802112144e9b6fb53f";
+      };
+      default = "r0";
+    };
+  };
+  "1.6.2.2" = {
+    sha256 = "8dda1b5a4eabc8cee80008460328e1640f1da71f835c73af608f8c15f261e5b4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-parquet-1.6.2.2-r0-9bd7cab6e7a12640a11bcbd8ef9ccd81ec03a0a144d50188cdcdc401c57088da.nix;
+        revNum = 0;
+        sha256 = "9bd7cab6e7a12640a11bcbd8ef9ccd81ec03a0a144d50188cdcdc401c57088da";
+      };
+      default = "r0";
+    };
+  };
 }

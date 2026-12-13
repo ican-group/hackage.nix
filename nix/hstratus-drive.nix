@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.1.2.1" = {
+    sha256 = "00285dbe308a637b872dbf72dff7443d2379d9205ae1bc436565329d80fb1c32";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hstratus-drive-0.1.2.1-r0-a572695cfbfd35601eec74d8911d48c68d18cfb46ffeab534af9e1ba3b0345d6.nix;
+        revNum = 0;
+        sha256 = "a572695cfbfd35601eec74d8911d48c68d18cfb46ffeab534af9e1ba3b0345d6";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -85,4 +85,15 @@
       default = "r0";
     };
   };
+  "0.7.0.0" = {
+    sha256 = "97d278d9fae2fe673f72ee8c0fbc3a6dd8e5693a4e1d4655e85500af315c574b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hegg-0.7.0.0-r0-27d4c060ffe5866bc8bd7555721d2a41aeaf6dcc28a9f7dd5006420243ff166b.nix;
+        revNum = 0;
+        sha256 = "27d4c060ffe5866bc8bd7555721d2a41aeaf6dcc28a9f7dd5006420243ff166b";
+      };
+      default = "r0";
+    };
+  };
 }

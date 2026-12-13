@@ -278,4 +278,15 @@
       default = "r0";
     };
   };
+  "0.5.3.0" = {
+    sha256 = "808e0ff7bcbf20980fffee146cb1f9751c4a16eb714d95829e894d125e5c2b9c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pinch-0.5.3.0-r0-943b28f8779eedb3c5d6f87326b86ec3536f72d00726bab54ef455f80898f85d.nix;
+        revNum = 0;
+        sha256 = "943b28f8779eedb3c5d6f87326b86ec3536f72d00726bab54ef455f80898f85d";
+      };
+      default = "r0";
+    };
+  };
 }
