@@ -253,4 +253,15 @@
       default = "r2";
     };
   };
+  "3.1.1.1" = {
+    sha256 = "6fbc7c3a56fb0d3f46d6aab4dca280b5a7c2e3b898f35490e4f0a6c92ab652b5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/password-3.1.1.1-r0-e1d01aec43c577fc8a050dd5b432ce96e4a768b58c1d9c18d13d133887051895.nix;
+        revNum = 0;
+        sha256 = "e1d01aec43c577fc8a050dd5b432ce96e4a768b58c1d9c18d13d133887051895";
+      };
+      default = "r0";
+    };
+  };
 }

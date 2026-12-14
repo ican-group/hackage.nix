@@ -600,4 +600,15 @@
       default = "r0";
     };
   };
+  "2.3.4" = {
+    sha256 = "5d4c8eb3151dd6e7f62f7d7dcb7a00a9f4374c33b092112fc464713de0eec36c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-2.3.4-r0-237013f4bf16a508aae33c4beeed3461dcc629216e7422d516ffed6ec9bfee1a.nix;
+        revNum = 0;
+        sha256 = "237013f4bf16a508aae33c4beeed3461dcc629216e7422d516ffed6ec9bfee1a";
+      };
+      default = "r0";
+    };
+  };
 }

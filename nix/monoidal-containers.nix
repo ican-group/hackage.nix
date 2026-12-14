@@ -360,4 +360,15 @@
       default = "r0";
     };
   };
+  "0.6.9.0" = {
+    sha256 = "e0fb7f6a40450663527ddd3e87dae3e995d7512252b4e9da4098e8941ef56473";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/monoidal-containers-0.6.9.0-r0-242d0239d6345a5bd2921080c0ba424425b6cf89d39cedefc08d3120c196054e.nix;
+        revNum = 0;
+        sha256 = "242d0239d6345a5bd2921080c0ba424425b6cf89d39cedefc08d3120c196054e";
+      };
+      default = "r0";
+    };
+  };
 }

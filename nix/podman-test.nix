@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "0.1.1" = {
+    sha256 = "c2eb92135bf955b5d94f36da970fb8d34b2f49125c1de4c320186514e4e602d1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/podman-test-0.1.1-r0-04e646732a87eba17e5318780c0d566a52cad9f0f70c0c01e524175a3b120c1d.nix;
+        revNum = 0;
+        sha256 = "04e646732a87eba17e5318780c0d566a52cad9f0f70c0c01e524175a3b120c1d";
+      };
+      default = "r0";
+    };
+  };
 }

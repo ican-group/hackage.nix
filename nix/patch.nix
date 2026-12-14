@@ -217,4 +217,15 @@
       default = "r0";
     };
   };
+  "0.0.9.0" = {
+    sha256 = "0f0d2baa51088439e79fe83d05131548bf24a2bd5709b7a44fd317b633a92f8b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/patch-0.0.9.0-r0-852b90d12bb7ce9d1e10925faefdb179068aab108d255b8b607b6091e013abc1.nix;
+        revNum = 0;
+        sha256 = "852b90d12bb7ce9d1e10925faefdb179068aab108d255b8b607b6091e013abc1";
+      };
+      default = "r0";
+    };
+  };
 }

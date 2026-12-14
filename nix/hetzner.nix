@@ -224,4 +224,15 @@
       default = "r0";
     };
   };
+  "1.2.0.0" = {
+    sha256 = "e0347e7f05997420ff5b48a89e4cddbae824f48c3d8ad9b24333c92f77d463f6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hetzner-1.2.0.0-r0-7cfe6e60cbbcdb8d8e8fa7f1594825fd0713b702ca179279afa40eecec1efb83.nix;
+        revNum = 0;
+        sha256 = "7cfe6e60cbbcdb8d8e8fa7f1594825fd0713b702ca179279afa40eecec1efb83";
+      };
+      default = "r0";
+    };
+  };
 }

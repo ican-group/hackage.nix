@@ -1736,4 +1736,26 @@
       default = "r0";
     };
   };
+  "3.7.8" = {
+    sha256 = "62b593d96a12c43b8b90ee0ecb7f494fd65ddb4abf43859050a7866ece44d60e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.8-r0-63418dcb231355a4f85c630f97ce510df51075b4d9cd8e80c6ae5b44aa4a0e12.nix;
+        revNum = 0;
+        sha256 = "63418dcb231355a4f85c630f97ce510df51075b4d9cd8e80c6ae5b44aa4a0e12";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.9" = {
+    sha256 = "87790b1592c893c41fc8ecc90490ee3ef0088c7d98598f0102912d1412122c4d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.9-r0-aabafc77f247de1b8752419e6a3bd44f97abad7bdca1f3d3c076698f80bb758b.nix;
+        revNum = 0;
+        sha256 = "aabafc77f247de1b8752419e6a3bd44f97abad7bdca1f3d3c076698f80bb758b";
+      };
+      default = "r0";
+    };
+  };
 }

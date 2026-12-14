@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "4.0.2" = {
+    sha256 = "e17bcb4e598c78ba1bc9254651e98d4fb67b36d679e6cf3bcd71c94ad445c4d8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/slackblocks-4.0.2-r0-92794ce0161714d4be902dbb16ff43f724fb0de0e3ac43a10536e10c98c2d0d0.nix;
+        revNum = 0;
+        sha256 = "92794ce0161714d4be902dbb16ff43f724fb0de0e3ac43a10536e10c98c2d0d0";
+      };
+      default = "r0";
+    };
+  };
 }

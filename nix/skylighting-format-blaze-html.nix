@@ -87,4 +87,15 @@
       default = "r0";
     };
   };
+  "0.1.3" = {
+    sha256 = "47c69d6899fc9d4a529caf840023f282d221fbc0ec001406fc71c134fccfc3bd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/skylighting-format-blaze-html-0.1.3-r0-5ec99edd248eaf93eb05ce9e23ea0cbed315328fabbe2c5c0f1cf449755da3dd.nix;
+        revNum = 0;
+        sha256 = "5ec99edd248eaf93eb05ce9e23ea0cbed315328fabbe2c5c0f1cf449755da3dd";
+      };
+      default = "r0";
+    };
+  };
 }

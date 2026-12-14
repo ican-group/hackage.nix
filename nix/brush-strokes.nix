@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "9df2e51575feb09522d440372521d4e6b16e9424ac414de9baa633a5034d9428";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/brush-strokes-0.2.0.0-r0-b6627af4183960d2df85ce5b3bc5357f28d3dc4fe74a74f10bf0c99db4e92889.nix;
+        revNum = 0;
+        sha256 = "b6627af4183960d2df85ce5b3bc5357f28d3dc4fe74a74f10bf0c99db4e92889";
+      };
+      default = "r0";
+    };
+  };
 }

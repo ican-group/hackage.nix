@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "c1af03cd8fb9404adebd7c78073a7307014a704bdff19c61e9ded4b80f872fe1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pure-borrow-0.2.0.0-r0-da3b42c39b0ca37fbc257fa14a0d67ea6f475e2cb95d2fe467c17a15be729aa0.nix;
+        revNum = 0;
+        sha256 = "da3b42c39b0ca37fbc257fa14a0d67ea6f475e2cb95d2fe467c17a15be729aa0";
+      };
+      default = "r0";
+    };
+  };
 }

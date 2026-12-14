@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "a4fb014b69d941c75dba80636e26fc275836185200ffb39c394710579fab7073";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aihc-tc-0.2.0.0-r0-028ec731fcbf19237dbd7d54134ae44fc9e0a2bd8a7065cfa3d6f6ae7ad9d7b4.nix;
+        revNum = 0;
+        sha256 = "028ec731fcbf19237dbd7d54134ae44fc9e0a2bd8a7065cfa3d6f6ae7ad9d7b4";
+      };
+      default = "r0";
+    };
+  };
 }

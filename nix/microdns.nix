@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "d8177d0fc4bf59e94488dafbeeb5cec22deac61058f955bd0206db8021ecd52c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/microdns-0.3.0.0-r0-84baa4f66e40cf76be5e5e6b7e83569be8f2001e01fd95b03f52fa543cfed513.nix;
+        revNum = 0;
+        sha256 = "84baa4f66e40cf76be5e5e6b7e83569be8f2001e01fd95b03f52fa543cfed513";
+      };
+      default = "r0";
+    };
+  };
 }

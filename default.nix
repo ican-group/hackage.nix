@@ -1614,6 +1614,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "ai-agent-diff-patch" = import ./nix/ai-agent-diff-patch.nix;
   "ai-serving-cost" = import ./nix/ai-serving-cost.nix;
   "aig" = import ./nix/aig.nix;
+  "aihc" = import ./nix/aihc.nix;
   "aihc-cabal-syntax" = import ./nix/aihc-cabal-syntax.nix;
   "aihc-cpp" = import ./nix/aihc-cpp.nix;
   "aihc-parser" = import ./nix/aihc-parser.nix;
@@ -2699,6 +2700,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "beam-duckdb" = import ./nix/beam-duckdb.nix;
   "beam-large-records" = import ./nix/beam-large-records.nix;
   "beam-migrate" = import ./nix/beam-migrate.nix;
+  "beam-mssql" = import ./nix/beam-mssql.nix;
   "beam-mysql" = import ./nix/beam-mysql.nix;
   "beam-newtype-field" = import ./nix/beam-newtype-field.nix;
   "beam-postgres" = import ./nix/beam-postgres.nix;
@@ -3761,6 +3763,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "clashilator" = import ./nix/clashilator.nix;
   "classify" = import ./nix/classify.nix;
   "classify-frog" = import ./nix/classify-frog.nix;
+  "classy-boolean" = import ./nix/classy-boolean.nix;
   "classy-effects" = import ./nix/classy-effects.nix;
   "classy-effects-base" = import ./nix/classy-effects-base.nix;
   "classy-effects-th" = import ./nix/classy-effects-th.nix;
@@ -7985,6 +7988,14 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "haskakafka" = import ./nix/haskakafka.nix;
   "haskanoid" = import ./nix/haskanoid.nix;
   "haskarrow" = import ./nix/haskarrow.nix;
+  "haskavel-cli" = import ./nix/haskavel-cli.nix;
+  "haskavel-contract" = import ./nix/haskavel-contract.nix;
+  "haskavel-core" = import ./nix/haskavel-core.nix;
+  "haskavel-driver-redis" = import ./nix/haskavel-driver-redis.nix;
+  "haskavel-inertia" = import ./nix/haskavel-inertia.nix;
+  "haskavel-miso" = import ./nix/haskavel-miso.nix;
+  "haskavel-oauth" = import ./nix/haskavel-oauth.nix;
+  "haskavel-test" = import ./nix/haskavel-test.nix;
   "haskbot-core" = import ./nix/haskbot-core.nix;
   "haskdeep" = import ./nix/haskdeep.nix;
   "haskdogs" = import ./nix/haskdogs.nix;
@@ -15965,6 +15976,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "silvi" = import ./nix/silvi.nix;
   "simd" = import ./nix/simd.nix;
   "simdutf" = import ./nix/simdutf.nix;
+  "simdy" = import ./nix/simdy.nix;
   "simfin" = import ./nix/simfin.nix;
   "simgi" = import ./nix/simgi.nix;
   "simple" = import ./nix/simple.nix;
@@ -17643,6 +17655,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "test-simple" = import ./nix/test-simple.nix;
   "testCom" = import ./nix/test_Com.nix;
   "testPkg" = import ./nix/test_Pkg.nix;
+  "testbed" = import ./nix/testbed.nix;
   "testbench" = import ./nix/testbench.nix;
   "testcontainers" = import ./nix/testcontainers.nix;
   "testcontainers-postgresql" = import ./nix/testcontainers-postgresql.nix;

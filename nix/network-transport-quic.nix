@@ -83,4 +83,15 @@
       default = "r2";
     };
   };
+  "0.2.1" = {
+    sha256 = "666f8da76368f5434d38375cabe89709de50f84d677e8dfbc1cbb37d538ac5a9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/network-transport-quic-0.2.1-r0-2d4b615a81750ff316512dc08ebdd7809a26cd89a781c9361a2788da6f240b1d.nix;
+        revNum = 0;
+        sha256 = "2d4b615a81750ff316512dc08ebdd7809a26cd89a781c9361a2788da6f240b1d";
+      };
+      default = "r0";
+    };
+  };
 }

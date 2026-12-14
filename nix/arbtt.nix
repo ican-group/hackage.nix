@@ -248,6 +248,17 @@
       default = "r1";
     };
   };
+  "0.12.0.4" = {
+    sha256 = "c0100bf067563db3fefbf95649cb1a53d6470d4967aa93cb75586c036df9e4c9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/arbtt-0.12.0.4-r0-a775f95147dbdd717ce557adc732a3e3a64462179ebe99af292b57a1ef0fd03e.nix;
+        revNum = 0;
+        sha256 = "a775f95147dbdd717ce557adc732a3e3a64462179ebe99af292b57a1ef0fd03e";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0" = {
     sha256 = "ed5d9fbd7f3726bae1bd499c288765c1a56981cd46f089ba92bb793757aa829f";
     revisions = {
