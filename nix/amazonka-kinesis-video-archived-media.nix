@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e7c0d6d3af316f3f7220b87a0c3dde5270a574f26635f8988c3c08f7f2fe0719";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kinesis-video-archived-media-2.1-r0-374d32134c1ac565cd695f8158504366cb34ee0301ac87ae164f6c43b6831509.nix;
+        revNum = 0;
+        sha256 = "374d32134c1ac565cd695f8158504366cb34ee0301ac87ae164f6c43b6831509";
+      };
+      default = "r0";
+    };
+  };
 }

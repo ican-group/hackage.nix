@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "23b6a5b4b8a2f51495c85b1305968e37fb8b2f01848b5c8938c3184f5149ad9a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-rds-data-2.1-r0-2529e6ba789523385e8e8a82ef0f0f4eb96759e155a9c22a108f5564b8f80ac6.nix;
+        revNum = 0;
+        sha256 = "2529e6ba789523385e8e8a82ef0f0f4eb96759e155a9c22a108f5564b8f80ac6";
+      };
+      default = "r0";
+    };
+  };
 }

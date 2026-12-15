@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "99160d4f05b1c16c772867fda9319ab8d00c83bde312d726ded87b6eee660c17";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-forecast-2.1-r0-b02a92f811a55caa5aa6226f560133f48f45e5bb99e3403c798922f6a128ccdc.nix;
+        revNum = 0;
+        sha256 = "b02a92f811a55caa5aa6226f560133f48f45e5bb99e3403c798922f6a128ccdc";
+      };
+      default = "r0";
+    };
+  };
 }

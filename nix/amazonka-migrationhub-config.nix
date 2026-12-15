@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "62f5befdd5ca588269aac5ae142a897fd4d43106b8afec50822f3ef194b85784";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-migrationhub-config-2.1-r0-e210d70e6cf13620b8b31bc85fd9c906b12a6f08b5821e8a719d95513c3224fa.nix;
+        revNum = 0;
+        sha256 = "e210d70e6cf13620b8b31bc85fd9c906b12a6f08b5821e8a719d95513c3224fa";
+      };
+      default = "r0";
+    };
+  };
 }

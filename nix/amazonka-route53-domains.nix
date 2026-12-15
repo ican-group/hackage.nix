@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a9b69b5a6ead0a48ff487aba66525e02ef20b4bd12a5b408122018a8a0afe9c8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-route53-domains-2.1-r0-a2fbedac18637795864e2d0783f57356766f886616ac838dde726897337f2d0d.nix;
+        revNum = 0;
+        sha256 = "a2fbedac18637795864e2d0783f57356766f886616ac838dde726897337f2d0d";
+      };
+      default = "r0";
+    };
+  };
 }

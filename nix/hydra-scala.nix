@@ -109,4 +109,15 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "df0e8ad1e59e4e41af6e0ee0ec9f005c8781c35085684fcd9e3a37854f276d70";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-scala-0.18.2-r0-d1e4c113171636fae20ef6e16fc907d069169d6b139e73cd9f8a41fa03b110f1.nix;
+        revNum = 0;
+        sha256 = "d1e4c113171636fae20ef6e16fc907d069169d6b139e73cd9f8a41fa03b110f1";
+      };
+      default = "r0";
+    };
+  };
 }

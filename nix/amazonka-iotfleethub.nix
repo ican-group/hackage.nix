@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "770271d53b20b35a12ca29b8720fc211418b419358f840ec52ca65542cb7cb3f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iotfleethub-2.1-r0-7407937b75494cbcaebf0cc9b758c4aa1aabc62b594aec7d100f3c7f537e783e.nix;
+        revNum = 0;
+        sha256 = "7407937b75494cbcaebf0cc9b758c4aa1aabc62b594aec7d100f3c7f537e783e";
+      };
+      default = "r0";
+    };
+  };
 }

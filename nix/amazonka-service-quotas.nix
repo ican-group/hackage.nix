@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "0a448fb07d9e666268e97cfbb6985167378abe7bc42acda34893e5b739261135";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-service-quotas-2.1-r0-f93c8309efd93cc2e608afee4f4c634eccbabef9eebb290c9356a7d3e6cf1832.nix;
+        revNum = 0;
+        sha256 = "f93c8309efd93cc2e608afee4f4c634eccbabef9eebb290c9356a7d3e6cf1832";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "b8600e0e53891ef79ac199d5d1ffed56d6529d58ff167e612645bf0427980fb5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cloudtrail-2.1-r0-61cd5ff07734bf08bf45e013d9bb762e17b0941981556a6c2565c8f5d439c784.nix;
+        revNum = 0;
+        sha256 = "61cd5ff07734bf08bf45e013d9bb762e17b0941981556a6c2565c8f5d439c784";
+      };
+      default = "r0";
+    };
+  };
 }

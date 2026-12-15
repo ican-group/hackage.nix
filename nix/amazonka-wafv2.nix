@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "7ca9daa1ec78f9660a832e0b58bcfc8124f4007385dbb8e25cc23558810ddf1e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-wafv2-2.1-r0-f9de27abece791857a3d8e5fc56bc561c1bb26842eb7052c818836c478a80671.nix;
+        revNum = 0;
+        sha256 = "f9de27abece791857a3d8e5fc56bc561c1bb26842eb7052c818836c478a80671";
+      };
+      default = "r0";
+    };
+  };
 }

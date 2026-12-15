@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "83c85ce8080f2a641a40f10b21482a0d707c9a65f3ae83be8d60ef7a45139f25";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ec2-instance-connect-2.1-r0-e078674978de1910c755f8efdbafa004dbb7900bc5f06fd5d42b8a64affe49c6.nix;
+        revNum = 0;
+        sha256 = "e078674978de1910c755f8efdbafa004dbb7900bc5f06fd5d42b8a64affe49c6";
+      };
+      default = "r0";
+    };
+  };
 }

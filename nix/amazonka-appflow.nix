@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "89687c90d8ba5b16187fb4a6f826f2825ee4a1c69e72cc11e9dec636fbe5f090";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-appflow-2.1-r0-c91b1175690a82667a1d5b078df2322ea8d89491699f34653994c7ce134557ee.nix;
+        revNum = 0;
+        sha256 = "c91b1175690a82667a1d5b078df2322ea8d89491699f34653994c7ce134557ee";
+      };
+      default = "r0";
+    };
+  };
 }

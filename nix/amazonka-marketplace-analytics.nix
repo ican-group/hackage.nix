@@ -255,4 +255,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "1053a328393eaa0f1fa8dbf34f9114d1e338385738eca34612548649d9b2a65e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-marketplace-analytics-2.1-r0-d8fb0c5cb08dc14da5dfe78cf70f17be8d649828558f4db91f51157e7e11084d.nix;
+        revNum = 0;
+        sha256 = "d8fb0c5cb08dc14da5dfe78cf70f17be8d649828558f4db91f51157e7e11084d";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -109,4 +109,15 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "47ab68b16ebb34772abfdebc291651925196a3c3780a9c1790d3988dc6be85e6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-pg-0.18.2-r0-63a41da5c1587ac6b6ce608c044d21388b25308d9994d6f56468f9b629d68b97.nix;
+        revNum = 0;
+        sha256 = "63a41da5c1587ac6b6ce608c044d21388b25308d9994d6f56468f9b629d68b97";
+      };
+      default = "r0";
+    };
+  };
 }

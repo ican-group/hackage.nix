@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "5bb8af8d0a46c8a030bc9d52f9e5002591730286631a0ac7eac9f85fefbc58db";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kendra-2.1-r0-63195f073577da639d582d46309969aedabe559696193db2c81a95495c905c20.nix;
+        revNum = 0;
+        sha256 = "63195f073577da639d582d46309969aedabe559696193db2c81a95495c905c20";
+      };
+      default = "r0";
+    };
+  };
 }

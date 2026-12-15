@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "2.0.0.1" = {
+    sha256 = "f332372e110e7808d8e59cc848f6e1ab4587c1fc2a9155ad83a0dd719066b3ea";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aihc-cabal-syntax-2.0.0.1-r0-9128ed19ce1d5229f8245cc7c9ee4d993000f291ddd50b804f9c8d1499fd43b0.nix;
+        revNum = 0;
+        sha256 = "9128ed19ce1d5229f8245cc7c9ee4d993000f291ddd50b804f9c8d1499fd43b0";
+      };
+      default = "r0";
+    };
+  };
 }

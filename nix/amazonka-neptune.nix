@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e86ca179e6809cdefac0907c6e60a4dff3489147b2be644362087389358918b9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-neptune-2.1-r0-c8c9c5a366a57c2e5db9e8cdad802c04dcf5fad7274906f1fb5025dc96ac4cec.nix;
+        revNum = 0;
+        sha256 = "c8c9c5a366a57c2e5db9e8cdad802c04dcf5fad7274906f1fb5025dc96ac4cec";
+      };
+      default = "r0";
+    };
+  };
 }

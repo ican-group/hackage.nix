@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "b197b636ebed375dc96a9e8d8e29602d1998c670b34fbe0dd2e16ea8798b9f7f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-signer-2.1-r0-570a0ef8270f4ebc6b406b126556c54e269353519faf6347b8e32be2c4424eff.nix;
+        revNum = 0;
+        sha256 = "570a0ef8270f4ebc6b406b126556c54e269353519faf6347b8e32be2c4424eff";
+      };
+      default = "r0";
+    };
+  };
 }

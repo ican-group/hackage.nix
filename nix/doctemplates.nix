@@ -108,6 +108,17 @@
       default = "r0";
     };
   };
+  "0.12" = {
+    sha256 = "608f1187e670262481345159297b1a13447a5aaf9947e37ba3b52ba79e0c2a64";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/doctemplates-0.12-r0-ab4b4540bf4a93893b684ca29161a50d041856a57c2dc8caa44dc84b98959d03.nix;
+        revNum = 0;
+        sha256 = "ab4b4540bf4a93893b684ca29161a50d041856a57c2dc8caa44dc84b98959d03";
+      };
+      default = "r0";
+    };
+  };
   "0.2" = {
     sha256 = "2589e932c9e10d37686143dbefac12f09e1e5acdbe2818abc7c54106d86971f2";
     revisions = {

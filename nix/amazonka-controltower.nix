@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "7cac456963fb973387f8cb26b95afe7018aa7467ee84792c75b11049cc5b308d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-controltower-2.1-r0-7594f84b341ab8354df5e9679439fd1dab64007afdda41f7905a05d51dbd9a31.nix;
+        revNum = 0;
+        sha256 = "7594f84b341ab8354df5e9679439fd1dab64007afdda41f7905a05d51dbd9a31";
+      };
+      default = "r0";
+    };
+  };
 }

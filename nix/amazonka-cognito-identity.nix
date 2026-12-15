@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e8244f71ef89c9d1bd0e9619b7a449b715a1454fdad217b4c67d22656d401822";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cognito-identity-2.1-r0-bcbde33a83536f8d9944c54043aa92f5a1cb9e39c4974f39ff454fd7812dee1c.nix;
+        revNum = 0;
+        sha256 = "bcbde33a83536f8d9944c54043aa92f5a1cb9e39c4974f39ff454fd7812dee1c";
+      };
+      default = "r0";
+    };
+  };
 }

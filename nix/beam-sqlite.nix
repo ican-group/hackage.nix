@@ -271,4 +271,15 @@
       default = "r2";
     };
   };
+  "0.7.0.1" = {
+    sha256 = "4d0f3c845b831a1c3505ca11bc005b9023f742041966832883b2448dc24c283e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/beam-sqlite-0.7.0.1-r0-82806c6a5819d5494d4aaf1b732028e44b6b036c2692f096097d0c8e294ab509.nix;
+        revNum = 0;
+        sha256 = "82806c6a5819d5494d4aaf1b732028e44b6b036c2692f096097d0c8e294ab509";
+      };
+      default = "r0";
+    };
+  };
 }

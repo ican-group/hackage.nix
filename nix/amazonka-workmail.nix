@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "265a85eb41e1e540e0e359f2d658836f0e672c3bd34d05e72114e64859615851";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-workmail-2.1-r0-84a3edeeb3016ed7b7b98d74f83de59e2af837722bc9e197249eaebe5c3dd4d8.nix;
+        revNum = 0;
+        sha256 = "84a3edeeb3016ed7b7b98d74f83de59e2af837722bc9e197249eaebe5c3dd4d8";
+      };
+      default = "r0";
+    };
+  };
 }

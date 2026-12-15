@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4aee2bf17579290e3ddaf981079acb1df45c165714622cdcca3cfe1a73e7ada6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-memorydb-2.1-r0-ed3ad53d0a16b4a6bfaeb238690cd345e10a37f222683d2f255ff751744843a9.nix;
+        revNum = 0;
+        sha256 = "ed3ad53d0a16b4a6bfaeb238690cd345e10a37f222683d2f255ff751744843a9";
+      };
+      default = "r0";
+    };
+  };
 }

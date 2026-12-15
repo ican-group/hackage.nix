@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e25b82d090a2e7dcff53668d2c94fdc821bcc467b39bb2794ce1e58e0d9fb1b7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-health-2.1-r0-4e261741947fbc5f769b4cf408544e7970181748d6b1f5c936ef18f7939794f2.nix;
+        revNum = 0;
+        sha256 = "4e261741947fbc5f769b4cf408544e7970181748d6b1f5c936ef18f7939794f2";
+      };
+      default = "r0";
+    };
+  };
 }

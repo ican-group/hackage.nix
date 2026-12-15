@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "947170fb7a31df9b5e69983c1b458d7c0924b77b8ab75e878ee3d779a3f69bf7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-autoscaling-plans-2.1-r0-c897e46e134a2d38a5d7c43e4dc37c64855e75721670090e93abe10f8c99b69b.nix;
+        revNum = 0;
+        sha256 = "c897e46e134a2d38a5d7c43e4dc37c64855e75721670090e93abe10f8c99b69b";
+      };
+      default = "r0";
+    };
+  };
 }

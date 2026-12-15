@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "c2221bd8e2128e7446a5d89d8b3b6ae9dda0e2ec6441b1ff826dbb3a6bbf735a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ssm-contacts-2.1-r0-2391feb39081a5ca5c3899ade24cfa549d8db2c1bf39818f99e557f398458b35.nix;
+        revNum = 0;
+        sha256 = "2391feb39081a5ca5c3899ade24cfa549d8db2c1bf39818f99e557f398458b35";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "d9f13ea476e2f59c89a25217d33a137cc4f025553db42128aac86d2963e3c5ea";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iotwireless-2.1-r0-4cf72102a7d8e2c08ddbeda64bd82a4c261d5bbff2879803e9443332706d441f.nix;
+        revNum = 0;
+        sha256 = "4cf72102a7d8e2c08ddbeda64bd82a4c261d5bbff2879803e9443332706d441f";
+      };
+      default = "r0";
+    };
+  };
 }

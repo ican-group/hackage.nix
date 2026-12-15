@@ -131,4 +131,15 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "98f70c628ac2e7834737a4be3d5c316f06c2cb96d943b98863452555e3113d50";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-kernel-0.18.2-r0-1e96dcbc15496849cd2bba941827d59ffc748d6eef1b96126d74ba5ef28a95a3.nix;
+        revNum = 0;
+        sha256 = "1e96dcbc15496849cd2bba941827d59ffc748d6eef1b96126d74ba5ef28a95a3";
+      };
+      default = "r0";
+    };
+  };
 }

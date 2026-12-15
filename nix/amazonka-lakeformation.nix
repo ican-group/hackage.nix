@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "8974490b0f304dfdf2cab109ed814bac9cbea9030bee8d8140ae899f7debc984";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-lakeformation-2.1-r0-1537280951c094a29c84d0aff62525a37cfe2b3b0efc0de27abeb537d8a406bd.nix;
+        revNum = 0;
+        sha256 = "1537280951c094a29c84d0aff62525a37cfe2b3b0efc0de27abeb537d8a406bd";
+      };
+      default = "r0";
+    };
+  };
 }

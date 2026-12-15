@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "09d4ecc512b8e7b0d22bd67b7ad0d1d874bb8030d1655c5e68ae27318dd7a913";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-robomaker-2.1-r0-235d0feb2e886562ff742771c882d4063d8865b2dc5ef9b6fd3616f1c8e9e1ac.nix;
+        revNum = 0;
+        sha256 = "235d0feb2e886562ff742771c882d4063d8865b2dc5ef9b6fd3616f1c8e9e1ac";
+      };
+      default = "r0";
+    };
+  };
 }

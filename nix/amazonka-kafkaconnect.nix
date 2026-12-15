@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "ea1d89b4d6f4a9501e15ee681d5eaf599ffb819401024eb27b131d7cf233668a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kafkaconnect-2.1-r0-a16eac67296265c303bcb04671492d7933d7cd800caa55bb43f25ef85926d648.nix;
+        revNum = 0;
+        sha256 = "a16eac67296265c303bcb04671492d7933d7cd800caa55bb43f25ef85926d648";
+      };
+      default = "r0";
+    };
+  };
 }

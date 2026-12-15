@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "cafdf553c5df7111c354ff1f572aa5fb620532ede5dc494dfd3365d4b9b1c590";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iot1click-projects-2.1-r0-6ef24bc97d453f0ae2a35035db7573a4adf46f61de181f22cfa2e98634f9e462.nix;
+        revNum = 0;
+        sha256 = "6ef24bc97d453f0ae2a35035db7573a4adf46f61de181f22cfa2e98634f9e462";
+      };
+      default = "r0";
+    };
+  };
 }

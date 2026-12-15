@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4415cf37207392dbfa5da95a6bf04dd2084284a14d908caba5eb82c47e2da1ca";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-timestream-write-2.1-r0-0089b9417a65437913c22a3e58755ca9b6b696db98ad72bcfdb9d13c703c45eb.nix;
+        revNum = 0;
+        sha256 = "0089b9417a65437913c22a3e58755ca9b6b696db98ad72bcfdb9d13c703c45eb";
+      };
+      default = "r0";
+    };
+  };
 }

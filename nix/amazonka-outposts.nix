@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "7d65cfbb12ae77cfe83bf2c384baaab1786f10d0d6e7c2db6288d278ce58ad08";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-outposts-2.1-r0-3a447dc32feda16cb80f6b2c97558eb0a0751f1d492ccd05fd8697818dbb47ca.nix;
+        revNum = 0;
+        sha256 = "3a447dc32feda16cb80f6b2c97558eb0a0751f1d492ccd05fd8697818dbb47ca";
+      };
+      default = "r0";
+    };
+  };
 }

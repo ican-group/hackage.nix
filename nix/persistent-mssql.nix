@@ -20,4 +20,15 @@
       default = "r2";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "38b807b42a3ee3c9737272b9e7ac126b6d679882e233cc7e81263db76bdacd42";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/persistent-mssql-0.1.1.0-r0-9edae94de1d59576e5e12d02bd72c6c40a1dc654f9e67b5453b88e07344baa85.nix;
+        revNum = 0;
+        sha256 = "9edae94de1d59576e5e12d02bd72c6c40a1dc654f9e67b5453b88e07344baa85";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "bace7c6def4983262925374130b6d2bc504134c4d219e35b72d0ea57de095da5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-keyspaces-2.1-r0-4323d617b39d8547373761406b1ad662086beb2761253d7d37657f2b8b75a9c3.nix;
+        revNum = 0;
+        sha256 = "4323d617b39d8547373761406b1ad662086beb2761253d7d37657f2b8b75a9c3";
+      };
+      default = "r0";
+    };
+  };
 }

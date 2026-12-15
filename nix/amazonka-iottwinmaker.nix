@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "69b89b8352638e354476647d21f0c4fe972c8fe618e91a005e7ca05f354f60a1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iottwinmaker-2.1-r0-ce6f2af4e35858ffb93eddf2b10c5220ef59ec8627a2d8689e8ded8c697a008b.nix;
+        revNum = 0;
+        sha256 = "ce6f2af4e35858ffb93eddf2b10c5220ef59ec8627a2d8689e8ded8c697a008b";
+      };
+      default = "r0";
+    };
+  };
 }

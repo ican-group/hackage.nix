@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "afe7229b381a607251108084e49f6e0f652f5555d8d8f5938af49a7486070869";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-dynamodb-2.1-r0-c87a2649ce9a41c0371c3ae9b9043a6327583450fb2b4b6f5974600b193ca023.nix;
+        revNum = 0;
+        sha256 = "c87a2649ce9a41c0371c3ae9b9043a6327583450fb2b4b6f5974600b193ca023";
+      };
+      default = "r0";
+    };
+  };
 }

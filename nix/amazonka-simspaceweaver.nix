@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "6d1bd68ce96734f0096a8d0881300195d07481c9176fe763d75c4cd8dcccdb86";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-simspaceweaver-2.1-r0-0e28370d226c0afbe76fb81e7a2cbdff06b75beb8ddb0103b8ddc5cad1d67cc0.nix;
+        revNum = 0;
+        sha256 = "0e28370d226c0afbe76fb81e7a2cbdff06b75beb8ddb0103b8ddc5cad1d67cc0";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "0e353d41dde436fbf2fb9cb4014f97d74781daa2697902c80b68dfbeea62a468";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-honeycode-2.1-r0-444f9e736525f3fcd5bbcff02898fc12cb701bd15deca203a1063ca25c95a3bc.nix;
+        revNum = 0;
+        sha256 = "444f9e736525f3fcd5bbcff02898fc12cb701bd15deca203a1063ca25c95a3bc";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a3bc7bc43b2d9325f5ec1be9f886444dac054c5778db5db30563c02c41119dfd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-workmailmessageflow-2.1-r0-08b9f80db2ee020a9cc8b3412112e3ac217aca210f01131eff9d81f125643780.nix;
+        revNum = 0;
+        sha256 = "08b9f80db2ee020a9cc8b3412112e3ac217aca210f01131eff9d81f125643780";
+      };
+      default = "r0";
+    };
+  };
 }

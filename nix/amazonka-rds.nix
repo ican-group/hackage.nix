@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "eb10493d647cece2191ba4a55b8c4075b35cbead625adf21d38abc7a01fedff4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-rds-2.1-r0-9d17545a21c1823aa24dd6fb1d2e836434dcbd8d810b5fdd81ce568828b538d9.nix;
+        revNum = 0;
+        sha256 = "9d17545a21c1823aa24dd6fb1d2e836434dcbd8d810b5fdd81ce568828b538d9";
+      };
+      default = "r0";
+    };
+  };
 }

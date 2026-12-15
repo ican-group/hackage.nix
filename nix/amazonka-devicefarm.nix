@@ -399,4 +399,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "39551add809037a52f7420c450b2904d1b4e7e37f2f6fa7860d8373ce863dd2e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-devicefarm-2.1-r0-0de9b744311d587a63c662eb70f14e81e84df4e607d882ad73d39ad8993dcc74.nix;
+        revNum = 0;
+        sha256 = "0de9b744311d587a63c662eb70f14e81e84df4e607d882ad73d39ad8993dcc74";
+      };
+      default = "r0";
+    };
+  };
 }

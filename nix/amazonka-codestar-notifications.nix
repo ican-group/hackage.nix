@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "866f1d38652f5ee916ec0d559e24e377e179487edf22aff929d98643935b7669";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-codestar-notifications-2.1-r0-7f8d1b5cacb32ed7c17aa9c5c605da8f487261c811ca93625d9663f7d5ab426e.nix;
+        revNum = 0;
+        sha256 = "7f8d1b5cacb32ed7c17aa9c5c605da8f487261c811ca93625d9663f7d5ab426e";
+      };
+      default = "r0";
+    };
+  };
 }

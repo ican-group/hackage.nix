@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "482552bfba0a103b009a4d0e874e1a53866a27d91bba9102dbb925ef0b6e1bd6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-compute-optimizer-2.1-r0-92339d7bb66f2b2151e7748dce3d0548f34bd1abe728d4e7171fe2bd0626d433.nix;
+        revNum = 0;
+        sha256 = "92339d7bb66f2b2151e7748dce3d0548f34bd1abe728d4e7171fe2bd0626d433";
+      };
+      default = "r0";
+    };
+  };
 }

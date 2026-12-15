@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3c9fe10d5a11fa42fb9dc9ac68eb5eb52aa49e1e6dd14d124bdbcfebd75e8d54";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-lightsail-2.1-r0-f5586d0645238a96d878d68a43298baf7e7126fa5b4019c741c0aae9bbc97a95.nix;
+        revNum = 0;
+        sha256 = "f5586d0645238a96d878d68a43298baf7e7126fa5b4019c741c0aae9bbc97a95";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "aeae43b83f3cf85e91479da820b98b8202604c92d110eac03cb36efbbe407ffa";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-shield-2.1-r0-25c710f44d1c68b76c413256735645f16472bfaef75d7e485dafcb4dfd6076ce.nix;
+        revNum = 0;
+        sha256 = "25c710f44d1c68b76c413256735645f16472bfaef75d7e485dafcb4dfd6076ce";
+      };
+      default = "r0";
+    };
+  };
 }

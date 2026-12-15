@@ -159,4 +159,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a3acc9000017c6d8570f2a2d191f132e2e7f1f95d3659ce4334f06ce366beae4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-gamelift-2.1-r0-4d89ef40f06ce060029d1150ef87918f127dc749b7e2938916ad9be6a5c14067.nix;
+        revNum = 0;
+        sha256 = "4d89ef40f06ce060029d1150ef87918f127dc749b7e2938916ad9be6a5c14067";
+      };
+      default = "r0";
+    };
+  };
 }

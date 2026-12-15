@@ -127,4 +127,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e0a838b236e19addb6840e2dc20df7766ed3b59c33a6f85620ffebf0c4c74758";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-application-autoscaling-2.1-r0-839c9e33e6cc2d7f8813de0b1b81efcf5a80e784334f0634bc86e9b4bacbc790.nix;
+        revNum = 0;
+        sha256 = "839c9e33e6cc2d7f8813de0b1b81efcf5a80e784334f0634bc86e9b4bacbc790";
+      };
+      default = "r0";
+    };
+  };
 }

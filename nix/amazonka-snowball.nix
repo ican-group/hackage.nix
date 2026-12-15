@@ -95,4 +95,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "33ea247e864fd094d6e4e2b877ef0a2a756cd4fbffbdad85e89e81047d5b4e29";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-snowball-2.1-r0-9050dc637f8fcd41daa0638fe0ac58782042f1e8d90e4fa4be55315c0a9c1c3d.nix;
+        revNum = 0;
+        sha256 = "9050dc637f8fcd41daa0638fe0ac58782042f1e8d90e4fa4be55315c0a9c1c3d";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -2872,7 +2872,17 @@
         revNum = 0;
         sha256 = "6a111b26c3e710f1e080a7543cf93766c4cc53ac560dbaa0d4b7ddc98a2f7b1d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/persistent-2.18.1.0-r1-85efd126ae807ad34b2cf331d4089383a9cc8f7e91d01d7b61e2dcfe64e1b198.nix;
+        revNum = 1;
+        sha256 = "85efd126ae807ad34b2cf331d4089383a9cc8f7e91d01d7b61e2dcfe64e1b198";
+      };
+      r2 = {
+        nix = import ../hackage/persistent-2.18.1.0-r2-0ca25f919c90207cae0ed13c379cb1af817e49de9b92c3d9fdf2f850537f7e3e.nix;
+        revNum = 2;
+        sha256 = "0ca25f919c90207cae0ed13c379cb1af817e49de9b92c3d9fdf2f850537f7e3e";
+      };
+      default = "r2";
     };
   };
   "2.2" = {

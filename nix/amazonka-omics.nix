@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4e27759b21e402997fee49afc32ea5a67e940e871159b84eff75a33e1034a332";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-omics-2.1-r0-ad76c077227ccff899a7919c9ee7beb424e0f9cb98d34ba392db43b599a28162.nix;
+        revNum = 0;
+        sha256 = "ad76c077227ccff899a7919c9ee7beb424e0f9cb98d34ba392db43b599a28162";
+      };
+      default = "r0";
+    };
+  };
 }

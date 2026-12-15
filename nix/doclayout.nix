@@ -169,4 +169,15 @@
       default = "r0";
     };
   };
+  "0.6.1" = {
+    sha256 = "cd1dc16c8ebde9b7d98eb8e303391599d3e194aaf832c0f659443bbb38c4d1d9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/doclayout-0.6.1-r0-e01a903bdbddc9f9e7875f91762eee54a949ade10b6f06a5517c72d75853ba2d.nix;
+        revNum = 0;
+        sha256 = "e01a903bdbddc9f9e7875f91762eee54a949ade10b6f06a5517c72d75853ba2d";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.2.1.0" = {
+    sha256 = "c2dd1de98f83c66f9c8146f5ffe4124f52117a69835c46ec1fe950cbe2718b9e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/HDBC-mssql-0.2.1.0-r0-18ad85b903efcafea3d66d8a0f13c3b352377cdf1dba0ae89dd1e102a65eba0c.nix;
+        revNum = 0;
+        sha256 = "18ad85b903efcafea3d66d8a0f13c3b352377cdf1dba0ae89dd1e102a65eba0c";
+      };
+      default = "r0";
+    };
+  };
 }

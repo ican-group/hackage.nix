@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4733909d68e2c912c53ba2ecdd369e3b1bcf6f8bb2dddb66af2bf99480db78e6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iot-analytics-2.1-r0-e61cbb1ecfeeff8dc9aa8f580fa071a456c7c96c4f7d97eee3eadba3c7cd897f.nix;
+        revNum = 0;
+        sha256 = "e61cbb1ecfeeff8dc9aa8f580fa071a456c7c96c4f7d97eee3eadba3c7cd897f";
+      };
+      default = "r0";
+    };
+  };
 }

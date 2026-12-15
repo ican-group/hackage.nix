@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4787ba41169f2105eadb7f67fb7e15cef262d916d41c0cab92a842c0882651f2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-savingsplans-2.1-r0-44a7b4e402d71fabcc74d691fcb4eb8ae434b62ce5b9b3cf60d4a95bed103703.nix;
+        revNum = 0;
+        sha256 = "44a7b4e402d71fabcc74d691fcb4eb8ae434b62ce5b9b3cf60d4a95bed103703";
+      };
+      default = "r0";
+    };
+  };
 }

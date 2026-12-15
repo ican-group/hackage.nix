@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "75b343d26bea762fbf86df0f6a8b8aea66af4df2d501d52127504bb1c39e75a0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-comprehendmedical-2.1-r0-d4346d7d79aa44d66c4e466a16475e8dd4432d6a73b8ca2f9fa7458f48969c54.nix;
+        revNum = 0;
+        sha256 = "d4346d7d79aa44d66c4e466a16475e8dd4432d6a73b8ca2f9fa7458f48969c54";
+      };
+      default = "r0";
+    };
+  };
 }

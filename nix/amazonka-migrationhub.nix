@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "8356784d4ae205a20d54d06a4a3896cdf29ad2aadb32a915731433307614efee";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-migrationhub-2.1-r0-347214237d9cdfb2f9dcf5a29501f3ee586c4e27b9c04a4457cb8081a35ed812.nix;
+        revNum = 0;
+        sha256 = "347214237d9cdfb2f9dcf5a29501f3ee586c4e27b9c04a4457cb8081a35ed812";
+      };
+      default = "r0";
+    };
+  };
 }

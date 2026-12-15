@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "cdb07d0d5ffff89471153f295f060bd3c5a8a2ea932f14ccb0fc10e6868b3863";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-redshift-serverless-2.1-r0-e88ae5fa5e44318bed04fea28da056435e1d9bc6b52324c38e0f39e5cd648851.nix;
+        revNum = 0;
+        sha256 = "e88ae5fa5e44318bed04fea28da056435e1d9bc6b52324c38e0f39e5cd648851";
+      };
+      default = "r0";
+    };
+  };
 }

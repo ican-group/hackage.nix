@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "9568e10cbb102cc85ff0e04639f71b7bd83eb78509bb204040e55943bf7970b1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ivschat-2.1-r0-71ca2128c292bfde30dce2cbe4037d1ba25a6dba5bfcbb549b6c23c79b2a7eea.nix;
+        revNum = 0;
+        sha256 = "71ca2128c292bfde30dce2cbe4037d1ba25a6dba5bfcbb549b6c23c79b2a7eea";
+      };
+      default = "r0";
+    };
+  };
 }

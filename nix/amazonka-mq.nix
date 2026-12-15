@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "5ea4cd6e34a2cf54daeaf181b1a9f8c87049c3f794561f146ed4f3eca7c13514";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-mq-2.1-r0-d6e4ede9f0f6eb237b9df4fc521fde89d74d0f23bdb86bf866bab00b78d738e0.nix;
+        revNum = 0;
+        sha256 = "d6e4ede9f0f6eb237b9df4fc521fde89d74d0f23bdb86bf866bab00b78d738e0";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "0b979279225caefd4b9cc6dca6454f9029effd8e6d799f9f38048f7b8b5579a0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-workspaces-web-2.1-r0-eec350f5dbff9db6eece62b1c8d1425670e58f5faf061e1e2683d2a1fdd55a98.nix;
+        revNum = 0;
+        sha256 = "eec350f5dbff9db6eece62b1c8d1425670e58f5faf061e1e2683d2a1fdd55a98";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "60943ef701522e3107e25661ac278b0b6175c08a3c5cd6974c1625d94f0bcff6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-snow-device-management-2.1-r0-34fa9e4b1b05c73e343e7a34a88aaa558b0c38aa894ac7e2af0e80918f2bf6ce.nix;
+        revNum = 0;
+        sha256 = "34fa9e4b1b05c73e343e7a34a88aaa558b0c38aa894ac7e2af0e80918f2bf6ce";
+      };
+      default = "r0";
+    };
+  };
 }

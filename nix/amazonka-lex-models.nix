@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "58d37403527168f3e90a1772507f9884600695a9aa65bd48effdead85954af00";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-lex-models-2.1-r0-bae6f7dd25fd723b873cc035bbc18a8f2e1ac260d335316165c68b8654427ce5.nix;
+        revNum = 0;
+        sha256 = "bae6f7dd25fd723b873cc035bbc18a8f2e1ac260d335316165c68b8654427ce5";
+      };
+      default = "r0";
+    };
+  };
 }

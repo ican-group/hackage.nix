@@ -12,7 +12,12 @@
         revNum = 1;
         sha256 = "b11160c8ff70164596824a704668a20d2cbc94a0a786ed4f9b92c97d2834ee4d";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/acme-not-a-joke-warp-0.1.0.0-r2-b427da8c97393406317eb09ac21202578d7c9b50f332381efa323e98e33e3bcd.nix;
+        revNum = 2;
+        sha256 = "b427da8c97393406317eb09ac21202578d7c9b50f332381efa323e98e33e3bcd";
+      };
+      default = "r2";
     };
   };
 }

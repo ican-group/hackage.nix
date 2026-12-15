@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "27b633df6ac0503a64b632dc95970c614aae0d2426d2c671bd3fb777083dcaf8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-waf-regional-2.1-r0-57b4797782dafa3c3d4b270387f21d9b77c1426d87305308e4f9d0f6daf1e9f0.nix;
+        revNum = 0;
+        sha256 = "57b4797782dafa3c3d4b270387f21d9b77c1426d87305308e4f9d0f6daf1e9f0";
+      };
+      default = "r0";
+    };
+  };
 }

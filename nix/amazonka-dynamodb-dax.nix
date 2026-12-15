@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "17ec71ffbab82b7a216a0a230f5b1483d80515707622a3131e26c37581c513b3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-dynamodb-dax-2.1-r0-0dfd0d48de288c528dcd92c24731990eb0d33977f665a39c9b40c3285c748cc2.nix;
+        revNum = 0;
+        sha256 = "0dfd0d48de288c528dcd92c24731990eb0d33977f665a39c9b40c3285c748cc2";
+      };
+      default = "r0";
+    };
+  };
 }

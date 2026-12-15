@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.2.1.2" = {
+    sha256 = "0bb731be334ba139805b79d59db85df2f489e49dfaa457a6623258fb5f4f9980";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/commonmark-cli-0.2.1.2-r0-d2bf4ab34fa60432f36dbfab433e504ea35050c7de9f93837d9cc1f433918da2.nix;
+        revNum = 0;
+        sha256 = "d2bf4ab34fa60432f36dbfab433e504ea35050c7de9f93837d9cc1f433918da2";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -447,4 +447,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "50caadc55d3e7c7fb54f4aa58fefa67099e1394a75a86cb31654d6856c6d5d16";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-workspaces-2.1-r0-b099207e6ac980e886e8dcfb63c3ee6950f950c3b213ea29cd824bd711b2bd39.nix;
+        revNum = 0;
+        sha256 = "b099207e6ac980e886e8dcfb63c3ee6950f950c3b213ea29cd824bd711b2bd39";
+      };
+      default = "r0";
+    };
+  };
 }

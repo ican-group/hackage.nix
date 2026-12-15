@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4619fd8386906148c21754422437d1d816c8f5bf990291c208606012b64cf503";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-workdocs-2.1-r0-7fbc3f2c55faed974e07ad6af5d9fe2071f86217c196b32f417f69dad8f63861.nix;
+        revNum = 0;
+        sha256 = "7fbc3f2c55faed974e07ad6af5d9fe2071f86217c196b32f417f69dad8f63861";
+      };
+      default = "r0";
+    };
+  };
 }

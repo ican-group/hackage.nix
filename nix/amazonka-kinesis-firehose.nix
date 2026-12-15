@@ -255,4 +255,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "940c4357973f226acc5abd12758f1ec307fdca440920a0a0e4f1827fbae8c803";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kinesis-firehose-2.1-r0-8d00fcb7a574e7b966ebf7877c1024a6b6f0a39459f329057f367f2bd91d9e10.nix;
+        revNum = 0;
+        sha256 = "8d00fcb7a574e7b966ebf7877c1024a6b6f0a39459f329057f367f2bd91d9e10";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e8725415fc6ce5306da29928dfbf3ad0487646e20c21da94d53f01cca50e3c1b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-emr-serverless-2.1-r0-dc561f6203ba8ff29b484b49d256e728f7f7693cd002d09fe59569bb4813d038.nix;
+        revNum = 0;
+        sha256 = "dc561f6203ba8ff29b484b49d256e728f7f7693cd002d09fe59569bb4813d038";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e277b8ea6f42a3dcfa8fb108932960409ee69b9d4fa1fa7301405dac92e3cb71";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-mechanicalturk-2.1-r0-050da75ae41274de966ab6c35b73a47955bff901fe8983ebc85da446d4d08e39.nix;
+        revNum = 0;
+        sha256 = "050da75ae41274de966ab6c35b73a47955bff901fe8983ebc85da446d4d08e39";
+      };
+      default = "r0";
+    };
+  };
 }

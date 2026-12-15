@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a82713e53823337f376f07192a20999195698e7e9c7c96b8c401deda6b915a5e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-guardduty-2.1-r0-323080176a1df00117d5ff0a672b6b86980ee349fe54f5ee7856bf48b73bee65.nix;
+        revNum = 0;
+        sha256 = "323080176a1df00117d5ff0a672b6b86980ee349fe54f5ee7856bf48b73bee65";
+      };
+      default = "r0";
+    };
+  };
 }

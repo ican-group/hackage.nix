@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4bf7f3f7c10a6f5a71dffeed197d5771463bcf8cce8dccbb65bec3c35d7c6fb3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-groundstation-2.1-r0-5e6b3b49e0242786739b65ba7a4ea4116cda5d3b56038ae2cf21c1b54ae2aeb9.nix;
+        revNum = 0;
+        sha256 = "5e6b3b49e0242786739b65ba7a4ea4116cda5d3b56038ae2cf21c1b54ae2aeb9";
+      };
+      default = "r0";
+    };
+  };
 }

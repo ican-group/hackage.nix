@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "9291a1287dcde8eeb70bdf5bb069e4a85a15ad6e382bdd2a744f00b8451e6bc4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-identitystore-2.1-r0-4ffc7bf1ebe0333044c097a733867f3953b0377dfd3bd10b2767a33feb10fd4f.nix;
+        revNum = 0;
+        sha256 = "4ffc7bf1ebe0333044c097a733867f3953b0377dfd3bd10b2767a33feb10fd4f";
+      };
+      default = "r0";
+    };
+  };
 }

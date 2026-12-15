@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "579f1e8368773e34920007a99260e2f0dcdf163a37a0b33e3c2c001e81e5b18b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-pinpoint-2.1-r0-49899f78bf59b01ab6f247b88afff28120e4b6139c096ce00af5f0e9860fe076.nix;
+        revNum = 0;
+        sha256 = "49899f78bf59b01ab6f247b88afff28120e4b6139c096ce00af5f0e9860fe076";
+      };
+      default = "r0";
+    };
+  };
 }

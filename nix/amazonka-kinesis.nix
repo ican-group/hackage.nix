@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "d167e3ead046963c1e356b0cdf7862e2f8214ffafb26da292b59a399705e3119";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kinesis-2.1-r0-57522b994b5df2c4bb7bd17cb820cd85b0f0318203cd5fba555520105bbdecdc.nix;
+        revNum = 0;
+        sha256 = "57522b994b5df2c4bb7bd17cb820cd85b0f0318203cd5fba555520105bbdecdc";
+      };
+      default = "r0";
+    };
+  };
 }

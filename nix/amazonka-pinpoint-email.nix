@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "d147ab93c47ac1ed5913b30bb8f3ec0d82940ee7173b551c7b4d57ee22406101";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-pinpoint-email-2.1-r0-ba53e4b4c7712fddd757a1b9a9ee42ce1920c9b8bfc0bd01410ff4845f1257ce.nix;
+        revNum = 0;
+        sha256 = "ba53e4b4c7712fddd757a1b9a9ee42ce1920c9b8bfc0bd01410ff4845f1257ce";
+      };
+      default = "r0";
+    };
+  };
 }

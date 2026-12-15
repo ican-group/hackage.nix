@@ -109,4 +109,15 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "d0edd4742e33d2e7e1c28f782335d0e2e29377b73474fd56c44fe2756e115d95";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-lisp-0.18.2-r0-8dc92c6663d046ccc243f1f7d34f236a832ac2ab96f9ac4b528f73ba281f6b76.nix;
+        revNum = 0;
+        sha256 = "8dc92c6663d046ccc243f1f7d34f236a832ac2ab96f9ac4b528f73ba281f6b76";
+      };
+      default = "r0";
+    };
+  };
 }

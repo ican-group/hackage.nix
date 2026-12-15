@@ -294,4 +294,15 @@
       default = "r3";
     };
   };
+  "0.6.1.0" = {
+    sha256 = "9e6ddc50d0aaae2a26a425b78f0a5eec928a76a24f4bff5250a20f75fc86f55c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/beam-migrate-0.6.1.0-r0-644959566bcb73f1f655213eea4a4497452559ebbe34294b5d7544c79a68c253.nix;
+        revNum = 0;
+        sha256 = "644959566bcb73f1f655213eea4a4497452559ebbe34294b5d7544c79a68c253";
+      };
+      default = "r0";
+    };
+  };
 }

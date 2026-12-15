@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "33045473e19abdeb756d2aa30638ba9f93278ab0f3ae3e98915aa760a572c218";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iotfleetwise-2.1-r0-e3264f40e6b7b374d9988e1129adc95f0457910b70dd2f28d78da8f79104961a.nix;
+        revNum = 0;
+        sha256 = "e3264f40e6b7b374d9988e1129adc95f0457910b70dd2f28d78da8f79104961a";
+      };
+      default = "r0";
+    };
+  };
 }

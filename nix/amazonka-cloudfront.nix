@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "03cca78b49e5be0ef9c6c88e8c4586478123da7baa5f71c74bbf2440259bdb77";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cloudfront-2.1-r0-0c4da229a1ac91c33fea83fcf9b8f4f0bab20bafa7bb0073fd63872ba3df4776.nix;
+        revNum = 0;
+        sha256 = "0c4da229a1ac91c33fea83fcf9b8f4f0bab20bafa7bb0073fd63872ba3df4776";
+      };
+      default = "r0";
+    };
+  };
 }

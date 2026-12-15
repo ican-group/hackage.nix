@@ -127,4 +127,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "d94facf95e8da05578fa285569ab12d8d0b2ca9c9edc8b9d2e5b3d087fe9aede";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-discovery-2.1-r0-da0f9d295403bc6d0c5af54d76ec78fce0ddb4e847b366968276f9f855d38109.nix;
+        revNum = 0;
+        sha256 = "da0f9d295403bc6d0c5af54d76ec78fce0ddb4e847b366968276f9f855d38109";
+      };
+      default = "r0";
+    };
+  };
 }

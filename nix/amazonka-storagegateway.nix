@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "0eeed2029f9d4cc0a66924c6b8816a6e209cad01f71169f6ff69939dc2ca4c31";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-storagegateway-2.1-r0-b0ba5ece182bbb80e6b018e1c00239a6f56c9a94f44597b8962cdfe498c0c1e4.nix;
+        revNum = 0;
+        sha256 = "b0ba5ece182bbb80e6b018e1c00239a6f56c9a94f44597b8962cdfe498c0c1e4";
+      };
+      default = "r0";
+    };
+  };
 }

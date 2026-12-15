@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "143ca96ee6d9bc5b8264a6fae1068122cbc6cc3e45779cab26e5152e13bb204a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cost-explorer-2.1-r0-ffb158599de53ac3d70254e92420911e6b8a1b79ea839a7393a5c244ac858c53.nix;
+        revNum = 0;
+        sha256 = "ffb158599de53ac3d70254e92420911e6b8a1b79ea839a7393a5c244ac858c53";
+      };
+      default = "r0";
+    };
+  };
 }

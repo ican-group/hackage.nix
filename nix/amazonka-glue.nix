@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "8cc4723d1373e9199b17d8ed7930bb342982c9d99853e4fa594e46618eafd487";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-glue-2.1-r0-f1ff9f06f2d1d77166600263a443ef9a08875ba43a3f90f26291708bb6034815.nix;
+        revNum = 0;
+        sha256 = "f1ff9f06f2d1d77166600263a443ef9a08875ba43a3f90f26291708bb6034815";
+      };
+      default = "r0";
+    };
+  };
 }

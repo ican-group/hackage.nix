@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "b3a99bda0919a22c22a73d335a816052b93a63563f5b73fb0d984e18a402a9bf";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iot-roborunner-2.1-r0-07d5c9be16c5b8d4539d552226f83489de9f0b7d750fd3bf47a62b9c7f06491a.nix;
+        revNum = 0;
+        sha256 = "07d5c9be16c5b8d4539d552226f83489de9f0b7d750fd3bf47a62b9c7f06491a";
+      };
+      default = "r0";
+    };
+  };
 }

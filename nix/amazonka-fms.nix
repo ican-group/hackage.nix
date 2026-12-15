@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "18b748a757654b615ba5b4d22e0ce5570de8ea7723371c6d3ffc76deae1cace3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-fms-2.1-r0-e31dd59f5c732aad01492af32fc8d0d6ce3ffacaa79a69deb868160a8b805ac7.nix;
+        revNum = 0;
+        sha256 = "e31dd59f5c732aad01492af32fc8d0d6ce3ffacaa79a69deb868160a8b805ac7";
+      };
+      default = "r0";
+    };
+  };
 }

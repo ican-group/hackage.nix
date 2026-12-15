@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "c977bd97b51de2db8e1a56a748b0051713f4d33cac7fe2960705ba3934340e63";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-worklink-2.1-r0-af78a58e3ba7d04cad8c7c619d5777fc5df07f4fa3f8c52cc61ad36a908023ff.nix;
+        revNum = 0;
+        sha256 = "af78a58e3ba7d04cad8c7c619d5777fc5df07f4fa3f8c52cc61ad36a908023ff";
+      };
+      default = "r0";
+    };
+  };
 }

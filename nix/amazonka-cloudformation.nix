@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "2a1649088ea8579c212eb3e7869af698ab8bcbbdcd70b02c9499fbb273491665";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cloudformation-2.1-r0-ef0aa6413409d14f50d1381d0a7d7352dfe1e0dbf3ef079dbec67df0af64d9fd.nix;
+        revNum = 0;
+        sha256 = "ef0aa6413409d14f50d1381d0a7d7352dfe1e0dbf3ef079dbec67df0af64d9fd";
+      };
+      default = "r0";
+    };
+  };
 }

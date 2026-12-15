@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "ec471bc0b3c0a0f7f516e31c974bcf3c9c31e4e01a65805ec5197eab253f2f11";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iotsitewise-2.1-r0-e18ec2200279958850094d094ebce3b07b9947fcb90026bdd7dd3f24c84afa80.nix;
+        revNum = 0;
+        sha256 = "e18ec2200279958850094d094ebce3b07b9947fcb90026bdd7dd3f24c84afa80";
+      };
+      default = "r0";
+    };
+  };
 }

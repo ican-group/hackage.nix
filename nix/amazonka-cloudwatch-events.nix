@@ -159,4 +159,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3b0e3498dc3577a2eb0a0bac31eb0d8a5a116f234717777af1b8c6127108b026";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cloudwatch-events-2.1-r0-7cfe396428dae9fd0074b94f848842ab8f7f5ccca63a2cac3aa23631055d7899.nix;
+        revNum = 0;
+        sha256 = "7cfe396428dae9fd0074b94f848842ab8f7f5ccca63a2cac3aa23631055d7899";
+      };
+      default = "r0";
+    };
+  };
 }

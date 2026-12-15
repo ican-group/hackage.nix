@@ -323,4 +323,15 @@
       default = "r0";
     };
   };
+  "0.4" = {
+    sha256 = "396f4dbac9789f40d860259ba8026e0f85c2b68ace8c9eb0a4a8648a7199c7f3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pandoc-lua-marshal-0.4-r0-aa207fe66e7aef4a015b75d82225dbddfd231d8c53c1c70a735c722559e19393.nix;
+        revNum = 0;
+        sha256 = "aa207fe66e7aef4a015b75d82225dbddfd231d8c53c1c70a735c722559e19393";
+      };
+      default = "r0";
+    };
+  };
 }

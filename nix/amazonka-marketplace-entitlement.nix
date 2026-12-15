@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "0c711bf34891655eb042e16f2dd28107f02416604dcd20fd7cbadf1bbc96e5fb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-marketplace-entitlement-2.1-r0-aab9b06aafec202eb68a2cc389cf05fdf7bba6c0387f3108f1bee33b7ff7bd88.nix;
+        revNum = 0;
+        sha256 = "aab9b06aafec202eb68a2cc389cf05fdf7bba6c0387f3108f1bee33b7ff7bd88";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "1dc4cb0ff9e8ae9d54ebb7331516b85ab17a2cd878cf0482448f3ac9c4fa5da5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-migrationhuborchestrator-2.1-r0-6fd7671c8488e9cc50acf168223c9342d70d83e979ea39009916ab8ff2fbe821.nix;
+        revNum = 0;
+        sha256 = "6fd7671c8488e9cc50acf168223c9342d70d83e979ea39009916ab8ff2fbe821";
+      };
+      default = "r0";
+    };
+  };
 }

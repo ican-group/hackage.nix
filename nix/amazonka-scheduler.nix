@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "c69a3f0069d52e2bd3ca1eab1d74bc95003fceea49084af04d130fb3e0632df8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-scheduler-2.1-r0-c8bbbeb372935fb68471d4218e39af08927342664c1a3f6ad71d9c52708b5098.nix;
+        revNum = 0;
+        sha256 = "c8bbbeb372935fb68471d4218e39af08927342664c1a3f6ad71d9c52708b5098";
+      };
+      default = "r0";
+    };
+  };
 }

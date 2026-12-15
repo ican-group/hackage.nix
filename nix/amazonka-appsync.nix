@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "345057fed9f77580a1da79f659997627278451c6372c03fd2a5964795bc41dd0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-appsync-2.1-r0-91af40051d1dd2d465254f977ae7626669f637614f42280e1abfaa6b8e7b7c5e.nix;
+        revNum = 0;
+        sha256 = "91af40051d1dd2d465254f977ae7626669f637614f42280e1abfaa6b8e7b7c5e";
+      };
+      default = "r0";
+    };
+  };
 }

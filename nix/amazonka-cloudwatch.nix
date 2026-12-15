@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "2e439e2bb453a2f61a7d753643776ef4bae042de22f2c3575e170e4d2bae61d2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cloudwatch-2.1-r0-4d4fa9b99947217f6b1353b210231b817ea3451eb6a24a6b603a7ccfaa9baae4.nix;
+        revNum = 0;
+        sha256 = "4d4fa9b99947217f6b1353b210231b817ea3451eb6a24a6b603a7ccfaa9baae4";
+      };
+      default = "r0";
+    };
+  };
 }

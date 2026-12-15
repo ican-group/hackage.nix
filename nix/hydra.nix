@@ -197,6 +197,17 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "a9247141cb93dea4da16913de0ded11cdb2527eac585df43820647b59c216096";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-0.18.2-r0-778b229c03c02356d6f95ffc1b79af43f82b965598060d50dca4691a972c2e9c.nix;
+        revNum = 0;
+        sha256 = "778b229c03c02356d6f95ffc1b79af43f82b965598060d50dca4691a972c2e9c";
+      };
+      default = "r0";
+    };
+  };
   "0.5.0" = {
     sha256 = "3b09df6cd1fcdaa4928a8576372e2bdd5a15a6aaa2c176acc1f75b2338fd732f";
     revisions = {

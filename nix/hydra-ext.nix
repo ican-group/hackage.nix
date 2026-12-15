@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "43b84df646cb65d67a0546d3cd199a97618542160ec3d71f584075e48a5f3e37";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-ext-0.18.2-r0-1a7c44b0eb51df5d9e8c3d02afaff0534d22e3d8fd7ea71796c5bcf5de1f5e22.nix;
+        revNum = 0;
+        sha256 = "1a7c44b0eb51df5d9e8c3d02afaff0534d22e3d8fd7ea71796c5bcf5de1f5e22";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "83a9cfb8af40ce06f630ea81af03f5fac333edb75fcbc75c5d9bc78f5d46a753";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-connect-contact-lens-2.1-r0-0d6680f6f102129903199d8a07c2dae42fe235a565c32df85b8b6506f8dfdcda.nix;
+        revNum = 0;
+        sha256 = "0d6680f6f102129903199d8a07c2dae42fe235a565c32df85b8b6506f8dfdcda";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e2c7dd01765c02746c4e745e1c735f07f9c94c2c6c006a3f54550a99c1fc3e8d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-billingconductor-2.1-r0-661d2194584ac41668662ec422455783b5b4ca5d1b838b8a2d6a8d13f3df11fc.nix;
+        revNum = 0;
+        sha256 = "661d2194584ac41668662ec422455783b5b4ca5d1b838b8a2d6a8d13f3df11fc";
+      };
+      default = "r0";
+    };
+  };
 }

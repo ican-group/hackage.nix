@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "35e8c4229bc139e5b384e52dee9462302af13e91507c432efc951be06f5d6a2f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-serverlessrepo-2.1-r0-fa99406cc09500eb8e4e54057b9846028aa22098d2f98dfb8d6a40cd7cad194c.nix;
+        revNum = 0;
+        sha256 = "fa99406cc09500eb8e4e54057b9846028aa22098d2f98dfb8d6a40cd7cad194c";
+      };
+      default = "r0";
+    };
+  };
 }

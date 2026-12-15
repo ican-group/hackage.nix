@@ -255,4 +255,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e98f921074459f48f34689d154c556431b080c2bd72a5944acac386d4aa5b77f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iot-2.1-r0-9b8c1dc036fc3af565279cbe4f4d285484c6f45077ccaa58912ff85b0f07d4dc.nix;
+        revNum = 0;
+        sha256 = "9b8c1dc036fc3af565279cbe4f4d285484c6f45077ccaa58912ff85b0f07d4dc";
+      };
+      default = "r0";
+    };
+  };
 }

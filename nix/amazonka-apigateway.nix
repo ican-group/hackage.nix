@@ -207,4 +207,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "0eb8a2d50a7f9ef26bffa4708f742901fcc51ecb6cf14467c3d681c0e3d362ba";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-apigateway-2.1-r0-c5dbed5544324c730a2cc0268b1149170b0dcc98ce3ed7748a581a0ae178c4e0.nix;
+        revNum = 0;
+        sha256 = "c5dbed5544324c730a2cc0268b1149170b0dcc98ce3ed7748a581a0ae178c4e0";
+      };
+      default = "r0";
+    };
+  };
 }

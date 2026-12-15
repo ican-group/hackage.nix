@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "99125af74f2205e8c8e6866538fb4a4295315598c5be4abe9a260c7736340af2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-opensearchserverless-2.1-r0-23ca3a1df41b4e1f0de169b766e5b274ad70f6b985d5ff88f72bdf27e1e52302.nix;
+        revNum = 0;
+        sha256 = "23ca3a1df41b4e1f0de169b766e5b274ad70f6b985d5ff88f72bdf27e1e52302";
+      };
+      default = "r0";
+    };
+  };
 }

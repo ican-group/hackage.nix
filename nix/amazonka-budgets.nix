@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a53d07e10bcc835221285693c141cda143793f2a6063027b889bef9f2d344b81";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-budgets-2.1-r0-ee5c52af89158869b5d98791d2696f588b10a9aad02091fc5d3bdd58d167145b.nix;
+        revNum = 0;
+        sha256 = "ee5c52af89158869b5d98791d2696f588b10a9aad02091fc5d3bdd58d167145b";
+      };
+      default = "r0";
+    };
+  };
 }

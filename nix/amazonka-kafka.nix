@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "b3ac34fa99f0594011355a898f5e38b42ceed7b0101ae9fa3e5d364a0ee530e7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kafka-2.1-r0-61e89f447c3adf21a9ac5638202d41100079b7550dbdc49619b5c89944a58170.nix;
+        revNum = 0;
+        sha256 = "61e89f447c3adf21a9ac5638202d41100079b7550dbdc49619b5c89944a58170";
+      };
+      default = "r0";
+    };
+  };
 }

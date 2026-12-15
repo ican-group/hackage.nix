@@ -131,4 +131,15 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "2e3805f9553503f630d59e15fd95f9e259f84014daedc89cda33bec6b82dd118";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-haskell-0.18.2-r0-b2fe3a35d3f2129f47802a59621076a3daa078d9ff033488560de2ab8c33abbd.nix;
+        revNum = 0;
+        sha256 = "b2fe3a35d3f2129f47802a59621076a3daa078d9ff033488560de2ab8c33abbd";
+      };
+      default = "r0";
+    };
+  };
 }

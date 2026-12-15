@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "bb5e298aded7d7b251f7b5823cb5ae28438ac40e1e725443d30ceba661848fb0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-devops-guru-2.1-r0-6a3d52b5965864933d3f6764e5cbe2acaea2b796affe7c0cb41ec7c7c6eff53b.nix;
+        revNum = 0;
+        sha256 = "6a3d52b5965864933d3f6764e5cbe2acaea2b796affe7c0cb41ec7c7c6eff53b";
+      };
+      default = "r0";
+    };
+  };
 }

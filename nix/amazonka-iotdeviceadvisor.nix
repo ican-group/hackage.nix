@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "57519a3039113fd4ab7f070c17814818039c4844faf0fd47244310de373bc8b1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iotdeviceadvisor-2.1-r0-213054323eb111b7ac7c9081ba0a4b24d8c483e173ad673b20e0f6f14fbe6606.nix;
+        revNum = 0;
+        sha256 = "213054323eb111b7ac7c9081ba0a4b24d8c483e173ad673b20e0f6f14fbe6606";
+      };
+      default = "r0";
+    };
+  };
 }

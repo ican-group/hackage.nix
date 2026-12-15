@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "517b4fb58b95013bf017e88f6e64d7f1ac2b429fdc7f354a41a145bf10d494df";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-chime-sdk-meetings-2.1-r0-38ac02a32b25d565bdc75a793d8e2077827cc3b5368b78a3c045bef876effa43.nix;
+        revNum = 0;
+        sha256 = "38ac02a32b25d565bdc75a793d8e2077827cc3b5368b78a3c045bef876effa43";
+      };
+      default = "r0";
+    };
+  };
 }

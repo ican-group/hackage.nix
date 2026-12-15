@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "89fe78799e064ae814f19115474568a386198d03fe9f5c54ed1cb9cd976ea727";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-directconnect-2.1-r0-b436e4d18a2a44241ec9ddf6ebd8d11b961e8c5858e2f5c6401f7eff9eb41228.nix;
+        revNum = 0;
+        sha256 = "b436e4d18a2a44241ec9ddf6ebd8d11b961e8c5858e2f5c6401f7eff9eb41228";
+      };
+      default = "r0";
+    };
+  };
 }

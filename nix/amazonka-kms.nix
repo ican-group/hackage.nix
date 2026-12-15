@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "c9ffec5cc9683dee27ba831058e95e994fe98e548cf1ac2139242bea1bac4d5a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kms-2.1-r0-8706ddc13a66c12787aa943c00cbb20ff4b589c0455b703d108b173298e2fee1.nix;
+        revNum = 0;
+        sha256 = "8706ddc13a66c12787aa943c00cbb20ff4b589c0455b703d108b173298e2fee1";
+      };
+      default = "r0";
+    };
+  };
 }

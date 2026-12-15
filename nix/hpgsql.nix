@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.5.0" = {
+    sha256 = "1e54de978983691648b0688ae19b224121c70e9eee8d5668e401e6e8b40731c7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hpgsql-0.5.0-r0-ca7f6b44b408afc7e4018cbd2fe62176e6a11eb1afb4386024b79d38e2c46a53.nix;
+        revNum = 0;
+        sha256 = "ca7f6b44b408afc7e4018cbd2fe62176e6a11eb1afb4386024b79d38e2c46a53";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -255,4 +255,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "eeb05237f519e194940da8d5bd7c1b95fd99503073abee147f28dbabeb3deca5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-elasticsearch-2.1-r0-f34c982dac280eccbba2f6c4bacf16f6dc6309db75a9fa47bb5e741f97a8a8c3.nix;
+        revNum = 0;
+        sha256 = "f34c982dac280eccbba2f6c4bacf16f6dc6309db75a9fa47bb5e741f97a8a8c3";
+      };
+      default = "r0";
+    };
+  };
 }

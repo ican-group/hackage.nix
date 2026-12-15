@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3882b2349b99002d7fc551db5636c348ea1553c61a7f3f6400c7b2b1472330c2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-managedblockchain-2.1-r0-3e7caed0f903819e7e6caa4b44832419ecb3984f0d7ea6393b91ebe63bcb19a8.nix;
+        revNum = 0;
+        sha256 = "3e7caed0f903819e7e6caa4b44832419ecb3984f0d7ea6393b91ebe63bcb19a8";
+      };
+      default = "r0";
+    };
+  };
 }

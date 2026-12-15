@@ -549,6 +549,17 @@
       default = "r0";
     };
   };
+  "0.33.5.0" = {
+    sha256 = "7382194d1260584c9b06095a27c04fa5d28923c6d9e63adc9697b10086a97e75";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-0.33.5.0-r0-ffc3da7d00c04c93c81bc3af717737be66b94e07b1b59101683551181ba6a3ca.nix;
+        revNum = 0;
+        sha256 = "ffc3da7d00c04c93c81bc3af717737be66b94e07b1b59101683551181ba6a3ca";
+      };
+      default = "r0";
+    };
+  };
   "0.4.0.0" = {
     sha256 = "ea0387d7ac62ec0b47288a6abe6150e8b62e7f682fb722833cfd539951d371e4";
     revisions = {

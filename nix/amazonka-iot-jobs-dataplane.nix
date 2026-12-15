@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "7b2caa481613c954ec94fd676bc680e1fe2070517f95fb014299e118814d9d1d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iot-jobs-dataplane-2.1-r0-0022489ffb40a503dccb7a6d4dcc9905e44f13659b134cc7c5f92f8ce4067988.nix;
+        revNum = 0;
+        sha256 = "0022489ffb40a503dccb7a6d4dcc9905e44f13659b134cc7c5f92f8ce4067988";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -371,4 +371,15 @@
       default = "r0";
     };
   };
+  "0.3" = {
+    sha256 = "f6d39ff7fb22a1dad05c695be0e8316fe912c5939f24bb5146f635a0d4e20352";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/commonmark-extensions-0.3-r0-a7c3e748fb305548ff4e5d710164398a53e5aeed58ec9d7e8dae5a0061ac6f1c.nix;
+        revNum = 0;
+        sha256 = "a7c3e748fb305548ff4e5d710164398a53e5aeed58ec9d7e8dae5a0061ac6f1c";
+      };
+      default = "r0";
+    };
+  };
 }

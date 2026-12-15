@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "ea33de51810692b64472e653c036c79732addc1ef59a8c746b0bf6254324fc31";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-xray-2.1-r0-7173b3c5bcf8d3b21f1ab0bcc321502eeaa4af6942fec98580e7462d773910b9.nix;
+        revNum = 0;
+        sha256 = "7173b3c5bcf8d3b21f1ab0bcc321502eeaa4af6942fec98580e7462d773910b9";
+      };
+      default = "r0";
+    };
+  };
 }

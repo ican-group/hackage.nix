@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.1.6.0" = {
+    sha256 = "25bb59fa86cfaf3637bc4de930b0d4e96911fdc7961b49601d149064d109b4b1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/systranything-0.1.6.0-r0-3d109943347e01d20159ec03fd2bf161d628d278a101f05e17dff115a9da5306.nix;
+        revNum = 0;
+        sha256 = "3d109943347e01d20159ec03fd2bf161d628d278a101f05e17dff115a9da5306";
+      };
+      default = "r0";
+    };
+  };
 }

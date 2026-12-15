@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "9c9c7beea14a80e2dd3ce475f996a955b3bdad28978681c43aabc2b77a5eee08";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cloudsearch-2.1-r0-13ada2c1b51b7baf9fec664dc541995d14fa8ae58206198bd78d398aa8dfde2e.nix;
+        revNum = 0;
+        sha256 = "13ada2c1b51b7baf9fec664dc541995d14fa8ae58206198bd78d398aa8dfde2e";
+      };
+      default = "r0";
+    };
+  };
 }

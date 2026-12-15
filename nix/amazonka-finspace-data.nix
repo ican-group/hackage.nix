@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "6d695a94ae84a7e1204ead76669395bac8f7e29f5a5154cad37c2faa63182b1c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-finspace-data-2.1-r0-09a871874606478d56b63b8e96003f8b85f690fcbec70ebdc2c474ae9e3b37be.nix;
+        revNum = 0;
+        sha256 = "09a871874606478d56b63b8e96003f8b85f690fcbec70ebdc2c474ae9e3b37be";
+      };
+      default = "r0";
+    };
+  };
 }

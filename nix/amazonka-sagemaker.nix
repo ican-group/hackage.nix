@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "9c0aa259ac64cd0d4f6f44e3e8e6e836fd12240b5c2ca48862d48f6ecfab5d5f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sagemaker-2.1-r0-bd50fb93ad3f02f21f4d050b8f0013a3c76fcb247e3684f3f070d48f463be488.nix;
+        revNum = 0;
+        sha256 = "bd50fb93ad3f02f21f4d050b8f0013a3c76fcb247e3684f3f070d48f463be488";
+      };
+      default = "r0";
+    };
+  };
 }

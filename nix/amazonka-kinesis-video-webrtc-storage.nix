@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "b274b9c3ee00c0672da092065d71123fdf715f32307a20fbe9203466c0ef08bb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kinesis-video-webrtc-storage-2.1-r0-67a5e1611c82044fabc5f81ad6d75181672fdd5a7a982c4c2715a3b6e4968b61.nix;
+        revNum = 0;
+        sha256 = "67a5e1611c82044fabc5f81ad6d75181672fdd5a7a982c4c2715a3b6e4968b61";
+      };
+      default = "r0";
+    };
+  };
 }

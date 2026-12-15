@@ -399,4 +399,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a2918db746a7a9263e8e3bffa76354ff26046d6ac9b2c46f7f526e7de7c12d2e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ds-2.1-r0-7b076411d145049bad9af88b6affdb18cdb221488e6fae5a9bc9d358541f79c8.nix;
+        revNum = 0;
+        sha256 = "7b076411d145049bad9af88b6affdb18cdb221488e6fae5a9bc9d358541f79c8";
+      };
+      default = "r0";
+    };
+  };
 }

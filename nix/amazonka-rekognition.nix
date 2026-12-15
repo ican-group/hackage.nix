@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "fac5477e7d6f61712ab5bbc361c08dc049d42dbc88b3c6bb5bf5c540a40d2715";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-rekognition-2.1-r0-d0811dada38c415921285c5e1f7be3b2ef014d754c9ed6b9aeb07e498b126cc3.nix;
+        revNum = 0;
+        sha256 = "d0811dada38c415921285c5e1f7be3b2ef014d754c9ed6b9aeb07e498b126cc3";
+      };
+      default = "r0";
+    };
+  };
 }

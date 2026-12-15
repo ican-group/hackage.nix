@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "08fd15ff73e42f641c1323139df28ebe13493d68df0ebbc759a3c325162b783a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-chime-sdk-messaging-2.1-r0-aa21a4a3dc67b843f5214fffc28034694431edc84b0106b64ef918f07cdcce81.nix;
+        revNum = 0;
+        sha256 = "aa21a4a3dc67b843f5214fffc28034694431edc84b0106b64ef918f07cdcce81";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -223,4 +223,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "c94e908f0a4a658c3a3fc5aad18d465b7c907c1ff2c4d127ae747e3260d273a3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iot-dataplane-2.1-r0-af70847191087d0b8d327aff62057b68814726be52556535430002a66a144919.nix;
+        revNum = 0;
+        sha256 = "af70847191087d0b8d327aff62057b68814726be52556535430002a66a144919";
+      };
+      default = "r0";
+    };
+  };
 }

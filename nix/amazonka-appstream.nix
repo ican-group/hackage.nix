@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "476a58ce1063f034b0fba2d2772c68530bbb74fd9792eb59fe2d7cb361de212f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-appstream-2.1-r0-26d75513d649f310259ace17bc2e29251bad3d27d68ff1ce38081e1f482ba603.nix;
+        revNum = 0;
+        sha256 = "26d75513d649f310259ace17bc2e29251bad3d27d68ff1ce38081e1f482ba603";
+      };
+      default = "r0";
+    };
+  };
 }

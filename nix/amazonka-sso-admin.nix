@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "6423e89c91c825fb10cd53b3f209082e9489a4d986c4ca1a2f6b0ddb7c392c3a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sso-admin-2.1-r0-bcf44b845fce7709e9533b82be70a1c74d0fefc4b43148d6f0418b99a5ca2f0b.nix;
+        revNum = 0;
+        sha256 = "bcf44b845fce7709e9533b82be70a1c74d0fefc4b43148d6f0418b99a5ca2f0b";
+      };
+      default = "r0";
+    };
+  };
 }

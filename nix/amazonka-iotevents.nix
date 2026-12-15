@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "37cfe3e9d518117b9a84bd0cf43ce49f9d79c7a2f7e4ea76f09e970a6abae6d9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-iotevents-2.1-r0-69ba78146cac38502fe34c85a60440ef2b5c5a2e037616fb3e3e169456101564.nix;
+        revNum = 0;
+        sha256 = "69ba78146cac38502fe34c85a60440ef2b5c5a2e037616fb3e3e169456101564";
+      };
+      default = "r0";
+    };
+  };
 }

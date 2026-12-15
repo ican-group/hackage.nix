@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "1a4ac457234492bed08410022e370ce35c4aee0bb0bfb4ad2857d08199637c6f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-panorama-2.1-r0-7f87d8d5eb7942c1f7fab2ec398fd944cbb6678185b19ff91494513c042dfeb0.nix;
+        revNum = 0;
+        sha256 = "7f87d8d5eb7942c1f7fab2ec398fd944cbb6678185b19ff91494513c042dfeb0";
+      };
+      default = "r0";
+    };
+  };
 }

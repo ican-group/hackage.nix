@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "5aaf68aaf207fd600f717dd7654f94e36889f758c1282c0aea92e094e95c6212";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/beam-mssql-0.1.1.0-r0-7ccfb717594cc0122f8720b4e15414fe53421b6bbdb84495e4658b4e60d58971.nix;
+        revNum = 0;
+        sha256 = "7ccfb717594cc0122f8720b4e15414fe53421b6bbdb84495e4658b4e60d58971";
+      };
+      default = "r0";
+    };
+  };
 }

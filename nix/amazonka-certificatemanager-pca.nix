@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "175e826806f04bb9c0077a14cf4ec6102af93ebd19eb78363d0aee64f0997f16";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-certificatemanager-pca-2.1-r0-cc2ce9f021eb3bf140fb13b7a8c7582e793bef2540593313d68e7ed1c3fbedb3.nix;
+        revNum = 0;
+        sha256 = "cc2ce9f021eb3bf140fb13b7a8c7582e793bef2540593313d68e7ed1c3fbedb3";
+      };
+      default = "r0";
+    };
+  };
 }

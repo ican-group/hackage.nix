@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "303b5418a61b2bdbe8326f417b24d326c81d6ac24d9f7ecb6c2c016af5c12142";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-organizations-2.1-r0-d0b47e11d31a715f7fdad83c5a016f00ce87b1bcdefc1cec026a2b08167654a1.nix;
+        revNum = 0;
+        sha256 = "d0b47e11d31a715f7fdad83c5a016f00ce87b1bcdefc1cec026a2b08167654a1";
+      };
+      default = "r0";
+    };
+  };
 }

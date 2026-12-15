@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "1fdf7e3989b68d458d160eeb137165d4311d2a18305c4434d46b90f44e160ccc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ram-2.1-r0-2ded3b94afe0136d2fdacd4c4d8582afffadcb0a2988bd1b1b27be262ae87e1d.nix;
+        revNum = 0;
+        sha256 = "2ded3b94afe0136d2fdacd4c4d8582afffadcb0a2988bd1b1b27be262ae87e1d";
+      };
+      default = "r0";
+    };
+  };
 }

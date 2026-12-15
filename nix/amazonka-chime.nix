@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "463f36743dbb55e5980ce5bad6448aac36ece92c2606e0e550a68842fbfc942a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-chime-2.1-r0-3988da9ec4093024dcf7728a927dda182c74754e4bb656b7dd5c141ae377e868.nix;
+        revNum = 0;
+        sha256 = "3988da9ec4093024dcf7728a927dda182c74754e4bb656b7dd5c141ae377e868";
+      };
+      default = "r0";
+    };
+  };
 }

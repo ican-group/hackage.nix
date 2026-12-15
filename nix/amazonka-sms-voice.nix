@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3e2cbb128ab7b31069a31aea7b44d763f1ec1129aa877e6655a6bc6749d3d852";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sms-voice-2.1-r0-55eb3ff27b90f5329ac0663079d198afe65c2f49bba99cfc2efe6a12d9e9da61.nix;
+        revNum = 0;
+        sha256 = "55eb3ff27b90f5329ac0663079d198afe65c2f49bba99cfc2efe6a12d9e9da61";
+      };
+      default = "r0";
+    };
+  };
 }

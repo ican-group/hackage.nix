@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e9c7f05b78f1f46422950f81a0d52400beb1b2c4df506f1bfee5be7f15fa530b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-mediapackage-vod-2.1-r0-8203ea046fad623f56501ad5edd1db45d81a40d827344ffaca62eceb11ee7204.nix;
+        revNum = 0;
+        sha256 = "8203ea046fad623f56501ad5edd1db45d81a40d827344ffaca62eceb11ee7204";
+      };
+      default = "r0";
+    };
+  };
 }

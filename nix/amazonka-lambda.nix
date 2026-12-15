@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "f14e9465d0d3f2e2dd490ed4d2f707f6f46c1afc9b6f3b1ff1534cf77c44805c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-lambda-2.1-r0-58c0c5cd5bd49c830db3715b683c3d4b9afe7e87559442b830c2dee8de44a36d.nix;
+        revNum = 0;
+        sha256 = "58c0c5cd5bd49c830db3715b683c3d4b9afe7e87559442b830c2dee8de44a36d";
+      };
+      default = "r0";
+    };
+  };
 }

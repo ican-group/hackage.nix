@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "bc514aa74673a62e140537762d74eb3d31ba0a4dedc47a432edec580f07d5df0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cognito-sync-2.1-r0-168194267b072d102138d184fb8ea685c810597cbbde303505b360c19cf114ea.nix;
+        revNum = 0;
+        sha256 = "168194267b072d102138d184fb8ea685c810597cbbde303505b360c19cf114ea";
+      };
+      default = "r0";
+    };
+  };
 }

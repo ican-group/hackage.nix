@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "cc6dc29c6405710cdb559d3380b74a5857482fc9fa30297d977fb2d644d04f4d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-gamesparks-2.1-r0-a9a6d9c01864253170c0f018cd0b492a353bc38a6bb1f309ac9ad83ac8deb7af.nix;
+        revNum = 0;
+        sha256 = "a9a6d9c01864253170c0f018cd0b492a353bc38a6bb1f309ac9ad83ac8deb7af";
+      };
+      default = "r0";
+    };
+  };
 }

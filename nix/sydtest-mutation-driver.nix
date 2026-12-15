@@ -76,4 +76,26 @@
       default = "r0";
     };
   };
+  "0.4.4.0" = {
+    sha256 = "0c2fb50efa15240f5f365942e99922e7d0e963ed4fc536ae07428f1300e168d2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-mutation-driver-0.4.4.0-r0-e4ead2dfae38b4fd60a4fe173526d19454005ea3df8a22b27fedc3f252ede1ca.nix;
+        revNum = 0;
+        sha256 = "e4ead2dfae38b4fd60a4fe173526d19454005ea3df8a22b27fedc3f252ede1ca";
+      };
+      default = "r0";
+    };
+  };
+  "0.4.5.0" = {
+    sha256 = "bcfd5c3869d57ca6c9ee85aff22d2b85d60c88a5fc45ff44df2ef87960d67f37";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-mutation-driver-0.4.5.0-r0-0821e3bee6e9e4b3f5c54a2581319192c47aa02a181bd7cec97e97fa128ac977.nix;
+        revNum = 0;
+        sha256 = "0821e3bee6e9e4b3f5c54a2581319192c47aa02a181bd7cec97e97fa128ac977";
+      };
+      default = "r0";
+    };
+  };
 }

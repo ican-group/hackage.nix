@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a92fea0b642984abd4ff6b3a8d33d45ce8347248c5296b070fa0f0403bea9540";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-elasticbeanstalk-2.1-r0-4bed1a49365cc87f9e32e34bcbb358db44b52fbb14d5ef2ff26f9ee9814c09fd.nix;
+        revNum = 0;
+        sha256 = "4bed1a49365cc87f9e32e34bcbb358db44b52fbb14d5ef2ff26f9ee9814c09fd";
+      };
+      default = "r0";
+    };
+  };
 }

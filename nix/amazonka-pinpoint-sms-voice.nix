@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "cfe3770b45091e32ae523bdf5c81ed1bbee2495f2ce921eb2cf1a2775900524a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-pinpoint-sms-voice-2.1-r0-c91b48d8676eb61ccf83f3321db45c82b891a4edf24a0e1172bcde72fb2bce8e.nix;
+        revNum = 0;
+        sha256 = "c91b48d8676eb61ccf83f3321db45c82b891a4edf24a0e1172bcde72fb2bce8e";
+      };
+      default = "r0";
+    };
+  };
 }

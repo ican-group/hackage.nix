@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "25e1d1af586a0f91c057a6abd3c70c4d2dc027625f61323f43983b7a7e10995c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-alexa-business-2.1-r0-33055d7345b68b37ecfdfc8516c8fd3eb56d159ae08c0d6b8900f8beeab82542.nix;
+        revNum = 0;
+        sha256 = "33055d7345b68b37ecfdfc8516c8fd3eb56d159ae08c0d6b8900f8beeab82542";
+      };
+      default = "r0";
+    };
+  };
 }

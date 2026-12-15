@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "80062d1e671e998c91d991606fcca050ce1bd2f80f913cc8f07765cd987e7e44";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sagemaker-featurestore-runtime-2.1-r0-08845222daae74104970c673568a8416908e3ef056b1e8cabf9f0e3893576054.nix;
+        revNum = 0;
+        sha256 = "08845222daae74104970c673568a8416908e3ef056b1e8cabf9f0e3893576054";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -143,4 +143,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "655a1ba21b45be94f50cfa19991cbd6fd2245f129a384a1044a1c838bff30fc8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cognito-idp-2.1-r0-2cfb9bc208856844f0bdda2a84931ea75e7231996db93a6a9f31d2614f02255b.nix;
+        revNum = 0;
+        sha256 = "2cfb9bc208856844f0bdda2a84931ea75e7231996db93a6a9f31d2614f02255b";
+      };
+      default = "r0";
+    };
+  };
 }

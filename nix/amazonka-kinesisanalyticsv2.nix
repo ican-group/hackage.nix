@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "aad1bd88687b2f571af2d67089b46149b755ec8a7fa23af02c4c6e6a12c0cf28";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kinesisanalyticsv2-2.1-r0-9f85700dcefff43313349b2e6eded3eb813f162b7604414174da0a8f71613052.nix;
+        revNum = 0;
+        sha256 = "9f85700dcefff43313349b2e6eded3eb813f162b7604414174da0a8f71613052";
+      };
+      default = "r0";
+    };
+  };
 }

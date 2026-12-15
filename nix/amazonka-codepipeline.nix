@@ -399,4 +399,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "3309f0c5764f56d77bee7adfd968fa512e76c86e84e87a60695269c7ef533f7f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-codepipeline-2.1-r0-31533db40924845f0211f9388a2b8890b48c4d3fd8df81d639e4357f7e723f0e.nix;
+        revNum = 0;
+        sha256 = "31533db40924845f0211f9388a2b8890b48c4d3fd8df81d639e4357f7e723f0e";
+      };
+      default = "r0";
+    };
+  };
 }

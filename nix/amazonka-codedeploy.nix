@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "5f9a679b3912da2c23546814da88baf977360e15e1b0b6759f79a727475f184d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-codedeploy-2.1-r0-9dc35cb38b0c87fb77dc9857506a21092b1a2535806bd0263b5de6ffb22f3e60.nix;
+        revNum = 0;
+        sha256 = "9dc35cb38b0c87fb77dc9857506a21092b1a2535806bd0263b5de6ffb22f3e60";
+      };
+      default = "r0";
+    };
+  };
 }

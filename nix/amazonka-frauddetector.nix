@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "44114f35f09e9cdf9744db7488554d44e262248acd68b49ace73b3cfdb60983f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-frauddetector-2.1-r0-806235dd19f768bc2868dcc0429b809a7a886a895e0a55d0d7504af1a4dea7c5.nix;
+        revNum = 0;
+        sha256 = "806235dd19f768bc2868dcc0429b809a7a886a895e0a55d0d7504af1a4dea7c5";
+      };
+      default = "r0";
+    };
+  };
 }

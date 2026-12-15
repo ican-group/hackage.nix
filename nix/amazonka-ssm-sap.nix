@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "49a305fca41e7fb5cfe2d233a0b38fb66a066bdbf9b196bd0b33cc627af71f85";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-ssm-sap-2.1-r0-9cae5938362ce7d620677286e401e91015c375721700538361fb50ed8037a7b3.nix;
+        revNum = 0;
+        sha256 = "9cae5938362ce7d620677286e401e91015c375721700538361fb50ed8037a7b3";
+      };
+      default = "r0";
+    };
+  };
 }

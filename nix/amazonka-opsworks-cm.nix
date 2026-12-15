@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "38bee4c3a8a6cff7db88bf64a0103a174d1d110ba6aaacf8a52d983d038913ef";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-opsworks-cm-2.1-r0-c30e1f18b3a1acfd6df36280d60cdbca885d2bc603446bcbd0441bd347cd9799.nix;
+        revNum = 0;
+        sha256 = "c30e1f18b3a1acfd6df36280d60cdbca885d2bc603446bcbd0441bd347cd9799";
+      };
+      default = "r0";
+    };
+  };
 }

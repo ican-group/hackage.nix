@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "2ebd0cd9ca719a9ee22092764a783b55ca9e3f50635d430233679650135ea7f2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-backup-gateway-2.1-r0-fa983e40f1cdb82fb7ba31cca1c612adb276ef66018897b25f55c14a74a587e4.nix;
+        revNum = 0;
+        sha256 = "fa983e40f1cdb82fb7ba31cca1c612adb276ef66018897b25f55c14a74a587e4";
+      };
+      default = "r0";
+    };
+  };
 }

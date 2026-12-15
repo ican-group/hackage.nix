@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "7e93f4f614f0430d4bc1d555682913e2b2fba87e61d70843b2bab5041fc26e3f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-polly-2.1-r0-71c2f0744469d4833807ddec616fbd6423c13d2c97855e55bfcb522f99f97d44.nix;
+        revNum = 0;
+        sha256 = "71c2f0744469d4833807ddec616fbd6423c13d2c97855e55bfcb522f99f97d44";
+      };
+      default = "r0";
+    };
+  };
 }

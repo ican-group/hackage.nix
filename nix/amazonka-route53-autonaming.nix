@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "f694e43c4bd23b41d21922a50c078c53c8f916995faeedd51872d42e467bbb02";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-route53-autonaming-2.1-r0-5f53e94f6bb1ce36546aad23a178b1e15fd5c173b0cc2485f21778fa38b04544.nix;
+        revNum = 0;
+        sha256 = "5f53e94f6bb1ce36546aad23a178b1e15fd5c173b0cc2485f21778fa38b04544";
+      };
+      default = "r0";
+    };
+  };
 }

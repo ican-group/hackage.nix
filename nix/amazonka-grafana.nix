@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "5f5b6ef8460468f57e9bf6351b0b5cf234c2773a1d48009c92493fc32a10efae";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-grafana-2.1-r0-4e2ac4f45085d25350db356fd6b1e307d84e68ce4108586d101ba12cfcbc6b64.nix;
+        revNum = 0;
+        sha256 = "4e2ac4f45085d25350db356fd6b1e307d84e68ce4108586d101ba12cfcbc6b64";
+      };
+      default = "r0";
+    };
+  };
 }

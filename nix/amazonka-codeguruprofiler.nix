@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a7908aa80c7ffe2c12ca91574f2cbef167c76e923d5ba6e3b7b453101eac8cc0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-codeguruprofiler-2.1-r0-8e62149b812f7aafd9af21f3f17c66c53fe7cb9f0f2839869b2040832e700aab.nix;
+        revNum = 0;
+        sha256 = "8e62149b812f7aafd9af21f3f17c66c53fe7cb9f0f2839869b2040832e700aab";
+      };
+      default = "r0";
+    };
+  };
 }

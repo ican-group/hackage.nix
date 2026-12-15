@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "e4b3b87f76a5ace1c11d9122f1135792e3956fe6592c56ff3e4971a4c9f75c69";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-proton-2.1-r0-271c05f98d3e7aa2e1f8767af6e19cd9e1cf6ba99cc39d7da6d356972cbde759.nix;
+        revNum = 0;
+        sha256 = "271c05f98d3e7aa2e1f8767af6e19cd9e1cf6ba99cc39d7da6d356972cbde759";
+      };
+      default = "r0";
+    };
+  };
 }

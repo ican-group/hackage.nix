@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "1c2fa49a5aa220e6ff4227cc4a60e7a53f5e2c206e59a63328909dd9baa26b36";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-networkmanager-2.1-r0-a45c89393d4da3b1862253693c62ad25f312567a7497812eb73c0bf5cd798dd5.nix;
+        revNum = 0;
+        sha256 = "a45c89393d4da3b1862253693c62ad25f312567a7497812eb73c0bf5cd798dd5";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "7663250d9af68d635f93d964afde239b99b5cbcb623855cc5e416a0fc9306268";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-license-manager-linux-subscriptions-2.1-r0-8c12b7911e5bfd3e0d2b42a7b6b140a8e2ab85a7e195ded46b5f8619c11652f9.nix;
+        revNum = 0;
+        sha256 = "8c12b7911e5bfd3e0d2b42a7b6b140a8e2ab85a7e195ded46b5f8619c11652f9";
+      };
+      default = "r0";
+    };
+  };
 }

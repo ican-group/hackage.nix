@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "7fa8038bcef66e68aefa0baea3e1d385d964c3ca88b12a0e25b6d7d15cd24751";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-amplify-2.1-r0-086525321b178efb9308968c28123abf65dc65edcf2f74287533278adaf632d3.nix;
+        revNum = 0;
+        sha256 = "086525321b178efb9308968c28123abf65dc65edcf2f74287533278adaf632d3";
+      };
+      default = "r0";
+    };
+  };
 }

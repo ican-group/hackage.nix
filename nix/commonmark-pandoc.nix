@@ -164,4 +164,15 @@
       default = "r0";
     };
   };
+  "0.3.1" = {
+    sha256 = "e2b9386634215fbab22bb327bd08db38ca9dca1530074404d2c9e51549b6fbbb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/commonmark-pandoc-0.3.1-r0-16311135202101b76ef8d88c0bf75262ebb15f5ee54a031b3e0a71748453354b.nix;
+        revNum = 0;
+        sha256 = "16311135202101b76ef8d88c0bf75262ebb15f5ee54a031b3e0a71748453354b";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "c913eb994b2dfdb61b1d4249a4c2379fe69b15d0ec88d6bdb7d2be3840f6c13d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-mediastore-2.1-r0-2419e16699a6eecbbc3f380b573551613decdba0b55d148ffb31ce0364fe7499.nix;
+        revNum = 0;
+        sha256 = "2419e16699a6eecbbc3f380b573551613decdba0b55d148ffb31ce0364fe7499";
+      };
+      default = "r0";
+    };
+  };
 }

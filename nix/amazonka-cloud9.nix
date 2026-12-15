@@ -47,4 +47,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "d0df34d55a8a14902c9cdca9bc9c3a444f718b774071f28c427cbd08e11c7cf4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-cloud9-2.1-r0-efca01a6491fdb8fd716a8c1d9e07646a8597adb4a7528a06617b362cde1bba1.nix;
+        revNum = 0;
+        sha256 = "efca01a6491fdb8fd716a8c1d9e07646a8597adb4a7528a06617b362cde1bba1";
+      };
+      default = "r0";
+    };
+  };
 }

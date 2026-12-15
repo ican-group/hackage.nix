@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a9b1c2ae92836f7293f62f7d4750def70729ab59866146b21ce3f1eeede37f11";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-athena-2.1-r0-2ad445a4fda4e846db73c1f28d21b7b45708db8fb8c8148077c1ac47eca83142.nix;
+        revNum = 0;
+        sha256 = "2ad445a4fda4e846db73c1f28d21b7b45708db8fb8c8148077c1ac47eca83142";
+      };
+      default = "r0";
+    };
+  };
 }

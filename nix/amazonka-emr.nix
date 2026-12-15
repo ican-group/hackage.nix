@@ -804,4 +804,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4ee590a79b6d5eff092672085bd0458dbf1f6d2214c58b655409ff93518608a5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-emr-2.1-r0-5cb833dd609e0621a747798b2e55673ca04a34a92b646031520c85f5172586b5.nix;
+        revNum = 0;
+        sha256 = "5cb833dd609e0621a747798b2e55673ca04a34a92b646031520c85f5172586b5";
+      };
+      default = "r0";
+    };
+  };
 }

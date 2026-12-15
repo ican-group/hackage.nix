@@ -511,4 +511,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "b6ff2b98e5d061443b07d56f53d508c35eee8685af95e7a2d19fdf3a6537059c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-glacier-2.1-r0-947f6ed26fde1f9602c41034c5bce3b5781cb6dcbe47ae46e9236d78ef46b838.nix;
+        revNum = 0;
+        sha256 = "947f6ed26fde1f9602c41034c5bce3b5781cb6dcbe47ae46e9236d78ef46b838";
+      };
+      default = "r0";
+    };
+  };
 }

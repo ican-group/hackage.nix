@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "a82c918e5c964c4bfde7e8edbc3c628f12a265a66664fc0a217b314054140fe9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sagemaker-geospatial-2.1-r0-6dca55d1841e844a9e7c25a12821a2df2514d8137b5b6203e9fe532d5d5e7af5.nix;
+        revNum = 0;
+        sha256 = "6dca55d1841e844a9e7c25a12821a2df2514d8137b5b6203e9fe532d5d5e7af5";
+      };
+      default = "r0";
+    };
+  };
 }

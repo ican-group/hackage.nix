@@ -1818,6 +1818,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "amazonka-drs" = import ./nix/amazonka-drs.nix;
   "amazonka-ds" = import ./nix/amazonka-ds.nix;
   "amazonka-dynamodb" = import ./nix/amazonka-dynamodb.nix;
+  "amazonka-dynamodb-attributevalue" = import ./nix/amazonka-dynamodb-attributevalue.nix;
   "amazonka-dynamodb-dax" = import ./nix/amazonka-dynamodb-dax.nix;
   "amazonka-dynamodb-streams" = import ./nix/amazonka-dynamodb-streams.nix;
   "amazonka-ebs" = import ./nix/amazonka-ebs.nix;
@@ -6033,6 +6034,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "fast-tags" = import ./nix/fast-tags.nix;
   "fast-tagsoup" = import ./nix/fast-tagsoup.nix;
   "fast-tagsoup-utf8-only" = import ./nix/fast-tagsoup-utf8-only.nix;
+  "fast-xml" = import ./nix/fast-xml.nix;
+  "fast-xml-conduit" = import ./nix/fast-xml-conduit.nix;
+  "fast-xml-streamly" = import ./nix/fast-xml-streamly.nix;
   "fasta" = import ./nix/fasta.nix;
   "fastbayes" = import ./nix/fastbayes.nix;
   "fastcdc" = import ./nix/fastcdc.nix;
@@ -6450,6 +6454,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "free-concurrent" = import ./nix/free-concurrent.nix;
   "free-er" = import ./nix/free-er.nix;
   "free-foil" = import ./nix/free-foil.nix;
+  "free-foil-nbe" = import ./nix/free-foil-nbe.nix;
   "free-functors" = import ./nix/free-functors.nix;
   "free-game" = import ./nix/free-game.nix;
   "free-http" = import ./nix/free-http.nix;

@@ -205,4 +205,26 @@
       default = "r1";
     };
   };
+  "0.5.3.0" = {
+    sha256 = "825b77e5f33d09185d7d80522a8afb00c0220cccd3991ade9ce2a931dca359df";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ms-tds-0.5.3.0-r0-0e7a7ec4e06668ea55cc541db295b80184e168e23932c7a8be0b02adb415f8b7.nix;
+        revNum = 0;
+        sha256 = "0e7a7ec4e06668ea55cc541db295b80184e168e23932c7a8be0b02adb415f8b7";
+      };
+      default = "r0";
+    };
+  };
+  "0.6.0.0" = {
+    sha256 = "d2ec44d438ddd49cd3760a81c958919edfa1ef6ccf65341c468fe89de269428b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ms-tds-0.6.0.0-r0-e11207a0c2fd399dd9a2d7efffbe60b2e293e922d12b1bfb421f1523b6e814a2.nix;
+        revNum = 0;
+        sha256 = "e11207a0c2fd399dd9a2d7efffbe60b2e293e922d12b1bfb421f1523b6e814a2";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "c1b762f83ccb087272ee2daf2006d066e1da1cddc66e85e8920f4236b760e6a8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sagemaker-a2i-runtime-2.1-r0-05d5df794af37c006d0bb3b1328e9db83902c488d2a23f7435d12985f4d67158.nix;
+        revNum = 0;
+        sha256 = "05d5df794af37c006d0bb3b1328e9db83902c488d2a23f7435d12985f4d67158";
+      };
+      default = "r0";
+    };
+  };
 }

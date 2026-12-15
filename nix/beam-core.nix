@@ -143,6 +143,17 @@
       default = "r2";
     };
   };
+  "0.11.2.0" = {
+    sha256 = "3394cdf90655b062bd51d68e5d6d30fccc3be6462b3bc029da4d5446ea63c055";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/beam-core-0.11.2.0-r0-8f641fcbef81e4fe156cbba6c9bced4252272b0f0556d8e9a77db4277641540a.nix;
+        revNum = 0;
+        sha256 = "8f641fcbef81e4fe156cbba6c9bced4252272b0f0556d8e9a77db4277641540a";
+      };
+      default = "r0";
+    };
+  };
   "0.6.0.0" = {
     sha256 = "6f1291b19e77979f04dbe08d0d2e809fe7c67f9c8c8534c0b38ea0dd8bafddde";
     revisions = {

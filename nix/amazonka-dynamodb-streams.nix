@@ -399,4 +399,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "46d7bb15c5fa33ef820ea5d9420128bfcc23f25c0b6c7957dabd65cc51da6db3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-dynamodb-streams-2.1-r0-25d1660507caf13fd64f0da3fe47de45527aa55b685c9ab86173aed6b0b5caf9.nix;
+        revNum = 0;
+        sha256 = "25d1660507caf13fd64f0da3fe47de45527aa55b685c9ab86173aed6b0b5caf9";
+      };
+      default = "r0";
+    };
+  };
 }

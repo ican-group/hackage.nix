@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "8aca753148a7c8cc239aafe9c56b07e8eeaf9b25a6e015ba626dad5d8c808727";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-greengrass-2.1-r0-7ce93df667518cd080c4b2215fa04e7f1e31149fd28711894c8b0d3de2e30e4f.nix;
+        revNum = 0;
+        sha256 = "7ce93df667518cd080c4b2215fa04e7f1e31149fd28711894c8b0d3de2e30e4f";
+      };
+      default = "r0";
+    };
+  };
 }

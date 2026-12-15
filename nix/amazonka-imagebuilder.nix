@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "0a2cc1cc51891bc13eca8078b1879edf4d1e07d357cf832876c570a9a9884c6c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-imagebuilder-2.1-r0-2c1ed63e7d031c156af0cbaf61e8d5dce9231bafd583214605f934bf447621c2.nix;
+        revNum = 0;
+        sha256 = "2c1ed63e7d031c156af0cbaf61e8d5dce9231bafd583214605f934bf447621c2";
+      };
+      default = "r0";
+    };
+  };
 }

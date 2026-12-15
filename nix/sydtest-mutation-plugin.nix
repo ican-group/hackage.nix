@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.6.0.0" = {
+    sha256 = "e379169baeaa2375f4ff1615366f860c37ffc7f33e22ee3b7bed60b924001724";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-mutation-plugin-0.6.0.0-r0-560bafa681fa6e40ce5920e3989b81bf02a59567e3ccff74d7a91829a496169b.nix;
+        revNum = 0;
+        sha256 = "560bafa681fa6e40ce5920e3989b81bf02a59567e3ccff74d7a91829a496169b";
+      };
+      default = "r0";
+    };
+  };
 }

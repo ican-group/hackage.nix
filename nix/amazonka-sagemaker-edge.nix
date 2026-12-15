@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "06ef5ae15a8a82956b770656661215df867f4d8da0da66f900a71bee309edc8b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sagemaker-edge-2.1-r0-5ae0d1157b73a7339f110ee24e1dcb452b686548cf1b5391ee47c4ab7e7713cb.nix;
+        revNum = 0;
+        sha256 = "5ae0d1157b73a7339f110ee24e1dcb452b686548cf1b5391ee47c4ab7e7713cb";
+      };
+      default = "r0";
+    };
+  };
 }

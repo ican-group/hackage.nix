@@ -79,4 +79,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "4fdcb13682d8fc8162f602053ad23c129d2fe4ae2d6da3edaaf0c8a86282b854";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-sms-2.1-r0-7d3052212e13025e82e0179e53636bdf4e5d71f4bad7347ca20047aa5dc5fb2f.nix;
+        revNum = 0;
+        sha256 = "7d3052212e13025e82e0179e53636bdf4e5d71f4bad7347ca20047aa5dc5fb2f";
+      };
+      default = "r0";
+    };
+  };
 }

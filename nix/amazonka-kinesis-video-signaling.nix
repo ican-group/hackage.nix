@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "605d4bf5b3126322dc089b5873c9c732656effb4817c8fec13d00a75c7d2ec7b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-kinesis-video-signaling-2.1-r0-a3d496f00501283e5d9409884065104ed8f61311eb3bad3413205460b1d916cc.nix;
+        revNum = 0;
+        sha256 = "a3d496f00501283e5d9409884065104ed8f61311eb3bad3413205460b1d916cc";
+      };
+      default = "r0";
+    };
+  };
 }

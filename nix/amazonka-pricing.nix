@@ -63,4 +63,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "6968bfefb4371c1a2af0c9baa6d56123fa35d75dfa8e537924ac58c97bc52776";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-pricing-2.1-r0-02237627b0a2d79ebd3ac35ae5f32fa2bd89010a1842f0bd392c080395e81c47.nix;
+        revNum = 0;
+        sha256 = "02237627b0a2d79ebd3ac35ae5f32fa2bd89010a1842f0bd392c080395e81c47";
+      };
+      default = "r0";
+    };
+  };
 }

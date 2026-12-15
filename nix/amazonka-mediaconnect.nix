@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "2.1" = {
+    sha256 = "21173858a65ce37316fc84ceb6abbb972612d7bad1e41aaa82945b958133f9f1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/amazonka-mediaconnect-2.1-r0-af6494a372fc304fc157ba09d00271a98e199f28bb74cad26d7de5115fdc0251.nix;
+        revNum = 0;
+        sha256 = "af6494a372fc304fc157ba09d00271a98e199f28bb74cad26d7de5115fdc0251";
+      };
+      default = "r0";
+    };
+  };
 }

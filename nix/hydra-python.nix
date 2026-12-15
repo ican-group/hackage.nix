@@ -109,4 +109,15 @@
       default = "r0";
     };
   };
+  "0.18.2" = {
+    sha256 = "c87ea5cf00921fc3969d258f4977d31e1c88ac464af45729a21698dd4c3263cd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hydra-python-0.18.2-r0-279c9a548b49442a455a7cd65e5f62bd9b1c82665a3c30ee46dcdcd3c1265263.nix;
+        revNum = 0;
+        sha256 = "279c9a548b49442a455a7cd65e5f62bd9b1c82665a3c30ee46dcdcd3c1265263";
+      };
+      default = "r0";
+    };
+  };
 }
