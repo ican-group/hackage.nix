@@ -101,4 +101,15 @@
       default = "r0";
     };
   };
+  "1.0.7" = {
+    sha256 = "6ef0b74a519d6a1f253f455b23c19e8530c96467559d93cafb1fc05969c22507";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/murmur3-1.0.7-r0-5638014591003be76c033df0f3c6ef8abcbafdb10e13d493f4e64ed96ac19d42.nix;
+        revNum = 0;
+        sha256 = "5638014591003be76c033df0f3c6ef8abcbafdb10e13d493f4e64ed96ac19d42";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -142,4 +142,15 @@
       default = "r0";
     };
   };
+  "0.7.0" = {
+    sha256 = "d22dcb2387b5943ac5233601ca36897cb4cf13f1d8eda67b1228540aead369a9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/statsd-rupp-0.7.0-r0-56c9ad69c2baadbf4ed9024681e52bcd448809fbfa0bcfcee6bf21c288ba8dd3.nix;
+        revNum = 0;
+        sha256 = "56c9ad69c2baadbf4ed9024681e52bcd448809fbfa0bcfcee6bf21c288ba8dd3";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -147,4 +147,15 @@
       default = "r0";
     };
   };
+  "0.2.2.3" = {
+    sha256 = "6e96abdd7c53c1e0b579dc9d8025a6e3c6633a72fa6f59d5ce451d9838ce3dbd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/elm-street-0.2.2.3-r0-8063019c4951cc52c82f57f135240fa28a897a7c5f46da6e3e5fe083ea69f467.nix;
+        revNum = 0;
+        sha256 = "8063019c4951cc52c82f57f135240fa28a897a7c5f46da6e3e5fe083ea69f467";
+      };
+      default = "r0";
+    };
+  };
 }

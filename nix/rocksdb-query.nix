@@ -186,4 +186,15 @@
       default = "r0";
     };
   };
+  "0.8.0" = {
+    sha256 = "593d17fb0a8b25eeda994ffa92d3f1c3daf072118cef62ba2bead996edbd5c2d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/rocksdb-query-0.8.0-r0-ba2dbc5bbe78c3a792dc5454d52526f650181ed4fe5330189bec81ca0bc8ab67.nix;
+        revNum = 0;
+        sha256 = "ba2dbc5bbe78c3a792dc5454d52526f650181ed4fe5330189bec81ca0bc8ab67";
+      };
+      default = "r0";
+    };
+  };
 }

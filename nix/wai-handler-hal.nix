@@ -215,4 +215,15 @@
       default = "r0";
     };
   };
+  "0.6.0.0" = {
+    sha256 = "d408e46fd259548dc842f4b5a967a37042252dce9837909c98b2a6ea90210741";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wai-handler-hal-0.6.0.0-r0-eb616e4a43b81cc5be63b384d18c856e124f1dea9bd839599a284d4fb55905f2.nix;
+        revNum = 0;
+        sha256 = "eb616e4a43b81cc5be63b384d18c856e124f1dea9bd839599a284d4fb55905f2";
+      };
+      default = "r0";
+    };
+  };
 }

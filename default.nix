@@ -12034,6 +12034,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "morpheus-graphql-server" = import ./nix/morpheus-graphql-server.nix;
   "morpheus-graphql-subscriptions" = import ./nix/morpheus-graphql-subscriptions.nix;
   "morpheus-graphql-tests" = import ./nix/morpheus-graphql-tests.nix;
+  "morphism-chess" = import ./nix/morphism-chess.nix;
   "morphisms" = import ./nix/morphisms.nix;
   "morphisms-functors" = import ./nix/morphisms-functors.nix;
   "morphisms-functors-inventory" = import ./nix/morphisms-functors-inventory.nix;
@@ -19076,6 +19077,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "wakame" = import ./nix/wakame.nix;
   "wal" = import ./nix/wal.nix;
   "waldo" = import ./nix/waldo.nix;
+  "wall" = import ./nix/wall.nix;
   "wallpaper" = import ./nix/wallpaper.nix;
   "warc" = import ./nix/warc.nix;
   "warlock" = import ./nix/warlock.nix;
@@ -19093,6 +19095,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "warpZ" = import ./nix/warp_Z.nix;
   "warpZ-tls" = import ./nix/warp_Z-tls.nix;
   "warped" = import ./nix/warped.nix;
+  "warpy" = import ./nix/warpy.nix;
+  "warpy-server" = import ./nix/warpy-server.nix;
   "wasm" = import ./nix/wasm.nix;
   "wasmedge-hs" = import ./nix/wasmedge-hs.nix;
   "watchdog" = import ./nix/watchdog.nix;

@@ -763,7 +763,12 @@
         revNum = 1;
         sha256 = "c20683d22eaba072925e76c297cda8b476ffdc38a17c626114ac39c47fcbcd85";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/hedis-0.16.4-r2-8e31ba5d25a64e8d7791a84b143c0c1028db89c78e7e7f2bc5ba82a6a6258e2d.nix;
+        revNum = 2;
+        sha256 = "8e31ba5d25a64e8d7791a84b143c0c1028db89c78e7e7f2bc5ba82a6a6258e2d";
+      };
+      default = "r2";
     };
   };
   "0.2" = {

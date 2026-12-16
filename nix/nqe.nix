@@ -197,4 +197,15 @@
       default = "r0";
     };
   };
+  "0.7.1" = {
+    sha256 = "c1ce0a07e5898f5bebfc8205c87f4ce2035c32ea4e1715cbea5611db0d8f30e6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/nqe-0.7.1-r0-37fd6d3cdc2df5675f31eef8c9ef95bb8cdc966a942dfc3a5ed286ba42b30d8c.nix;
+        revNum = 0;
+        sha256 = "37fd6d3cdc2df5675f31eef8c9ef95bb8cdc966a942dfc3a5ed286ba42b30d8c";
+      };
+      default = "r0";
+    };
+  };
 }
