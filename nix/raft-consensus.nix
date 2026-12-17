@@ -43,4 +43,26 @@
       default = "r0";
     };
   };
+  "0.3.1.0" = {
+    sha256 = "1de554b5701e8514f5d0e35b1dc58f1c111304ac5756fa8f78e61be40c612ae6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/raft-consensus-0.3.1.0-r0-a5f0d78bd2b66e83b4e2ecc1076c9ba3d4ec76c9c124c62c73c3b7f5aada6f00.nix;
+        revNum = 0;
+        sha256 = "a5f0d78bd2b66e83b4e2ecc1076c9ba3d4ec76c9c124c62c73c3b7f5aada6f00";
+      };
+      default = "r0";
+    };
+  };
+  "0.3.1.1" = {
+    sha256 = "161c9b29c51c5b9a790011449b9e606a19cb04b189436d7be29ab2629f1e6809";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/raft-consensus-0.3.1.1-r0-ecf935ebaf1790e8b212ddfc0c985d3937ea8d79c7e24dc434543ceb1ed34d9b.nix;
+        revNum = 0;
+        sha256 = "ecf935ebaf1790e8b212ddfc0c985d3937ea8d79c7e24dc434543ceb1ed34d9b";
+      };
+      default = "r0";
+    };
+  };
 }

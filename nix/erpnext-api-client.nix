@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "20db304bd938138e95dccaceca6c7d3d84052dc57d3f8755dcce260a23958f90";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/erpnext-api-client-0.4.0.0-r0-649147522197da44f41ee5cb682401249a5468209b021eb1a3fb2c9e51bc2bee.nix;
+        revNum = 0;
+        sha256 = "649147522197da44f41ee5cb682401249a5468209b021eb1a3fb2c9e51bc2bee";
+      };
+      default = "r0";
+    };
+  };
 }

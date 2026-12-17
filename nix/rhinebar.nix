@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "09e963afb962ac61e76308706aa169f0979e41fe91a63c1ca241f33e003a1201";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/rhinebar-0.2.0.0-r0-49064cc4b83a51637aa338a68db1acecbf37b06afee88f51a0b394666632e4e4.nix;
+        revNum = 0;
+        sha256 = "49064cc4b83a51637aa338a68db1acecbf37b06afee88f51a0b394666632e4e4";
+      };
+      default = "r0";
+    };
+  };
 }

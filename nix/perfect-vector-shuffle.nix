@@ -93,4 +93,15 @@
       default = "r0";
     };
   };
+  "0.1.2.0" = {
+    sha256 = "a091ffaa43b2578c5e86b73dbd320534ccb3b99a72a3d97b3b9f681998920e5c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/perfect-vector-shuffle-0.1.2.0-r0-d9586bff04c5e699896e22f59458d90970845508c9a68f871fc8f74606c106b3.nix;
+        revNum = 0;
+        sha256 = "d9586bff04c5e699896e22f59458d90970845508c9a68f871fc8f74606c106b3";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -160,7 +160,12 @@
         revNum = 2;
         sha256 = "e72b7d8a91997d4dc50eca7988f4cd81397df794235be5ce05c1e2a85e8a1fb7";
       };
-      default = "r2";
+      r3 = {
+        nix = import ../hackage/ekg-json-0.1.1.1-r3-c8dad9c4af316d07379a778736048bff59de660fc96f043c0f984b4b021aee3f.nix;
+        revNum = 3;
+        sha256 = "c8dad9c4af316d07379a778736048bff59de660fc96f043c0f984b4b021aee3f";
+      };
+      default = "r3";
     };
   };
 }

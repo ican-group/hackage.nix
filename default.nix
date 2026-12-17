@@ -14521,6 +14521,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "raft" = import ./nix/raft.nix;
   "raft-consensus" = import ./nix/raft-consensus.nix;
   "raft-consensus-distributed-process" = import ./nix/raft-consensus-distributed-process.nix;
+  "raft-consensus-grapesy" = import ./nix/raft-consensus-grapesy.nix;
   "raft-consensus-serialise-instances" = import ./nix/raft-consensus-serialise-instances.nix;
   "raft-consensus-wal" = import ./nix/raft-consensus-wal.nix;
   "rail-compiler-editor" = import ./nix/rail-compiler-editor.nix;

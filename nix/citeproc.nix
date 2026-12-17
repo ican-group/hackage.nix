@@ -175,6 +175,17 @@
       default = "r0";
     };
   };
+  "0.14.3" = {
+    sha256 = "4002f5afe06901b7c6fd52c5d6779e12939aa94a3a9044ad6ac8139c42b72e9b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/citeproc-0.14.3-r0-f18b346bbeb2f5c3faaa4d57f627057dd717d9f9fb1ca57d944146b2b2f55a5f.nix;
+        revNum = 0;
+        sha256 = "f18b346bbeb2f5c3faaa4d57f627057dd717d9f9fb1ca57d944146b2b2f55a5f";
+      };
+      default = "r0";
+    };
+  };
   "0.2" = {
     sha256 = "26aef254629e08e5fb7c01714d2f21b8af1cb77a702256bc8c4e35f67d7a2bca";
     revisions = {

@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "dc1b59506383941ab6851014777de6237dd5b68a410120bc923fcfcae5adcb75";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/streamly-flatparse-0.1.1.0-r0-024d3c1cafa3664d340bf0a396030a9e9e7241aca6c343b1cbd19dfa36d44540.nix;
+        revNum = 0;
+        sha256 = "024d3c1cafa3664d340bf0a396030a9e9e7241aca6c343b1cbd19dfa36d44540";
+      };
+      default = "r0";
+    };
+  };
 }

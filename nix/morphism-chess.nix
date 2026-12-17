@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.0.1" = {
+    sha256 = "d40527103597f0e3f99bf06a72ffbfb704fa97a41a1b3f684dd39c64cbcdcee1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/morphism-chess-0.1.0.1-r0-6735eb8404153c9c437e6c9b7922389655f771f0f236c279fcad62a2741e0bde.nix;
+        revNum = 0;
+        sha256 = "6735eb8404153c9c437e6c9b7922389655f771f0f236c279fcad62a2741e0bde";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -43,6 +43,17 @@
       default = "r0";
     };
   };
+  "0.7.1.14" = {
+    sha256 = "4a8e915e6db8260ffab4c99527c4ead732bbee340f7e5407966dfee47455780e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/om-fork-0.7.1.14-r0-607ca9af21e9c4646bf858bb7dc8dca1d0a54bb9fab798c21a241f36ef3716af.nix;
+        revNum = 0;
+        sha256 = "607ca9af21e9c4646bf858bb7dc8dca1d0a54bb9fab798c21a241f36ef3716af";
+      };
+      default = "r0";
+    };
+  };
   "0.7.1.6" = {
     sha256 = "4454e405909243993622577ed6a41fe8a996ff5b146c330a4e166f32c4344252";
     revisions = {

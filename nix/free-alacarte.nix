@@ -98,4 +98,26 @@
       default = "r0";
     };
   };
+  "1.4.1.0" = {
+    sha256 = "410629355901c9ae4cc113a3c6dea5fdab4999fe4d6a940febe76b604ce3aa75";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/free-alacarte-1.4.1.0-r0-8547383621e969c16dd7b38a14d2505537e297fc0b24e12ce8fc8bc8eae140a0.nix;
+        revNum = 0;
+        sha256 = "8547383621e969c16dd7b38a14d2505537e297fc0b24e12ce8fc8bc8eae140a0";
+      };
+      default = "r0";
+    };
+  };
+  "1.5.0.0" = {
+    sha256 = "693f1623e4209900753a0990b40b0863a1bff3780d165ca5f92c59fbe3a16abb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/free-alacarte-1.5.0.0-r0-8bad2415c22bacdd8e615964942a097c119b6217e9a4849b97c1a77ca1e7f78b.nix;
+        revNum = 0;
+        sha256 = "8bad2415c22bacdd8e615964942a097c119b6217e9a4849b97c1a77ca1e7f78b";
+      };
+      default = "r0";
+    };
+  };
 }

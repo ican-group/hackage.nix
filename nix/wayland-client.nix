@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "6f6dfa94c985b0dfb3a4460516516bacbca17bc82c63f63de4d97a09cf563b8b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wayland-client-0.2.0.0-r0-89af41203a3a7177d85b3262b0164bb5771bef3404c6b41a16aa58e55e402ced.nix;
+        revNum = 0;
+        sha256 = "89af41203a3a7177d85b3262b0164bb5771bef3404c6b41a16aa58e55e402ced";
+      };
+      default = "r0";
+    };
+  };
 }

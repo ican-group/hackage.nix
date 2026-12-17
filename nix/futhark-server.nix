@@ -224,4 +224,15 @@
       default = "r0";
     };
   };
+  "1.6.0.0" = {
+    sha256 = "a1e1ca84d26c6ff1027710a7849701195cfac5c8b4cd9d2f2b2c3ae821503b72";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/futhark-server-1.6.0.0-r0-11334f21578308bf102dc03587138f04f2ba7c4ec66c380fc1b645fbf654c4dc.nix;
+        revNum = 0;
+        sha256 = "11334f21578308bf102dc03587138f04f2ba7c4ec66c380fc1b645fbf654c4dc";
+      };
+      default = "r0";
+    };
+  };
 }
