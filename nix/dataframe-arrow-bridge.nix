@@ -70,4 +70,15 @@
       default = "r0";
     };
   };
+  "1.2.1.2" = {
+    sha256 = "27f261e6435fa0b61d9770f0c7a7b8c77ed0f755596d54cb625595a489fe86e9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-arrow-bridge-1.2.1.2-r0-57aceaed9fcf97628ddf8f5cf8cdf4020a0805bf99cf543de502b791d29d3b2c.nix;
+        revNum = 0;
+        sha256 = "57aceaed9fcf97628ddf8f5cf8cdf4020a0805bf99cf543de502b791d29d3b2c";
+      };
+      default = "r0";
+    };
+  };
 }

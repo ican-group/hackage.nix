@@ -217,7 +217,17 @@
         revNum = 0;
         sha256 = "7ab2ce919a0ace84aa0b9727a5e5aea17893831fcf7e82b77677fb0390b8ae2d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/amazonka-s3-streaming-2.0.0.0-r1-a2f75164e19a15181f1e20bfa32a3b25e5251cc35bd144a287e965c12c342642.nix;
+        revNum = 1;
+        sha256 = "a2f75164e19a15181f1e20bfa32a3b25e5251cc35bd144a287e965c12c342642";
+      };
+      r2 = {
+        nix = import ../hackage/amazonka-s3-streaming-2.0.0.0-r2-2b14e989298da9f569aba18788517e5046562ad94cd13969c140872b2a69f2c6.nix;
+        revNum = 2;
+        sha256 = "2b14e989298da9f569aba18788517e5046562ad94cd13969c140872b2a69f2c6";
+      };
+      default = "r2";
     };
   };
 }

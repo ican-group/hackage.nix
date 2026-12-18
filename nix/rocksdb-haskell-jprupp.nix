@@ -260,7 +260,12 @@
         revNum = 0;
         sha256 = "faf3ac832066bee75835278538545faa7223f1b5bf143f8ad91047482364d579";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/rocksdb-haskell-jprupp-2.9.0-r1-cf9b699c1d40b7531d7c38fc7d47ec172cf86b99d2faf49b2e0c11ef5543131e.nix;
+        revNum = 1;
+        sha256 = "cf9b699c1d40b7531d7c38fc7d47ec172cf86b99d2faf49b2e0c11ef5543131e";
+      };
+      default = "r1";
     };
   };
 }

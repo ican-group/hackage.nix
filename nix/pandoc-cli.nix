@@ -208,6 +208,17 @@
       default = "r0";
     };
   };
+  "3.15" = {
+    sha256 = "ba9de6dbed52550dd270471f924d9b99d68cdefa7b7b3b563a03d65357d98c15";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pandoc-cli-3.15-r0-b47cd8abd9974427049dd6a1464da77ef1c7e2bf0f9d07b3098edea9f81614e8.nix;
+        revNum = 0;
+        sha256 = "b47cd8abd9974427049dd6a1464da77ef1c7e2bf0f9d07b3098edea9f81614e8";
+      };
+      default = "r0";
+    };
+  };
   "3.2" = {
     sha256 = "4571d9a857a88e7b26fd071db531397f417cf838724fe3120c69db54cd5dd10e";
     revisions = {

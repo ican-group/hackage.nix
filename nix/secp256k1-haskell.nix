@@ -480,7 +480,12 @@
         revNum = 0;
         sha256 = "987d686ed427133182b7f79a1612af8f71d5a440f5126a8b2618c494100ed00f";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/secp256k1-haskell-3.2.0-r1-aa1fc0c5e3b8c9a7c7f74df135d4c7e0e037fc1daea2f946d930b12523d981c4.nix;
+        revNum = 1;
+        sha256 = "aa1fc0c5e3b8c9a7c7f74df135d4c7e0e037fc1daea2f946d930b12523d981c4";
+      };
+      default = "r1";
     };
   };
 }

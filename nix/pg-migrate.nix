@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "1.3.0.0" = {
+    sha256 = "1ec2ebc55dbe8b1b140bf0a8e521ece2c2f75921374ea317d727a43c8f598902";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pg-migrate-1.3.0.0-r0-5981eefe016081e8cae8bfbe0fdff6dfb5317ad3326fa5d123404bc0d488c85e.nix;
+        revNum = 0;
+        sha256 = "5981eefe016081e8cae8bfbe0fdff6dfb5317ad3326fa5d123404bc0d488c85e";
+      };
+      default = "r0";
+    };
+  };
 }

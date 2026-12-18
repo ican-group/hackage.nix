@@ -144,7 +144,12 @@
         revNum = 2;
         sha256 = "daf4ec57fe5ee9c9e781d0b80895b61237807f20ef020002607dec53a4369613";
       };
-      default = "r2";
+      r3 = {
+        nix = import ../hackage/goldplate-0.2.2.1-r3-cb4136de69fc28d32d30ab969578cd43b75791db2a415b3058413b29074c7437.nix;
+        revNum = 3;
+        sha256 = "cb4136de69fc28d32d30ab969578cd43b75791db2a415b3058413b29074c7437";
+      };
+      default = "r3";
     };
   };
 }

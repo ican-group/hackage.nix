@@ -8709,6 +8709,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "hledger-makeitso" = import ./nix/hledger-makeitso.nix;
   "hledger-stockquotes" = import ./nix/hledger-stockquotes.nix;
   "hledger-ui" = import ./nix/hledger-ui.nix;
+  "hledger-ukcgt" = import ./nix/hledger-ukcgt.nix;
   "hledger-vty" = import ./nix/hledger-vty.nix;
   "hledger-web" = import ./nix/hledger-web.nix;
   "hlex" = import ./nix/hlex.nix;
@@ -12363,6 +12364,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "nemesis" = import ./nix/nemesis.nix;
   "nemesis-titan" = import ./nix/nemesis-titan.nix;
   "neolua" = import ./nix/neolua.nix;
+  "neomusic" = import ./nix/neomusic.nix;
   "neononempty" = import ./nix/neononempty.nix;
   "neptune-backend" = import ./nix/neptune-backend.nix;
   "nerd-font-icons" = import ./nix/nerd-font-icons.nix;
@@ -15513,6 +15515,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "secret-santa" = import ./nix/secret-santa.nix;
   "secret-sharing" = import ./nix/secret-sharing.nix;
   "secretspec" = import ./nix/secretspec.nix;
+  "secretspec-ipc" = import ./nix/secretspec-ipc.nix;
   "secrm" = import ./nix/secrm.nix;
   "sectile" = import ./nix/sectile.nix;
   "secure-memory" = import ./nix/secure-memory.nix;
@@ -17431,6 +17434,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "tala-syntax" = import ./nix/tala-syntax.nix;
   "tala-tooling" = import ./nix/tala-tooling.nix;
   "talash" = import ./nix/talash.nix;
+  "talos" = import ./nix/talos.nix;
+  "talos-aeson" = import ./nix/talos-aeson.nix;
   "tamarin-prover" = import ./nix/tamarin-prover.nix;
   "tamarin-prover-term" = import ./nix/tamarin-prover-term.nix;
   "tamarin-prover-theory" = import ./nix/tamarin-prover-theory.nix;

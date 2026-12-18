@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "1.3.0.0" = {
+    sha256 = "e13649645f6649afca7dc2979730428aa29933d42fee5f44d32c96c57bf9679a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pg-migrate-import-hasql-migration-1.3.0.0-r0-5084fdc722d9c8276e90828a3e956dcf84ca57bc585a4a18e43d7f8515a6ff1b.nix;
+        revNum = 0;
+        sha256 = "5084fdc722d9c8276e90828a3e956dcf84ca57bc585a4a18e43d7f8515a6ff1b";
+      };
+      default = "r0";
+    };
+  };
 }

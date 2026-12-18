@@ -69,4 +69,15 @@
       default = "r0";
     };
   };
+  "1.1.0" = {
+    sha256 = "f19ace830c45e0a2cfc2f677879e38f18598e0644717f123226f3e6b3958cc73";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/openpgp-asciiarmor-1.1.0-r0-27dc3cb64ccd6cb953ccc29f37f42e16123e2ee39618b085e9d7baa84d60d6f2.nix;
+        revNum = 0;
+        sha256 = "27dc3cb64ccd6cb953ccc29f37f42e16123e2ee39618b085e9d7baa84d60d6f2";
+      };
+      default = "r0";
+    };
+  };
 }

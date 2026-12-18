@@ -3879,6 +3879,22 @@
         revNum = 0;
         sha256 = "eb88adb05dab230fe635e4cb8a252b56483cf25060df35aca9eea99bccc048c8";
       };
+      r1 = {
+        nix = import ../hackage/haskoin-store-2.3.0-r1-6cd17675fa0be2fc61bf759394cee913b2ce74550db43a8a1049f0763c4f2985.nix;
+        revNum = 1;
+        sha256 = "6cd17675fa0be2fc61bf759394cee913b2ce74550db43a8a1049f0763c4f2985";
+      };
+      default = "r1";
+    };
+  };
+  "3.0.0" = {
+    sha256 = "0fc146891813ca99e6d430997e15753b9ee210fd50664268e11af031ab7b0273";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskoin-store-3.0.0-r0-0e40eeb6a16a57da9de0f4457c6bb441234298f308ccf003e1af5073dd041ab3.nix;
+        revNum = 0;
+        sha256 = "0e40eeb6a16a57da9de0f4457c6bb441234298f308ccf003e1af5073dd041ab3";
+      };
       default = "r0";
     };
   };

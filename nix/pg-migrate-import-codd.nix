@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "1.3.0.0" = {
+    sha256 = "ab7e4ec8c5afd04a5bd6d38c446f83167c4b804b61c3a9bd1b6b354ce91fa6cc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pg-migrate-import-codd-1.3.0.0-r0-33ab741e2ef6385d62970a3b1fc9c945e388bef83e649ae3dc2d35c5495dc14e.nix;
+        revNum = 0;
+        sha256 = "33ab741e2ef6385d62970a3b1fc9c945e388bef83e649ae3dc2d35c5495dc14e";
+      };
+      default = "r0";
+    };
+  };
 }

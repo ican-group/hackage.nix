@@ -142,4 +142,15 @@
       default = "r0";
     };
   };
+  "1.2.6.0" = {
+    sha256 = "b4658894cf6b016630bb4f409e826dde9bfa9c0c3a84b9ae74ae27acdce7e5d8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/named-text-1.2.6.0-r0-fdb2185a93814d5f749f4f0075a1fa61dbaaabf0db5fc3fc0947a7e7a08611bc.nix;
+        revNum = 0;
+        sha256 = "fdb2185a93814d5f749f4f0075a1fa61dbaaabf0db5fc3fc0947a7e7a08611bc";
+      };
+      default = "r0";
+    };
+  };
 }

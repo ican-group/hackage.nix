@@ -364,4 +364,15 @@
       default = "r1";
     };
   };
+  "0.5.5" = {
+    sha256 = "752f8a8d124d010716540fa36adf7d7769dbe7d50e111bc82c5e1dd9829d1b00";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pandoc-lua-engine-0.5.5-r0-9a1bf4088573dbfa4a4f29baeed8f5a846f09b13f6244fa68b337b79cf4603d5.nix;
+        revNum = 0;
+        sha256 = "9a1bf4088573dbfa4a4f29baeed8f5a846f09b13f6244fa68b337b79cf4603d5";
+      };
+      default = "r0";
+    };
+  };
 }

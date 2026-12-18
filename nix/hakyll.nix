@@ -1678,6 +1678,17 @@
       default = "r7";
     };
   };
+  "4.17.1.0" = {
+    sha256 = "e58593a4f39ec435fbbef149725ed3293cdd2417408c2a3288e67d8c6a9beeb9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hakyll-4.17.1.0-r0-eddae7db8923a23bd0b032e42659f262439ccc7775b7e33fc0aa2a7c33eb65b5.nix;
+        revNum = 0;
+        sha256 = "eddae7db8923a23bd0b032e42659f262439ccc7775b7e33fc0aa2a7c33eb65b5";
+      };
+      default = "r0";
+    };
+  };
   "4.2.0.0" = {
     sha256 = "3d6d4d29699d2e36cc76bce2d9025d8a94aee454d8c73aca58cde05b12abca83";
     revisions = {

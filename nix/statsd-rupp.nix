@@ -150,7 +150,12 @@
         revNum = 0;
         sha256 = "56c9ad69c2baadbf4ed9024681e52bcd448809fbfa0bcfcee6bf21c288ba8dd3";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/statsd-rupp-0.7.0-r1-47abf6e3dd75aec0be7a33d7e4fce79f805cdfe4c195870b5e04b430e64eaaf9.nix;
+        revNum = 1;
+        sha256 = "47abf6e3dd75aec0be7a33d7e4fce79f805cdfe4c195870b5e04b430e64eaaf9";
+      };
+      default = "r1";
     };
   };
 }

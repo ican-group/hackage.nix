@@ -153,4 +153,15 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "8d1bc4b432276515e1c6f386941975ea553d986a73c915a0e2737fb265e983ed";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/webdriver-precore-0.4.0.0-r0-809e47892c28c3994c2afd03da779b280429c687277ccf42e29536f2f516f344.nix;
+        revNum = 0;
+        sha256 = "809e47892c28c3994c2afd03da779b280429c687277ccf42e29536f2f516f344";
+      };
+      default = "r0";
+    };
+  };
 }

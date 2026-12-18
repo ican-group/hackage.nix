@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "1.1.0.0" = {
+    sha256 = "ce74ab7d1959aa8cd0c842cc52597fc033448cbce577d0bb9d5cbc8a35022795";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/regex-pcre2-1.1.0.0-r0-d92bbda3d47c5adb51fa23ede3786c1c7bdc2042f85c7d841b27d57bd3d73eb3.nix;
+        revNum = 0;
+        sha256 = "d92bbda3d47c5adb51fa23ede3786c1c7bdc2042f85c7d841b27d57bd3d73eb3";
+      };
+      default = "r0";
+    };
+  };
 }

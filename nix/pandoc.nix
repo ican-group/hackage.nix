@@ -2840,6 +2840,17 @@
       default = "r1";
     };
   };
+  "3.15" = {
+    sha256 = "9709d3fc08d927eabbd158c605490f74bf803fab83287b8e269051c46d9a53b4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pandoc-3.15-r0-fb1087195d88e6882b6d77f257af694571c0ea9ce309698566689a40188e0c0f.nix;
+        revNum = 0;
+        sha256 = "fb1087195d88e6882b6d77f257af694571c0ea9ce309698566689a40188e0c0f";
+      };
+      default = "r0";
+    };
+  };
   "3.2" = {
     sha256 = "17867d73655fc598b43f0dc9b467f7c568b68b91009e35110b955fa362a56098";
     revisions = {
