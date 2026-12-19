@@ -417,4 +417,15 @@
       default = "r0";
     };
   };
+  "0.2.1.6" = {
+    sha256 = "bab3fdfada1728e5ba68859fb6a7447837e572f44c567e0bde82e71a2ac801cb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/gtk-sni-tray-0.2.1.6-r0-329accfa323d76d2f394d00dd304f2e3c85eeb0dd11eaf3b1e3acc031553a6bb.nix;
+        revNum = 0;
+        sha256 = "329accfa323d76d2f394d00dd304f2e3c85eeb0dd11eaf3b1e3acc031553a6bb";
+      };
+      default = "r0";
+    };
+  };
 }

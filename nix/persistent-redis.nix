@@ -163,6 +163,17 @@
       default = "r0";
     };
   };
+  "2.13.0.3" = {
+    sha256 = "2a6ad0bf5c3679e885af3103b841e9f312fa9a0ddd61ea8243c679704e1d1f81";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/persistent-redis-2.13.0.3-r0-30f27d44546de554d2689fe2a4b5c9c3224c2d79dd12efd97e1a581ca9c076ab.nix;
+        revNum = 0;
+        sha256 = "30f27d44546de554d2689fe2a4b5c9c3224c2d79dd12efd97e1a581ca9c076ab";
+      };
+      default = "r0";
+    };
+  };
   "2.5.0" = {
     sha256 = "f2a780c5f4286aa9a0ce8c2cc71fe5c5102eebb9086e0f20d68c81e1fc536643";
     revisions = {

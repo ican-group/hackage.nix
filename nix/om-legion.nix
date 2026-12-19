@@ -1,4 +1,15 @@
 {
+  "6.9.0.10" = {
+    sha256 = "6ab2303b5f0c9a4e2c5e2300b05e2a525e1b292377357ab589f689e681c72d07";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/om-legion-6.9.0.10-r0-690974b0ed445b6d692dfb9ee140ba1c88ee9d93b85511c2aadc04eee8ede7fb.nix;
+        revNum = 0;
+        sha256 = "690974b0ed445b6d692dfb9ee140ba1c88ee9d93b85511c2aadc04eee8ede7fb";
+      };
+      default = "r0";
+    };
+  };
   "6.9.0.3" = {
     sha256 = "0b2299d8e62f81598aef2ac963654b13f8803bc553fbe0d84657c3be4e986c50";
     revisions = {

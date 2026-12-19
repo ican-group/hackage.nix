@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.1.0.7" = {
+    sha256 = "ff19413ea3b19ce4a78598b429c84496aca948a6fdfbaa61a1f3315b9791659d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/om-doh-0.1.0.7-r0-6e2957967317e81af71ec483deb507079e8cb3df638436a679a32c627c95f4cf.nix;
+        revNum = 0;
+        sha256 = "6e2957967317e81af71ec483deb507079e8cb3df638436a679a32c627c95f4cf";
+      };
+      default = "r0";
+    };
+  };
 }

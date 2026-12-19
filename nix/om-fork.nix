@@ -98,4 +98,15 @@
       default = "r0";
     };
   };
+  "0.8.0.0" = {
+    sha256 = "4dc7f8ff7b2882a6e83eb2bdcd34ac1c68c3186ab658ff7a31970678d740582c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/om-fork-0.8.0.0-r0-757366b870df89110e1ff75bb4065d4eb9e7fb28b9c32d206f7d1bee8cadce24.nix;
+        revNum = 0;
+        sha256 = "757366b870df89110e1ff75bb4065d4eb9e7fb28b9c32d206f7d1bee8cadce24";
+      };
+      default = "r0";
+    };
+  };
 }

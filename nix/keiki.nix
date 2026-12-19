@@ -10,6 +10,17 @@
       default = "r0";
     };
   };
+  "0.10.0.0" = {
+    sha256 = "b5af1f7c95370eed74362407ed3e24ce55631d55b223c4473a1c4dafad336f6e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/keiki-0.10.0.0-r0-8cf029fb998a3a60efa7c9e57873094d7d8a3b8258db55dc4497d491e2f6e0b0.nix;
+        revNum = 0;
+        sha256 = "8cf029fb998a3a60efa7c9e57873094d7d8a3b8258db55dc4497d491e2f6e0b0";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "fdb6f4a136162fef3d98d272e8fac3af1db3f06805128db0f5c693a8e9c54622";
     revisions = {

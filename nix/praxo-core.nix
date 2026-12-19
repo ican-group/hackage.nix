@@ -65,6 +65,17 @@
       default = "r0";
     };
   };
+  "0.16.0" = {
+    sha256 = "d700ebfab4cde634ac8062b85a60010b5278e19580540036085fa42b56946a14";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/praxo-core-0.16.0-r0-3f9ab3b590d0749c69fcb9363d78d87a1cf76507948b5406ea9806c476c9e5a5.nix;
+        revNum = 0;
+        sha256 = "3f9ab3b590d0749c69fcb9363d78d87a1cf76507948b5406ea9806c476c9e5a5";
+      };
+      default = "r0";
+    };
+  };
   "0.3.0" = {
     sha256 = "dc83ef3715983f9490e00b6f1cbcea7065a0a038292a38dc0f09a746da6066c7";
     revisions = {

@@ -120,4 +120,15 @@
       default = "r0";
     };
   };
+  "0.4.2.1" = {
+    sha256 = "c6758d9753a958dcce254aa03e86186e9f49aaf70a7e7c76ca809ec7106f8c3a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mem-info-0.4.2.1-r0-712643f3f90a4b35ed8bc50f3defecc4466c0cdf53a854001a0f814facfed978.nix;
+        revNum = 0;
+        sha256 = "712643f3f90a4b35ed8bc50f3defecc4466c0cdf53a854001a0f814facfed978";
+      };
+      default = "r0";
+    };
+  };
 }

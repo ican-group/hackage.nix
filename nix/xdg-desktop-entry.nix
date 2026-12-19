@@ -98,4 +98,15 @@
       default = "r0";
     };
   };
+  "0.1.1.8" = {
+    sha256 = "fa1ed20a818f745edbb60a2479f128603f8b7dfd2a1739c55522455223ee487b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/xdg-desktop-entry-0.1.1.8-r0-4f1d5f77d2b9147f796836f190d91791986dcda5731b50fa815269bc935e0b33.nix;
+        revNum = 0;
+        sha256 = "4f1d5f77d2b9147f796836f190d91791986dcda5731b50fa815269bc935e0b33";
+      };
+      default = "r0";
+    };
+  };
 }

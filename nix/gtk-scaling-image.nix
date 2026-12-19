@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.0.2" = {
+    sha256 = "9eee35794af461eee62787c7f29d82a110ac6846f83d30df4de91aaf76d340ed";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/gtk-scaling-image-0.1.0.2-r0-72f162d51fb2b42bc83a7a3f30f190f67cfb79ebc23bd33793dc982b2ce6117f.nix;
+        revNum = 0;
+        sha256 = "72f162d51fb2b42bc83a7a3f30f190f67cfb79ebc23bd33793dc982b2ce6117f";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -1424,7 +1424,12 @@
         revNum = 0;
         sha256 = "f576b7b2971e10196d59051ae10620a3703dd96f8cfe806e1fce5b692ad86f24";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/futhark-0.30.1-r1-d3c6b6d634c11ee4b167ed5614cf46e627f532fd7c0112ff03f81ee7007c672d.nix;
+        revNum = 1;
+        sha256 = "d3c6b6d634c11ee4b167ed5614cf46e627f532fd7c0112ff03f81ee7007c672d";
+      };
+      default = "r1";
     };
   };
   "0.7.3" = {

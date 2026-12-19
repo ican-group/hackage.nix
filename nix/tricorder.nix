@@ -270,7 +270,12 @@
         revNum = 0;
         sha256 = "c2748b1ebb0be727796ac35b16e722d140e2d3c22655179e517f832a6ecd8d27";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/tricorder-1.1.1.0-r1-6cd35dc61a9b653bce182d53554697932557c141ec19bc33e691158bedd7581e.nix;
+        revNum = 1;
+        sha256 = "6cd35dc61a9b653bce182d53554697932557c141ec19bc33e691158bedd7581e";
+      };
+      default = "r1";
     };
   };
 }

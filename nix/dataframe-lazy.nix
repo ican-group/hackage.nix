@@ -212,4 +212,15 @@
       default = "r0";
     };
   };
+  "2.6.0.3" = {
+    sha256 = "24fe9e07666bfc43a0c7925e3dfcfe426053a8cc158668e18505906f57e81c52";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-lazy-2.6.0.3-r0-edc5dd14d9593a02818197f6c3fd0cae191245f76dd2bba629b83af882281b01.nix;
+        revNum = 0;
+        sha256 = "edc5dd14d9593a02818197f6c3fd0cae191245f76dd2bba629b83af882281b01";
+      };
+      default = "r0";
+    };
+  };
 }

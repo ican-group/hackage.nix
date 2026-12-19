@@ -32,6 +32,17 @@
       default = "r0";
     };
   };
+  "1.1.0.13" = {
+    sha256 = "249292861f655c175258cce68cc8e63000a2504832b566e4847451da89f92645";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/om-logging-1.1.0.13-r0-5bca7dd809eaecd1056afe3676c1d59bd4f258295e1ab3450c02dbe92e9746c9.nix;
+        revNum = 0;
+        sha256 = "5bca7dd809eaecd1056afe3676c1d59bd4f258295e1ab3450c02dbe92e9746c9";
+      };
+      default = "r0";
+    };
+  };
   "1.1.0.4" = {
     sha256 = "6bc456bf5254b80fb95c3f4e6218efe830f810f7c82cdee9c0f5403a85e0ffb2";
     revisions = {

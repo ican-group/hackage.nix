@@ -98,4 +98,15 @@
       default = "r0";
     };
   };
+  "0.1.4.2" = {
+    sha256 = "f0e999dfc2117326416d1c096c59b7a767ca27bef5a3834c0393f666fc846cd1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/gtk-strut-0.1.4.2-r0-5cafd961f652fe06b79288fb895f187c3a98b8040dfd14aaabffd94a4274ca17.nix;
+        revNum = 0;
+        sha256 = "5cafd961f652fe06b79288fb895f187c3a98b8040dfd14aaabffd94a4274ca17";
+      };
+      default = "r0";
+    };
+  };
 }

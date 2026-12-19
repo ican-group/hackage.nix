@@ -614,6 +614,17 @@
       default = "r0";
     };
   };
+  "2.13.1.7" = {
+    sha256 = "d3783ac450a9a8b75311e90512ee85d00f51c35eb6f6d6a2b53238d48f8fb4c3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/persistent-mysql-2.13.1.7-r0-ded0d21a86c224deeb0cdb831809c516e5530819d2d623e66bf4bd8b5337092f.nix;
+        revNum = 0;
+        sha256 = "ded0d21a86c224deeb0cdb831809c516e5530819d2d623e66bf4bd8b5337092f";
+      };
+      default = "r0";
+    };
+  };
   "2.2" = {
     sha256 = "e9bb569739cb268b6a6895490ce4235bc789cd1fddc98ac3ac79cac7b7930a26";
     revisions = {

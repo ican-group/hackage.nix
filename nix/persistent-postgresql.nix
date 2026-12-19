@@ -1145,6 +1145,17 @@
       default = "r0";
     };
   };
+  "2.14.3.1" = {
+    sha256 = "d8a43f7d16632e5cbce4544c8eb3c68cf3039630052043330fbc43eb88db4ce0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/persistent-postgresql-2.14.3.1-r0-9b2507f5f80f7d063cbf08c857e3228fe3752ef4d3fb2a116b1716f75927258d.nix;
+        revNum = 0;
+        sha256 = "9b2507f5f80f7d063cbf08c857e3228fe3752ef4d3fb2a116b1716f75927258d";
+      };
+      default = "r0";
+    };
+  };
   "2.2" = {
     sha256 = "7ef167d5e4860d4e75dc6e46e7c27ea0d3f7af09f16ce090aa7c70b4a460bc79";
     revisions = {

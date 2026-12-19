@@ -43,4 +43,26 @@
       default = "r0";
     };
   };
+  "0.1.4.0" = {
+    sha256 = "58bbeb2541c808dffb178f6abeec0dbcba6f52ceb382b38e17c6357f1ed5db7f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fixfold-blocks-0.1.4.0-r0-799a084d6ecb376627d8d49b0eec1cd38b8420844de9a73911a7580e9dfc275c.nix;
+        revNum = 0;
+        sha256 = "799a084d6ecb376627d8d49b0eec1cd38b8420844de9a73911a7580e9dfc275c";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.5.0" = {
+    sha256 = "52c7760ef23ba15056fa649074ce7c75ff3171cf480cdb02c4c3cfc54e6599f6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fixfold-blocks-0.1.5.0-r0-a655d58aed07ce9d417412bfce83d330c19b93e837f4986d221b252a0fa313a4.nix;
+        revNum = 0;
+        sha256 = "a655d58aed07ce9d417412bfce83d330c19b93e837f4986d221b252a0fa313a4";
+      };
+      default = "r0";
+    };
+  };
 }

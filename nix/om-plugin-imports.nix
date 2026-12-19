@@ -235,4 +235,15 @@
       default = "r0";
     };
   };
+  "0.4.2.1.9.14" = {
+    sha256 = "4f35bb4687a991bb76cf178fb980b97980ec0e3051505e58b7dcaa85f594e1c8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/om-plugin-imports-0.4.2.1.9.14-r0-684cbbdbcf3b763c16903cd5cc9225833951da5f066332b5dd0b60fc43bb9d9b.nix;
+        revNum = 0;
+        sha256 = "684cbbdbcf3b763c16903cd5cc9225833951da5f066332b5dd0b60fc43bb9d9b";
+      };
+      default = "r0";
+    };
+  };
 }

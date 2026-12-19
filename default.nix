@@ -1380,6 +1380,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "abstract-par-accelerate" = import ./nix/abstract-par-accelerate.nix;
   "abstractly-keyed-implicits" = import ./nix/abstractly-keyed-implicits.nix;
   "abt" = import ./nix/abt.nix;
+  "abuseipdb" = import ./nix/abuseipdb.nix;
   "ac-library-hs" = import ./nix/ac-library-hs.nix;
   "ac-machine" = import ./nix/ac-machine.nix;
   "ac-machine-conduit" = import ./nix/ac-machine-conduit.nix;
@@ -11516,7 +11517,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "mcmc-synthesis" = import ./nix/mcmc-synthesis.nix;
   "mcmc-types" = import ./nix/mcmc-types.nix;
   "mcp" = import ./nix/mcp.nix;
+  "mcp-client" = import ./nix/mcp-client.nix;
   "mcp-hoogle" = import ./nix/mcp-hoogle.nix;
+  "mcp-protocol" = import ./nix/mcp-protocol.nix;
   "mcp-server" = import ./nix/mcp-server.nix;
   "mcp-types" = import ./nix/mcp-types.nix;
   "mcpi" = import ./nix/mcpi.nix;
@@ -19219,6 +19222,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "weierstrass-functions" = import ./nix/weierstrass-functions.nix;
   "weigh" = import ./nix/weigh.nix;
   "weighted" = import ./nix/weighted.nix;
+  "weighted-lru-cache" = import ./nix/weighted-lru-cache.nix;
   "weighted-regexp" = import ./nix/weighted-regexp.nix;
   "weighted-search" = import ./nix/weighted-search.nix;
   "welford-online-mean-variance" = import ./nix/welford-online-mean-variance.nix;
