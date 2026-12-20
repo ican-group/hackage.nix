@@ -317,4 +317,15 @@
       default = "r2";
     };
   };
+  "2.1.3" = {
+    sha256 = "7f37f96cee10ce1a4535f8fd5dba699fe574ecc6ff2bd779511c3f2699c935db";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/data-interval-2.1.3-r0-436a52f3ec8a30fc958c25f20a87b9371ed22ed9b28b7c16bfec967def34c21b.nix;
+        revNum = 0;
+        sha256 = "436a52f3ec8a30fc958c25f20a87b9371ed22ed9b28b7c16bfec967def34c21b";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -130,4 +130,15 @@
       default = "r0";
     };
   };
+  "0.1.4" = {
+    sha256 = "9a13a22869d1c848e9bf427722c54603eac7c86f4c1f151c29433d179f984a29";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/unicode-collation-0.1.4-r0-2def75a616239a245f45522236e292c0820a7f5c29dbb59d42aaf8d61a1b7107.nix;
+        revNum = 0;
+        sha256 = "2def75a616239a245f45522236e292c0820a7f5c29dbb59d42aaf8d61a1b7107";
+      };
+      default = "r0";
+    };
+  };
 }

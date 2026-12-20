@@ -98,4 +98,15 @@
       default = "r0";
     };
   };
+  "1.1.0.0" = {
+    sha256 = "32f2d8a7446f012b2a32e2411e3ac84d347d820e18b6a5ecfca5586b0a6195bf";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/om-socket-1.1.0.0-r0-5bb3094fb5e8e90540331a49fb6637e6f2d6867285da9e223775601d1406a4ad.nix;
+        revNum = 0;
+        sha256 = "5bb3094fb5e8e90540331a49fb6637e6f2d6867285da9e223775601d1406a4ad";
+      };
+      default = "r0";
+    };
+  };
 }

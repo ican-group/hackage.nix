@@ -88,7 +88,12 @@
         revNum = 1;
         sha256 = "2f7d0be6a1d051dc06015e8b8af85faad1d19f4718b585be49b60f6097f60b88";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/hledger-stockquotes-0.1.3.2-r2-6fd8c85b4984e43c8d2b197ed4b6d185e8170a292e2a206cf534e175fd53af8d.nix;
+        revNum = 2;
+        sha256 = "6fd8c85b4984e43c8d2b197ed4b6d185e8170a292e2a206cf534e175fd53af8d";
+      };
+      default = "r2";
     };
   };
 }

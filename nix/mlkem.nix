@@ -75,4 +75,15 @@
       default = "r0";
     };
   };
+  "0.2.4.0" = {
+    sha256 = "687124315e991e2d77171bef322c531c366060b6bdcb063647cfaf84a28203a2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mlkem-0.2.4.0-r0-383d45250b1ce33a6795466e0b75c019349857040514d40dc4fbca8e2604eeae.nix;
+        revNum = 0;
+        sha256 = "383d45250b1ce33a6795466e0b75c019349857040514d40dc4fbca8e2604eeae";
+      };
+      default = "r0";
+    };
+  };
 }

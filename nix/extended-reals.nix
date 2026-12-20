@@ -163,4 +163,15 @@
       default = "r2";
     };
   };
+  "0.2.8.0" = {
+    sha256 = "88662ad422c5b61deccccd9ff12bedfd6b7c7835429cc05f0251d048e2809492";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/extended-reals-0.2.8.0-r0-e8006fbc791b1d585b3121515110cd0fa043ed68047bc5ce3ee45237ebdeb14a.nix;
+        revNum = 0;
+        sha256 = "e8006fbc791b1d585b3121515110cd0fa043ed68047bc5ce3ee45237ebdeb14a";
+      };
+      default = "r0";
+    };
+  };
 }

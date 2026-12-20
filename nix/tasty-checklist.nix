@@ -32,6 +32,17 @@
       default = "r0";
     };
   };
+  "1.0.11.0" = {
+    sha256 = "4d96455515bc1111a083eb389110a7ede6c734911d3b672d4130bb789ce6fa70";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tasty-checklist-1.0.11.0-r0-7d9233346b78db7b63630d8c60e17b43f87a011d093052ba560b3287967b41d0.nix;
+        revNum = 0;
+        sha256 = "7d9233346b78db7b63630d8c60e17b43f87a011d093052ba560b3287967b41d0";
+      };
+      default = "r0";
+    };
+  };
   "1.0.2.0" = {
     sha256 = "99c2c579671d5cc08d08fed329faf62c31f07e3c6836f023b784e81fd848ad6a";
     revisions = {

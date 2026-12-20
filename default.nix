@@ -5151,6 +5151,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "digestive-functors-lucid" = import ./nix/digestive-functors-lucid.nix;
   "digestive-functors-scotty" = import ./nix/digestive-functors-scotty.nix;
   "digestive-functors-snap" = import ./nix/digestive-functors-snap.nix;
+  "digiboss" = import ./nix/digiboss.nix;
   "digit" = import ./nix/digit.nix;
   "digitalocean-kzs" = import ./nix/digitalocean-kzs.nix;
   "digits" = import ./nix/digits.nix;

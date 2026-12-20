@@ -219,4 +219,15 @@
       default = "r0";
     };
   };
+  "4.0.0" = {
+    sha256 = "cfd60c968da9c2beb62ad10d3f40ead9752c015553afe9471ab810afc8e81e77";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dhscanner-kbapi-4.0.0-r0-a01207b2f1c4fd2f513a5edf571931f1f63532ef0e5fdf7742f0bc0dfc752675.nix;
+        revNum = 0;
+        sha256 = "a01207b2f1c4fd2f513a5edf571931f1f63532ef0e5fdf7742f0bc0dfc752675";
+      };
+      default = "r0";
+    };
+  };
 }

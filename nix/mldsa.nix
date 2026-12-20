@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.2.0" = {
+    sha256 = "8aad471fab3dd7c733f1cedab8649838096858a4f09c9d3764556f94e9ac4dea";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mldsa-0.1.2.0-r0-0fc33d2514f15768e0e25f825292a8f687443430c3bb255b0dab62ca50f7235e.nix;
+        revNum = 0;
+        sha256 = "0fc33d2514f15768e0e25f825292a8f687443430c3bb255b0dab62ca50f7235e";
+      };
+      default = "r0";
+    };
+  };
 }

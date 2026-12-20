@@ -54,7 +54,12 @@
         revNum = 0;
         sha256 = "ebead6120ac3a7f1131e73b487256c3b98a976d693991172694bfcaa62ad3328";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/binance-exports-0.1.2.0-r1-c9e19d57c6e2b2bf87b324650cabc555de4ed633614c772c75e9fed2ed626f55.nix;
+        revNum = 1;
+        sha256 = "c9e19d57c6e2b2bf87b324650cabc555de4ed633614c772c75e9fed2ed626f55";
+      };
+      default = "r1";
     };
   };
 }
