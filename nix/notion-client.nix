@@ -32,6 +32,17 @@
       default = "r0";
     };
   };
+  "0.10.0.1" = {
+    sha256 = "fa57cb4dc5fcd1a6ebdcd85af1100debc0a4959b70607fe9f7548e2041a3d3d9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/notion-client-0.10.0.1-r0-74a83ce863c79923dd114dcb4401cb5df001cdf5b5fa5526dfb5699e6c485731.nix;
+        revNum = 0;
+        sha256 = "74a83ce863c79923dd114dcb4401cb5df001cdf5b5fa5526dfb5699e6c485731";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "1e03a3d0d5c340d37679a88346d5260cfb311732044bfecb57a36c09fee3c862";
     revisions = {

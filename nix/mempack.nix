@@ -80,4 +80,15 @@
       default = "r0";
     };
   };
+  "0.2.2.1" = {
+    sha256 = "f381455fafafdded1af968d5825b530d8d40df5b5138071211b870553e9ce638";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mempack-0.2.2.1-r0-9d7c065f52def43abd6e30bb7d407cc849d53716ada94b55f7c8429c32274114.nix;
+        revNum = 0;
+        sha256 = "9d7c065f52def43abd6e30bb7d407cc849d53716ada94b55f7c8429c32274114";
+      };
+      default = "r0";
+    };
+  };
 }

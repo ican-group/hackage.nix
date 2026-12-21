@@ -4438,6 +4438,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "crocodile" = import ./nix/crocodile.nix;
   "cron" = import ./nix/cron.nix;
   "cron-compat" = import ./nix/cron-compat.nix;
+  "cronic" = import ./nix/cronic.nix;
   "cronus" = import ./nix/cronus.nix;
   "cropty" = import ./nix/cropty.nix;
   "croque-mort" = import ./nix/croque-mort.nix;

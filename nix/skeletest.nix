@@ -180,4 +180,15 @@
       default = "r0";
     };
   };
+  "0.4.4" = {
+    sha256 = "3327e9bf0016ebee7a39534f52e9eabc95856afb10273394aded00c6b758c702";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/skeletest-0.4.4-r0-8ec50ef00718b44932c72db1bb8b549a0649d0f36dcf1e06835160875ab91f54.nix;
+        revNum = 0;
+        sha256 = "8ec50ef00718b44932c72db1bb8b549a0649d0f36dcf1e06835160875ab91f54";
+      };
+      default = "r0";
+    };
+  };
 }

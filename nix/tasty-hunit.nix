@@ -86,6 +86,17 @@
       default = "r0";
     };
   };
+  "0.10.3" = {
+    sha256 = "98972bef0aaeaeb35fcf82614cb45a1a1d8f8c01413ab35e864fabd9d04e4305";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tasty-hunit-0.10.3-r0-826e6a83fb3e3bde78d72d0478dd8e38bb99729c390c18b50a5cd07ac542e478.nix;
+        revNum = 0;
+        sha256 = "826e6a83fb3e3bde78d72d0478dd8e38bb99729c390c18b50a5cd07ac542e478";
+      };
+      default = "r0";
+    };
+  };
   "0.2" = {
     sha256 = "7c06b5a4328ca821bd9e87fcf67b02f54f8a7931fad3f75c4e4f299d0753e690";
     revisions = {

@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "2.0.0.4" = {
+    sha256 = "3af5b287e312605b7070c1d851d355a840ab46278e2410fa8bf0b9dbb0bf5ab4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aihc-cpp-2.0.0.4-r0-1dc4eabd45bfd40e7037104a6128aae9f87cb695ab3a8a14a5da78b21c13f740.nix;
+        revNum = 0;
+        sha256 = "1dc4eabd45bfd40e7037104a6128aae9f87cb695ab3a8a14a5da78b21c13f740";
+      };
+      default = "r0";
+    };
+  };
 }

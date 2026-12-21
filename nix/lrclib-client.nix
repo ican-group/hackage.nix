@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.3.3" = {
+    sha256 = "cd540ad90e1d8ac0dce73f685ce298fd903c8378a87810877bff592e40df1479";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/lrclib-client-0.3.3-r0-170acf1c306581fa2c5e218694fe69a0b51f49c35dc75d6c9a7f4e2c11b501b3.nix;
+        revNum = 0;
+        sha256 = "170acf1c306581fa2c5e218694fe69a0b51f49c35dc75d6c9a7f4e2c11b501b3";
+      };
+      default = "r0";
+    };
+  };
 }

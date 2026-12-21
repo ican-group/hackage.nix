@@ -132,7 +132,17 @@
         revNum = 0;
         sha256 = "de0c56386591e85159436b0af04a8f15a4f4e156354e99709676c2c2ee959505";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/configurator-pg-0.2.11-r1-86d43ac1ad58442d46803abf3e2224ca8b107af079b0ed2c31047bf4b67e49aa.nix;
+        revNum = 1;
+        sha256 = "86d43ac1ad58442d46803abf3e2224ca8b107af079b0ed2c31047bf4b67e49aa";
+      };
+      r2 = {
+        nix = import ../hackage/configurator-pg-0.2.11-r2-575d49ba27699522869d5dea06bf767e41d090e3728423e9564abfcfacc3475f.nix;
+        revNum = 2;
+        sha256 = "575d49ba27699522869d5dea06bf767e41d090e3728423e9564abfcfacc3475f";
+      };
+      default = "r2";
     };
   };
   "0.2.2" = {

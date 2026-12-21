@@ -164,7 +164,12 @@
         revNum = 0;
         sha256 = "4e0d82e1023409766dc3db928102d260ac740ac94bdecbb3d9322ae791bf0d54";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/streamly-fsnotify-2.1.0.3-r1-748cfc766e55466e351245bce33e51e435f39d8926754ffc36fba8d3f83c8bbb.nix;
+        revNum = 1;
+        sha256 = "748cfc766e55466e351245bce33e51e435f39d8926754ffc36fba8d3f83c8bbb";
+      };
+      default = "r1";
     };
   };
   "2.1.1" = {

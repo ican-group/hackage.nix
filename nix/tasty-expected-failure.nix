@@ -143,7 +143,12 @@
         revNum = 0;
         sha256 = "c73839da6991557529f847d36515b7c8bb8ef85dbce8ea897c31ebba22df5976";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/tasty-expected-failure-0.12.3-r1-0a9b30641def8fc5941ad25e4b101ea88618cb85312e8621040978ac284a82ad.nix;
+        revNum = 1;
+        sha256 = "0a9b30641def8fc5941ad25e4b101ea88618cb85312e8621040978ac284a82ad";
+      };
+      default = "r1";
     };
   };
 }

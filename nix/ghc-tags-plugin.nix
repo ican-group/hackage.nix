@@ -333,4 +333,15 @@
       default = "r0";
     };
   };
+  "1.1.0.0" = {
+    sha256 = "97a1236c303b08e43efa0bbb0b7c6eff93065f8fec2eecefc36b8f2b521b5e5b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-tags-plugin-1.1.0.0-r0-7e872f8df8286852ba23c0a4a404b810a8e60f4453f6a6f831eb2f4eb664e358.nix;
+        revNum = 0;
+        sha256 = "7e872f8df8286852ba23c0a4a404b810a8e60f4453f6a6f831eb2f4eb664e358";
+      };
+      default = "r0";
+    };
+  };
 }

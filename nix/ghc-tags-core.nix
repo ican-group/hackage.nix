@@ -235,4 +235,15 @@
       default = "r0";
     };
   };
+  "1.1.0.0" = {
+    sha256 = "e8a54b611d77deeed9a3958c37d8a0ddeca350b42d4f48278a8c7ff0284ebfda";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-tags-core-1.1.0.0-r0-3e5a1135bee1b92c0237cf36594ebd85a1a882260a4be5b66b7cc7c7500b09d8.nix;
+        revNum = 0;
+        sha256 = "3e5a1135bee1b92c0237cf36594ebd85a1a882260a4be5b66b7cc7c7500b09d8";
+      };
+      default = "r0";
+    };
+  };
 }

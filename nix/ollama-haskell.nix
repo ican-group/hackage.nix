@@ -174,4 +174,15 @@
       default = "r0";
     };
   };
+  "0.4.4.0" = {
+    sha256 = "f759454b43310ac215784f4bd6b4539bf06d34fe1bf32900bbbc33cf595646d1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ollama-haskell-0.4.4.0-r0-ad2ca0c75b91e6147346fb481c2e8a44cebfed603457a98a233d2f16c891a15f.nix;
+        revNum = 0;
+        sha256 = "ad2ca0c75b91e6147346fb481c2e8a44cebfed603457a98a233d2f16c891a15f";
+      };
+      default = "r0";
+    };
+  };
 }

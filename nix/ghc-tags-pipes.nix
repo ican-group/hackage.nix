@@ -44,7 +44,12 @@
         revNum = 0;
         sha256 = "98781fd578ad6394524985c6ce380655fe5fc32a6238faea96ce5b6ff9dda3ce";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/ghc-tags-pipes-0.2.0.1-r1-c5f89797e2b6151d67cf8e9db88d4b5bb1473bfeec08a37ea96ea7896534cf4a.nix;
+        revNum = 1;
+        sha256 = "c5f89797e2b6151d67cf8e9db88d4b5bb1473bfeec08a37ea96ea7896534cf4a";
+      };
+      default = "r1";
     };
   };
 }

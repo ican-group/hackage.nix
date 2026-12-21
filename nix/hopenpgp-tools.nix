@@ -846,6 +846,17 @@
       default = "r0";
     };
   };
+  "0.26.7" = {
+    sha256 = "652197822f9ad53d4745c777753107e3982df275592a31a884afdb5fa10a5380";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hopenpgp-tools-0.26.7-r0-3aa9d3021b9bd7b7a466d5e5de2978da3f7ba3d641a47ce0f50ce9b3b2b7ebcd.nix;
+        revNum = 0;
+        sha256 = "3aa9d3021b9bd7b7a466d5e5de2978da3f7ba3d641a47ce0f50ce9b3b2b7ebcd";
+      };
+      default = "r0";
+    };
+  };
   "0.3" = {
     sha256 = "59428f5c55981737f7361e77f50fc9bcfead368d001d61039ba0b9905acc6c92";
     revisions = {

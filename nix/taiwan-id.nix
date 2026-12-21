@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.1.1.5" = {
+    sha256 = "5ad39b78b15a3f4bea17f34eb3e92954ab844ddfeb01b8454935d0ca1dc61296";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/taiwan-id-0.1.1.5-r0-2197bc60710e22240f6d437b48bf36af8d180962d8c17d16fa8d460d5286a1b5.nix;
+        revNum = 0;
+        sha256 = "2197bc60710e22240f6d437b48bf36af8d180962d8c17d16fa8d460d5286a1b5";
+      };
+      default = "r0";
+    };
+  };
 }

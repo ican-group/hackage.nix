@@ -303,4 +303,15 @@
       default = "r0";
     };
   };
+  "0.7.5.0" = {
+    sha256 = "be95784dc2e6f3d2b3e5acaac516514d9ff2b9b0e0537cbba4032dccc857c0fa";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ghc-typelits-presburger-0.7.5.0-r0-efcb5be386f086900130ac7e946c9c2c310c31cd583155278ce5f1e0bead99ec.nix;
+        revNum = 0;
+        sha256 = "efcb5be386f086900130ac7e946c9c2c310c31cd583155278ce5f1e0bead99ec";
+      };
+      default = "r0";
+    };
+  };
 }

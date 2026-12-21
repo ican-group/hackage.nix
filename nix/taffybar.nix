@@ -751,4 +751,15 @@
       default = "r0";
     };
   };
+  "7.4.7" = {
+    sha256 = "6b831d4786d7c2b4e592995c2bc685b51dbe6f0e0af55621f6e8084c9c4bc341";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/taffybar-7.4.7-r0-518a038870b0dba9cd85fe5194dd22f156014f760f6ef91b3f8c2184596efc70.nix;
+        revNum = 0;
+        sha256 = "518a038870b0dba9cd85fe5194dd22f156014f760f6ef91b3f8c2184596efc70";
+      };
+      default = "r0";
+    };
+  };
 }
