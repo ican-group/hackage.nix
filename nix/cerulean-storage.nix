@@ -1,0 +1,24 @@
+{
+  "0.1.0.0" = {
+    sha256 = "1ee8bb4cae14f51a40fd1b1dea8ed34fba638176eb4f4252fd3d55d15a63d4b4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-storage-0.1.0.0-r0-77a915e9033c572a19ed0cd37659b73ea2ebffa96cc53e59f3d606a107e52ffd.nix;
+        revNum = 0;
+        sha256 = "77a915e9033c572a19ed0cd37659b73ea2ebffa96cc53e59f3d606a107e52ffd";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.1.0" = {
+    sha256 = "6b90696dfb3609e9ab454b4e79df31efcca1d91ed1b96c853ca09dc82d64f9b3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-storage-0.1.1.0-r0-72321efb696f2a93eabd1c9d1a335e64700290ddead73b6074b0d42bdb6aad54.nix;
+        revNum = 0;
+        sha256 = "72321efb696f2a93eabd1c9d1a335e64700290ddead73b6074b0d42bdb6aad54";
+      };
+      default = "r0";
+    };
+  };
+}

@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.5.0" = {
+    sha256 = "299aeefaf9fc0ed8e220e4044f592381574f395e22ba5cb632e5372392396cc6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/telescope-0.5.0-r0-a26abf02ee909b4398fd1f8d270908862abe00eedc5ba2044098b7b01d52a17f.nix;
+        revNum = 0;
+        sha256 = "a26abf02ee909b4398fd1f8d270908862abe00eedc5ba2044098b7b01d52a17f";
+      };
+      default = "r0";
+    };
+  };
 }

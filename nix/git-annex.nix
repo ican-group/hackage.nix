@@ -747,6 +747,17 @@
       default = "r0";
     };
   };
+  "10.20261221" = {
+    sha256 = "b51989bf0acb43a919e333dccadabb8ff8e439bd9a71f8ab31188805c8c5373c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/git-annex-10.20261221-r0-cc351e22c9eee880f6cf2adddc0633982c93efa223fd6b7f0bd834d5d5b45c64.nix;
+        revNum = 0;
+        sha256 = "cc351e22c9eee880f6cf2adddc0633982c93efa223fd6b7f0bd834d5d5b45c64";
+      };
+      default = "r0";
+    };
+  };
   "3.20110702" = {
     sha256 = "22c53bf1e32f9b5092678a7ea24b514d1bb5c43a7f602d90e69f54767ddf5916";
     revisions = {

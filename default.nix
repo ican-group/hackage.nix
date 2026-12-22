@@ -3582,6 +3582,13 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "cereal-uuid" = import ./nix/cereal-uuid.nix;
   "cereal-vector" = import ./nix/cereal-vector.nix;
   "certificate" = import ./nix/certificate.nix;
+  "cerulean-compute" = import ./nix/cerulean-compute.nix;
+  "cerulean-containerapps" = import ./nix/cerulean-containerapps.nix;
+  "cerulean-containerservice" = import ./nix/cerulean-containerservice.nix;
+  "cerulean-core" = import ./nix/cerulean-core.nix;
+  "cerulean-servicebus" = import ./nix/cerulean-servicebus.nix;
+  "cerulean-sql" = import ./nix/cerulean-sql.nix;
+  "cerulean-storage" = import ./nix/cerulean-storage.nix;
   "cf" = import ./nix/cf.nix;
   "cfenv" = import ./nix/cfenv.nix;
   "cfg" = import ./nix/cfg.nix;
@@ -13948,6 +13955,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "potoki-zlib" = import ./nix/potoki-zlib.nix;
   "potrace" = import ./nix/potrace.nix;
   "potrace-diagrams" = import ./nix/potrace-diagrams.nix;
+  "powerdeck" = import ./nix/powerdeck.nix;
   "powerdns" = import ./nix/powerdns.nix;
   "powermate" = import ./nix/powermate.nix;
   "powerpc" = import ./nix/powerpc.nix;
@@ -14263,6 +14271,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "provenience" = import ./nix/provenience.nix;
   "provide" = import ./nix/provide.nix;
   "proxied" = import ./nix/proxied.nix;
+  "proxmint" = import ./nix/proxmint.nix;
   "proxy" = import ./nix/proxy.nix;
   "proxy-kindness" = import ./nix/proxy-kindness.nix;
   "proxy-mapping" = import ./nix/proxy-mapping.nix;

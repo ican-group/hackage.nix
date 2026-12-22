@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.0.2.0" = {
+    sha256 = "153cb59362bccb8a3be6a658061542962398d124bf2687d929cf83887f86e668";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sydtest-webdriver-yesod-0.0.2.0-r0-34c843265c33cef688fec85ae5cf62b21e2328af28289eac5d8e0da2dc9b27a2.nix;
+        revNum = 0;
+        sha256 = "34c843265c33cef688fec85ae5cf62b21e2328af28289eac5d8e0da2dc9b27a2";
+      };
+      default = "r0";
+    };
+  };
 }

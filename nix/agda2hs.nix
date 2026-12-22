@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "1.5" = {
+    sha256 = "7a2409922bd1f82abddcec8040157aafd3d58554dfb759efd6f2889eabd91e8d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/agda2hs-1.5-r0-f9c2adab969e93b37a030abf4a770517a5243a5de4a80a0a8bbf3c11d5728e94.nix;
+        revNum = 0;
+        sha256 = "f9c2adab969e93b37a030abf4a770517a5243a5de4a80a0a8bbf3c11d5728e94";
+      };
+      default = "r0";
+    };
+  };
 }

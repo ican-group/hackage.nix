@@ -211,4 +211,15 @@
       default = "r2";
     };
   };
+  "0.2.2.0" = {
+    sha256 = "e9a3b6a25322d9f75a14676073df4902fcba83cccb7000fdd5b43865c4dc7996";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/finite-typelits-0.2.2.0-r0-7a026e60af7525392da088792ccb3dccdee40b711e345b9505246e9b6ec743e3.nix;
+        revNum = 0;
+        sha256 = "7a026e60af7525392da088792ccb3dccdee40b711e345b9505246e9b6ec743e3";
+      };
+      default = "r0";
+    };
+  };
 }

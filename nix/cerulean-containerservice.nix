@@ -1,0 +1,24 @@
+{
+  "0.1.0.0" = {
+    sha256 = "b9f34b8308cd0103366d7200590529e2bc68cbcac42e67cc2ce3cb701e7a555c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-containerservice-0.1.0.0-r0-b59af89354d77b42e848f97a4614042b5bd125ed6db05b7f4f9dd990bbb151b6.nix;
+        revNum = 0;
+        sha256 = "b59af89354d77b42e848f97a4614042b5bd125ed6db05b7f4f9dd990bbb151b6";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.1.0" = {
+    sha256 = "a576ae056cd8ab3d648344ae84b49d7c37c88fe867507ea149d43aca8bd6d234";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-containerservice-0.1.1.0-r0-a30ce732ba3c6251f98ef012493ce74df11e485aaaade61f69c179d5e6e002e6.nix;
+        revNum = 0;
+        sha256 = "a30ce732ba3c6251f98ef012493ce74df11e485aaaade61f69c179d5e6e002e6";
+      };
+      default = "r0";
+    };
+  };
+}

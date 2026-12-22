@@ -120,4 +120,15 @@
       default = "r0";
     };
   };
+  "2.3.2" = {
+    sha256 = "dab0c556a9cbf33bc0408eacae4c2ad688babf99f6652bc553356f03d0164003";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/mail-pool-2.3.2-r0-751a92ed6364fddabf7a8301d97b846296668e1a29bc13cd1f079d4d944b3693.nix;
+        revNum = 0;
+        sha256 = "751a92ed6364fddabf7a8301d97b846296668e1a29bc13cd1f079d4d944b3693";
+      };
+      default = "r0";
+    };
+  };
 }

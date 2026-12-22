@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.1.4" = {
+    sha256 = "71873737fbf30225f24d9a5a43426f2dd7414acf21e34e54e28935288a833886";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/recv-0.1.4-r0-31a144950c86f263743a4f08e99acdd5d92bd089bea27fc9eb78b4aba145f955.nix;
+        revNum = 0;
+        sha256 = "31a144950c86f263743a4f08e99acdd5d92bd089bea27fc9eb78b4aba145f955";
+      };
+      default = "r0";
+    };
+  };
 }
