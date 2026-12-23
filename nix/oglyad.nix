@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.1.7.1" = {
+    sha256 = "2d13ec960d48a8e3d4425241f8a94c8ae92c6db905442b0737ca7f76c901f8a8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/oglyad-0.1.7.1-r0-bb9f4b9ffbfda7e3c67d6876ea201ca94e67944446866136021e14044a7bb823.nix;
+        revNum = 0;
+        sha256 = "bb9f4b9ffbfda7e3c67d6876ea201ca94e67944446866136021e14044a7bb823";
+      };
+      default = "r0";
+    };
+  };
 }

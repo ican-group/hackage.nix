@@ -571,6 +571,17 @@
       default = "r0";
     };
   };
+  "2.15.0" = {
+    sha256 = "04caf3cbda15aef720c1723d596aafcc908b343cff67b3dd3fc60c138a169dad";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dhscanner-kbgen-2.15.0-r0-18c8f5fb961d65896a324782d7cbd6c77e4e2e6a3e60850d537fcf33f08702fc.nix;
+        revNum = 0;
+        sha256 = "18c8f5fb961d65896a324782d7cbd6c77e4e2e6a3e60850d537fcf33f08702fc";
+      };
+      default = "r0";
+    };
+  };
   "2.2.0" = {
     sha256 = "49190c5b92cf57fc65173f60a68e34947fd1fd347526e38b8152a07d5bb6347c";
     revisions = {

@@ -186,4 +186,15 @@
       default = "r0";
     };
   };
+  "0.1.6.0" = {
+    sha256 = "ca3222046ac995aedba4a553970ebe7cf2668bfa95ef2df304805071063dadd1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/fast-builder-0.1.6.0-r0-5eb1232b05369c23dc6ad0088078d898d6919a68bf31279142261e2e0c0306ea.nix;
+        revNum = 0;
+        sha256 = "5eb1232b05369c23dc6ad0088078d898d6919a68bf31279142261e2e0c0306ea";
+      };
+      default = "r0";
+    };
+  };
 }

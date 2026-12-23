@@ -175,4 +175,15 @@
       default = "r0";
     };
   };
+  "0.14.0.3" = {
+    sha256 = "18762e04462fd43e6de2565b144d9e4dfc4aa6971c4001b94c2449bf29e8fa31";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/shellify-0.14.0.3-r0-1ed23e403a052cf4afa6d5e3fa28766b81b89f56e59ae8f653c84ed93ca34ec2.nix;
+        revNum = 0;
+        sha256 = "1ed23e403a052cf4afa6d5e3fa28766b81b89f56e59ae8f653c84ed93ca34ec2";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "3.0.0.2" = {
+    sha256 = "e152aa22f1ac884eeb38b27d28a1e0b3bf02ba807f0b26d04b9e9e33bd245fb9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tadka-3.0.0.2-r0-ff3fa474ac2926cde9fda806724cb0959d9378304c900b8d2e8dcc444f975dc1.nix;
+        revNum = 0;
+        sha256 = "ff3fa474ac2926cde9fda806724cb0959d9378304c900b8d2e8dcc444f975dc1";
+      };
+      default = "r0";
+    };
+  };
 }

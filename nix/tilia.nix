@@ -135,4 +135,15 @@
       default = "r0";
     };
   };
+  "0.3.2.0" = {
+    sha256 = "51670569eb16c7ee6393a9c3b124f8fca72b6b90ce675e458b42808f5b05148d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tilia-0.3.2.0-r0-58dcbd74bf4aef735015ba443be399d725c8e466e506294f01efa92441ac5079.nix;
+        revNum = 0;
+        sha256 = "58dcbd74bf4aef735015ba443be399d725c8e466e506294f01efa92441ac5079";
+      };
+      default = "r0";
+    };
+  };
 }

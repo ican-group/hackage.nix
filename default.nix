@@ -3586,6 +3586,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "cerulean-containerapps" = import ./nix/cerulean-containerapps.nix;
   "cerulean-containerservice" = import ./nix/cerulean-containerservice.nix;
   "cerulean-core" = import ./nix/cerulean-core.nix;
+  "cerulean-network" = import ./nix/cerulean-network.nix;
+  "cerulean-resources" = import ./nix/cerulean-resources.nix;
   "cerulean-servicebus" = import ./nix/cerulean-servicebus.nix;
   "cerulean-sql" = import ./nix/cerulean-sql.nix;
   "cerulean-storage" = import ./nix/cerulean-storage.nix;
@@ -5911,6 +5913,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "exceptiot" = import ./nix/exceptiot.nix;
   "exchangealgebra" = import ./nix/exchangealgebra.nix;
   "exchangealgebra-einvoice" = import ./nix/exchangealgebra-einvoice.nix;
+  "exchangealgebra-simulation" = import ./nix/exchangealgebra-simulation.nix;
   "exchangerates" = import ./nix/exchangerates.nix;
   "execs" = import ./nix/execs.nix;
   "executable-hash" = import ./nix/executable-hash.nix;
@@ -17450,6 +17453,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "talash" = import ./nix/talash.nix;
   "talos" = import ./nix/talos.nix;
   "talos-aeson" = import ./nix/talos-aeson.nix;
+  "talos-csv" = import ./nix/talos-csv.nix;
+  "talos-query" = import ./nix/talos-query.nix;
+  "talos-simd" = import ./nix/talos-simd.nix;
   "tamarin-prover" = import ./nix/tamarin-prover.nix;
   "tamarin-prover-term" = import ./nix/tamarin-prover-term.nix;
   "tamarin-prover-theory" = import ./nix/tamarin-prover-theory.nix;
@@ -17646,6 +17652,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "terminfo-hs" = import ./nix/terminfo-hs.nix;
   "termonad" = import ./nix/termonad.nix;
   "termplot" = import ./nix/termplot.nix;
+  "ternary" = import ./nix/ternary.nix;
   "terntup" = import ./nix/terntup.nix;
   "terraform-http-backend-pass" = import ./nix/terraform-http-backend-pass.nix;
   "terrahs" = import ./nix/terrahs.nix;

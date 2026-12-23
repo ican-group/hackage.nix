@@ -186,4 +186,15 @@
       default = "r0";
     };
   };
+  "0.6.1" = {
+    sha256 = "066da52d8630b55f5c5f1349e3b93e549f9ce9b5ba7c353400fc4cd06b8aaf21";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/claferwiki-0.6.1-r0-e691d57445deef01930088638f52dafd633c3d2bda504cc6b3cae84009c1febc.nix;
+        revNum = 0;
+        sha256 = "e691d57445deef01930088638f52dafd633c3d2bda504cc6b3cae84009c1febc";
+      };
+      default = "r0";
+    };
+  };
 }

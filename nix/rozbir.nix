@@ -18,7 +18,12 @@
         revNum = 0;
         sha256 = "b725d4479a6139a03530922869ebcc9c5428359c2a40d41d6c3b18186b987c96";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/rozbir-0.1.0.1-r1-771525d9b5b4d2795a33a2e05ca1c2b542cc20642f099fb84c260876c8bf227e.nix;
+        revNum = 1;
+        sha256 = "771525d9b5b4d2795a33a2e05ca1c2b542cc20642f099fb84c260876c8bf227e";
+      };
+      default = "r1";
     };
   };
 }

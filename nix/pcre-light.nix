@@ -193,4 +193,15 @@
       default = "r1";
     };
   };
+  "0.5.0.0" = {
+    sha256 = "05108d6aea2268c4279b87da65f86f40b843fa822964d4118aabe2c597afc681";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pcre-light-0.5.0.0-r0-cf7c7d297113b9afa98f781e439b0c32629e573b898173e5fd63f1d9c93aa6b3.nix;
+        revNum = 0;
+        sha256 = "cf7c7d297113b9afa98f781e439b0c32629e573b898173e5fd63f1d9c93aa6b3";
+      };
+      default = "r0";
+    };
+  };
 }

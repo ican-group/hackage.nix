@@ -98,4 +98,15 @@
       default = "r0";
     };
   };
+  "0.1.7" = {
+    sha256 = "a6538f2c47e1e64213e36e59a58f3847f24c9e4eed56a60caccf62b7c537185c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/emojis-0.1.7-r0-edb22220d3be65f3639ada13f9746b2b6157e1dd8a90bed29a626700863fa015.nix;
+        revNum = 0;
+        sha256 = "edb22220d3be65f3639ada13f9746b2b6157e1dd8a90bed29a626700863fa015";
+      };
+      default = "r0";
+    };
+  };
 }

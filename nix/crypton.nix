@@ -294,6 +294,17 @@
       default = "r1";
     };
   };
+  "2.1.14" = {
+    sha256 = "3ffc9c59af804b6433d502a2e6a73cd5abbf5fb262e9a6de6ea06c936698cbf5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-2.1.14-r0-667e1e915d988020ca24e0f80bb3059028564d0d2f99785153d191d3b3c6bfbb.nix;
+        revNum = 0;
+        sha256 = "667e1e915d988020ca24e0f80bb3059028564d0d2f99785153d191d3b3c6bfbb";
+      };
+      default = "r0";
+    };
+  };
   "2.1.2" = {
     sha256 = "f0f6bcabbe20ecf71e71ea53537c311caacdc1a601031549cf0623ec1444bafb";
     revisions = {
@@ -447,6 +458,28 @@
         sha256 = "cba39e0b0ac1d94e42dbd9490c6e61959f888531ae4b22f343ee9d6b5a97c2b6";
       };
       default = "r1";
+    };
+  };
+  "2.2.10" = {
+    sha256 = "00d6cf3068c10a65a6dc1a9cda71e9b22441ad8c40e12e48d08861f337d8c26b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-2.2.10-r0-e4fa856036e637643e95032b224ac10b3873991ed16c81d201164d1658322358.nix;
+        revNum = 0;
+        sha256 = "e4fa856036e637643e95032b224ac10b3873991ed16c81d201164d1658322358";
+      };
+      default = "r0";
+    };
+  };
+  "2.2.11" = {
+    sha256 = "58c0181a2ef270cb4221db5c526e6597a14a6b257c0596fea14b983cfe498621";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-2.2.11-r0-936fce11bfdce487b7677c95d4dddc83da890921623f467e3664afe4fe358684.nix;
+        revNum = 0;
+        sha256 = "936fce11bfdce487b7677c95d4dddc83da890921623f467e3664afe4fe358684";
+      };
+      default = "r0";
     };
   };
   "2.2.2" = {
@@ -618,6 +651,28 @@
         nix = import ../hackage/crypton-2.3.4-r0-237013f4bf16a508aae33c4beeed3461dcc629216e7422d516ffed6ec9bfee1a.nix;
         revNum = 0;
         sha256 = "237013f4bf16a508aae33c4beeed3461dcc629216e7422d516ffed6ec9bfee1a";
+      };
+      default = "r0";
+    };
+  };
+  "2.3.5" = {
+    sha256 = "afc15f7d6e62231a086dd13a18a852a213ae4198ded4c8fac9db4bb06649f45d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-2.3.5-r0-4cfc8e42dc98f0f73e1e658f4141792cb7ea8b4d6468ca5be29e3db64958ebbf.nix;
+        revNum = 0;
+        sha256 = "4cfc8e42dc98f0f73e1e658f4141792cb7ea8b4d6468ca5be29e3db64958ebbf";
+      };
+      default = "r0";
+    };
+  };
+  "2.3.6" = {
+    sha256 = "ff09f77a11f69c766be26c76d285f9ddd1069c3a899589e03a9fbc60497f551a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-2.3.6-r0-2a435030dce568afa894055915a0373cbb7bc298c61b94514ef683b4729b6dbd.nix;
+        revNum = 0;
+        sha256 = "2a435030dce568afa894055915a0373cbb7bc298c61b94514ef683b4729b6dbd";
       };
       default = "r0";
     };
