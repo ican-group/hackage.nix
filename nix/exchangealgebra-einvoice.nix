@@ -7,7 +7,12 @@
         revNum = 0;
         sha256 = "b59ea19a57d0ebd9a55b4ad0fb8b9daf2a2e59619c7a0d3587dc004ad0e2f4c3";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/exchangealgebra-einvoice-0.1.0.0-r1-4654aec4f0c3c14dfc3db022e332b265051ece14bf4e50b68c7459e99214916b.nix;
+        revNum = 1;
+        sha256 = "4654aec4f0c3c14dfc3db022e332b265051ece14bf4e50b68c7459e99214916b";
+      };
+      default = "r1";
     };
   };
 }

@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.3.0.2" = {
+    sha256 = "a7360a4086464dd7c54cffa09ee5a0c29ac48e0ffa209cad5b04b6fb651e45cb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aws-spend-summary-0.3.0.2-r0-588e1bae4ef66a1fcbbd5521677526f6ee400d7d11498aa477eeab844d14f0c1.nix;
+        revNum = 0;
+        sha256 = "588e1bae4ef66a1fcbbd5521677526f6ee400d7d11498aa477eeab844d14f0c1";
+      };
+      default = "r0";
+    };
+  };
 }

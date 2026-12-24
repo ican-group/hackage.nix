@@ -4432,6 +4432,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "crf-chain1-constrained" = import ./nix/crf-chain1-constrained.nix;
   "crf-chain2-generic" = import ./nix/crf-chain2-generic.nix;
   "crf-chain2-tiers" = import ./nix/crf-chain2-tiers.nix;
+  "crieur" = import ./nix/crieur.nix;
   "critbit" = import ./nix/critbit.nix;
   "criterion" = import ./nix/criterion.nix;
   "criterion-cmp" = import ./nix/criterion-cmp.nix;
@@ -8461,6 +8462,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "heni-cli" = import ./nix/heni-cli.nix;
   "heni-hspec" = import ./nix/heni-hspec.nix;
   "heni-tasty" = import ./nix/heni-tasty.nix;
+  "heos" = import ./nix/heos.nix;
   "hepevt" = import ./nix/hepevt.nix;
   "heph-aligned-storable" = import ./nix/heph-aligned-storable.nix;
   "heph-sparse-set" = import ./nix/heph-sparse-set.nix;
@@ -12792,6 +12794,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "old-locale" = import ./nix/old-locale.nix;
   "old-time" = import ./nix/old-time.nix;
   "old-version" = import ./nix/old-version.nix;
+  "ollama-api" = import ./nix/ollama-api.nix;
+  "ollama-client" = import ./nix/ollama-client.nix;
+  "ollama-demo" = import ./nix/ollama-demo.nix;
   "ollama-haskell" = import ./nix/ollama-haskell.nix;
   "ollama-holes-plugin" = import ./nix/ollama-holes-plugin.nix;
   "olwrapper" = import ./nix/olwrapper.nix;
@@ -15522,6 +15527,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "search" = import ./nix/search.nix;
   "search-algorithms" = import ./nix/search-algorithms.nix;
   "sec" = import ./nix/sec.nix;
+  "sec-edgar-api" = import ./nix/sec-edgar-api.nix;
+  "sec-edgar-client" = import ./nix/sec-edgar-client.nix;
+  "sec-edgar-demo" = import ./nix/sec-edgar-demo.nix;
   "secd" = import ./nix/secd.nix;
   "secdh" = import ./nix/secdh.nix;
   "seclib" = import ./nix/seclib.nix;

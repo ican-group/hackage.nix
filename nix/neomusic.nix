@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "1.0.3.1" = {
+    sha256 = "9ad2516f6058cc310ba851ebc47e53f8e3dbcb3b45b2a468e48962f7185965ef";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/neomusic-1.0.3.1-r0-28b0e7535cb9bb20e453b5986737d6f3790f886c29be307f8f6dbb7b31619b4a.nix;
+        revNum = 0;
+        sha256 = "28b0e7535cb9bb20e453b5986737d6f3790f886c29be307f8f6dbb7b31619b4a";
+      };
+      default = "r0";
+    };
+  };
 }

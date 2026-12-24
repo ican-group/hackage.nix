@@ -439,4 +439,15 @@
       default = "r0";
     };
   };
+  "1.0.1.0" = {
+    sha256 = "931e6b8014ae313dbf14e231c1b0943cf752faf0cb3f4496fd0425e3dc3c7aef";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/TCache-1.0.1.0-r0-81a2c5202346effcc65910b1bf271f35a1fc57708da5495303bee585933fc04b.nix;
+        revNum = 0;
+        sha256 = "81a2c5202346effcc65910b1bf271f35a1fc57708da5495303bee585933fc04b";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -4117,4 +4117,15 @@
       default = "r0";
     };
   };
+  "3.5.0" = {
+    sha256 = "1e86282b028b1d3d46d7a703902fefbbfdbd499c55efad7a2c42e0de8cb2e711";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/warp-3.5.0-r0-7aaf461d1179342f3523261408511dc236510f29473352191bd3c38bf1bd1094.nix;
+        revNum = 0;
+        sha256 = "7aaf461d1179342f3523261408511dc236510f29473352191bd3c38bf1bd1094";
+      };
+      default = "r0";
+    };
+  };
 }

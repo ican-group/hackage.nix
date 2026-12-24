@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "105869eecd4d19bf776d04773941d9a7ceda98272e739eceac17051582c60635";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/unkai-core-0.2.0.0-r0-1a229673c9edfd238068d5217b95e8a10bbb4863c38973f0beba47118ab703b1.nix;
+        revNum = 0;
+        sha256 = "1a229673c9edfd238068d5217b95e8a10bbb4863c38973f0beba47118ab703b1";
+      };
+      default = "r0";
+    };
+  };
 }

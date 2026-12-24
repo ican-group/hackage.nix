@@ -257,4 +257,15 @@
       default = "r0";
     };
   };
+  "0.5.4" = {
+    sha256 = "806b24ff1791d719e27c059d75e54a7023bc42a614a3114c9bcf628dcc4b134e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/time-manager-0.5.4-r0-24a3017e14e04ab12a67aef99e82b4f2567b17d41f96e7d421389eb8cbb7a04b.nix;
+        revNum = 0;
+        sha256 = "24a3017e14e04ab12a67aef99e82b4f2567b17d41f96e7d421389eb8cbb7a04b";
+      };
+      default = "r0";
+    };
+  };
 }
