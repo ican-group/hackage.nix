@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.1.2.1" = {
+    sha256 = "de8b5633d85580946e5765cd8ac08a13c7c431448c172fa26daf2624e29d028f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-core-0.1.2.1-r0-92a28e0053388191604279e2864ab1c3a008ca529b84641d9624b5cfd75a63db.nix;
+        revNum = 0;
+        sha256 = "92a28e0053388191604279e2864ab1c3a008ca529b84641d9624b5cfd75a63db";
+      };
+      default = "r0";
+    };
+  };
 }

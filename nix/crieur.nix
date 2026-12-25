@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "2026.12.23.1" = {
+    sha256 = "1e83cf8b76db2e56e9d07bbea651f65da2c0272d6d91d652f3a1ff783905ecdf";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crieur-2026.12.23.1-r0-7e446f60357156723544680632f5c081105338428b74935b6e0cfec2f88ddaf1.nix;
+        revNum = 0;
+        sha256 = "7e446f60357156723544680632f5c081105338428b74935b6e0cfec2f88ddaf1";
+      };
+      default = "r0";
+    };
+  };
 }

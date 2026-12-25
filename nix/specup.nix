@@ -120,4 +120,15 @@
       default = "r0";
     };
   };
+  "0.2.0.8" = {
+    sha256 = "fc2dda04375938f6773034d2603720680954c20e24c3bb8f9e0a24bcac404160";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/specup-0.2.0.8-r0-563f7b518387f20ba2151e0e7d0a6a5148ea16c4f96f6a8496ebcc56537350eb.nix;
+        revNum = 0;
+        sha256 = "563f7b518387f20ba2151e0e7d0a6a5148ea16c4f96f6a8496ebcc56537350eb";
+      };
+      default = "r0";
+    };
+  };
 }

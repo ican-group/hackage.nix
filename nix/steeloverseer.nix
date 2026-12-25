@@ -320,4 +320,15 @@
       default = "r0";
     };
   };
+  "2.2.0.0" = {
+    sha256 = "e5285fac756726a4469f2510955a9a3c4a0514dbc025ecebd5e2224017764353";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/steeloverseer-2.2.0.0-r0-e97f5724b5d60d41038395a53fa58e5ddee13d65bae6896a49e2855196120f68.nix;
+        revNum = 0;
+        sha256 = "e97f5724b5d60d41038395a53fa58e5ddee13d65bae6896a49e2855196120f68";
+      };
+      default = "r0";
+    };
+  };
 }

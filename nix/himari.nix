@@ -274,4 +274,15 @@
       default = "r0";
     };
   };
+  "1.2.0.0" = {
+    sha256 = "f4a79f052de699e808a01dccc7f14e0ff498fec4053c80072ef5133310a2ffdf";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/himari-1.2.0.0-r0-5a4cd22a22b18551eef4873c00bfa9619717f58e8ced492f1ea9f4a258e064fa.nix;
+        revNum = 0;
+        sha256 = "5a4cd22a22b18551eef4873c00bfa9619717f58e8ced492f1ea9f4a258e064fa";
+      };
+      default = "r0";
+    };
+  };
 }

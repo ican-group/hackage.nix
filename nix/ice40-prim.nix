@@ -98,4 +98,15 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "fb5ef14572587825e0844535311d860d980e82e799797571d42e0818b5f8c475";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ice40-prim-0.4.0.0-r0-de714f91a5e5187449b9b431e239ff1f1562874be6d952ea1c89e435311295d4.nix;
+        revNum = 0;
+        sha256 = "de714f91a5e5187449b9b431e239ff1f1562874be6d952ea1c89e435311295d4";
+      };
+      default = "r0";
+    };
+  };
 }

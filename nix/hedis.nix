@@ -771,6 +771,17 @@
       default = "r2";
     };
   };
+  "0.16.5" = {
+    sha256 = "6e98bfb9424f273e53aa3186758d6e4d6942800a9195955c5672b7ec2ccd7c6b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hedis-0.16.5-r0-8b2bf538b36ec9c567fdf97b016277397ae0b26844f763c5be97edb6806b3436.nix;
+        revNum = 0;
+        sha256 = "8b2bf538b36ec9c567fdf97b016277397ae0b26844f763c5be97edb6806b3436";
+      };
+      default = "r0";
+    };
+  };
   "0.2" = {
     sha256 = "35b62c921e4fd7072aee14f0c51372ee060b2b4048aeeeb82b9fd905dbb8652e";
     revisions = {

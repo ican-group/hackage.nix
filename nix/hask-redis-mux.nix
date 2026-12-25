@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "791b3dc619c4bc105a44e7d84106ca1a1274ab25fc592efc099194a7986ae742";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hask-redis-mux-0.3.0.0-r0-4d04a5a92710a3ee1583f8dfe7d9e1631b90ee47bd1ed35a0306755b120b1891.nix;
+        revNum = 0;
+        sha256 = "4d04a5a92710a3ee1583f8dfe7d9e1631b90ee47bd1ed35a0306755b120b1891";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -3582,10 +3582,14 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "cereal-uuid" = import ./nix/cereal-uuid.nix;
   "cereal-vector" = import ./nix/cereal-vector.nix;
   "certificate" = import ./nix/certificate.nix;
+  "cerulean-authorization" = import ./nix/cerulean-authorization.nix;
   "cerulean-compute" = import ./nix/cerulean-compute.nix;
   "cerulean-containerapps" = import ./nix/cerulean-containerapps.nix;
+  "cerulean-containerregistry" = import ./nix/cerulean-containerregistry.nix;
   "cerulean-containerservice" = import ./nix/cerulean-containerservice.nix;
   "cerulean-core" = import ./nix/cerulean-core.nix;
+  "cerulean-keyvault" = import ./nix/cerulean-keyvault.nix;
+  "cerulean-msi" = import ./nix/cerulean-msi.nix;
   "cerulean-network" = import ./nix/cerulean-network.nix;
   "cerulean-resources" = import ./nix/cerulean-resources.nix;
   "cerulean-servicebus" = import ./nix/cerulean-servicebus.nix;
@@ -18065,6 +18069,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "too-many-cells" = import ./nix/too-many-cells.nix;
   "toodles" = import ./nix/toodles.nix;
   "toolbox" = import ./nix/toolbox.nix;
+  "toolfile" = import ./nix/toolfile.nix;
   "tools-yj" = import ./nix/tools-yj.nix;
   "toolshed" = import ./nix/toolshed.nix;
   "top" = import ./nix/top.nix;
@@ -19887,6 +19892,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "zip-cmd" = import ./nix/zip-cmd.nix;
   "zip-conduit" = import ./nix/zip-conduit.nix;
   "zip-stream" = import ./nix/zip-stream.nix;
+  "zip-writer" = import ./nix/zip-writer.nix;
   "zip2tar" = import ./nix/zip2tar.nix;
   "zipedit" = import ./nix/zipedit.nix;
   "zipkin" = import ./nix/zipkin.nix;
