@@ -1393,6 +1393,17 @@
       default = "r0";
     };
   };
+  "3.2.18.0" = {
+    sha256 = "065607fd8ded853a2d2a6ee4ec1302abbb76c82f52d4ae8ce4cc6576f697031d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/network-3.2.18.0-r0-3501d7c0a1afda21c03d94f3579e3d58de1ee5acfc46a54f246e777a4f796943.nix;
+        revNum = 0;
+        sha256 = "3501d7c0a1afda21c03d94f3579e3d58de1ee5acfc46a54f246e777a4f796943";
+      };
+      default = "r0";
+    };
+  };
   "3.2.2.0" = {
     sha256 = "efb04947946f52cccba802c2a8fc2f4259f0bdfd0bce95094c84e71583647f0c";
     revisions = {
@@ -1477,6 +1488,17 @@
         nix = import ../hackage/network-3.2.9.0-r0-48a0c4f91e460f892c629b76c9410336a978e9b58aa87c678aee587b4ca37698.nix;
         revNum = 0;
         sha256 = "48a0c4f91e460f892c629b76c9410336a978e9b58aa87c678aee587b4ca37698";
+      };
+      default = "r0";
+    };
+  };
+  "4.0.0.0" = {
+    sha256 = "4168ccc40deac7c1a7d5dd286804edb89ff857ab3b36b1779d57e0fd3d25f648";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/network-4.0.0.0-r0-89fd0ea59c19054ba0096bc31ffb6fa40d9f268cbafe5735e1af4bfa5747ac70.nix;
+        revNum = 0;
+        sha256 = "89fd0ea59c19054ba0096bc31ffb6fa40d9f268cbafe5735e1af4bfa5747ac70";
       };
       default = "r0";
     };

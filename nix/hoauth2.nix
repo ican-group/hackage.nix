@@ -934,6 +934,17 @@
       default = "r0";
     };
   };
+  "2.15.4" = {
+    sha256 = "de191df1a632444c0c9462cd21b7304fdb0a4ed508a184c1c7f1d90a7f16992a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hoauth2-2.15.4-r0-943b659aa306add087378a5bef4d49026adfd769b9984da50a60579e151737e1.nix;
+        revNum = 0;
+        sha256 = "943b659aa306add087378a5bef4d49026adfd769b9984da50a60579e151737e1";
+      };
+      default = "r0";
+    };
+  };
   "2.2.0" = {
     sha256 = "f7b570b14db29483776a4d1e7b9b09922b680035c1c42e1d7707b9b587c09dc5";
     revisions = {

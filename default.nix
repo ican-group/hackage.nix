@@ -4358,6 +4358,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "coroutine-enumerator" = import ./nix/coroutine-enumerator.nix;
   "coroutine-iteratee" = import ./nix/coroutine-iteratee.nix;
   "coroutine-object" = import ./nix/coroutine-object.nix;
+  "coscad" = import ./nix/coscad.nix;
   "cost-per-decade" = import ./nix/cost-per-decade.nix;
   "cot" = import ./nix/cot.nix;
   "couch-hs" = import ./nix/couch-hs.nix;
@@ -10386,6 +10387,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "katip-wai" = import ./nix/katip-wai.nix;
   "katt" = import ./nix/katt.nix;
   "katydid" = import ./nix/katydid.nix;
+  "kavel-mcp" = import ./nix/kavel-mcp.nix;
   "kawa" = import ./nix/kawa.nix;
   "kawaii" = import ./nix/kawaii.nix;
   "kawhi" = import ./nix/kawhi.nix;

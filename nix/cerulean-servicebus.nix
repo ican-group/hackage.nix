@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.1.2.2" = {
+    sha256 = "fe34905f63ef00f1b53fe2f89c070787cdc5bd0751b06c222142f85afb66ea6e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-servicebus-0.1.2.2-r0-a2cb1e74918343f53406d6553a2febe501d46bd96b97ea07a636731bbaaf0037.nix;
+        revNum = 0;
+        sha256 = "a2cb1e74918343f53406d6553a2febe501d46bd96b97ea07a636731bbaaf0037";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -32,6 +32,17 @@
       default = "r0";
     };
   };
+  "1.10.3" = {
+    sha256 = "f73a9eceab7cbd8af9b9055871419a0b256e2ca14b9a9e2bb1d38a5b05549906";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/crypton-x509-system-1.10.3-r0-23a7548fc6c75acc7bc91e0dc9f710e7a5ff97a1953f75a426a4d6e647b6590f.nix;
+        revNum = 0;
+        sha256 = "23a7548fc6c75acc7bc91e0dc9f710e7a5ff97a1953f75a426a4d6e647b6590f";
+      };
+      default = "r0";
+    };
+  };
   "1.6.7" = {
     sha256 = "a436261e5f5e83d85080f57a5509c8224c9e75a6e56d0c43a7d2967052b634ca";
     revisions = {

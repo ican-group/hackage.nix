@@ -2592,4 +2592,15 @@
       default = "r0";
     };
   };
+  "2.7.2" = {
+    sha256 = "107edc01f4402eb4a7beeff529c6f0cb385845e944879c9c3174ee4fe7028e0a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tls-2.7.2-r0-75b5e34352585f465127f345bac6b3a80f2efc2e18db5e81971ad17fdd02071f.nix;
+        revNum = 0;
+        sha256 = "75b5e34352585f465127f345bac6b3a80f2efc2e18db5e81971ad17fdd02071f";
+      };
+      default = "r0";
+    };
+  };
 }

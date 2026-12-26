@@ -252,6 +252,28 @@
       default = "r0";
     };
   };
+  "0.21.0.0" = {
+    sha256 = "73995d4a1715bad8fd48c8429ae0da6c5dde87543fb452c50ead71d71bcf8cf3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/nova-nix-0.21.0.0-r0-dddb2db685a1354c8b8b2bbc2f3140ccfea105f90a823b650928095ca8d4dd58.nix;
+        revNum = 0;
+        sha256 = "dddb2db685a1354c8b8b2bbc2f3140ccfea105f90a823b650928095ca8d4dd58";
+      };
+      default = "r0";
+    };
+  };
+  "0.22.0.0" = {
+    sha256 = "5b4bc58fefe86692274a92d95c089a6a4d6b44a44f0c5a75d5ccf59948378896";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/nova-nix-0.22.0.0-r0-59b4d79cf8430653995113d5c33368612f2536466f141e5c3a1f6e6e5ac30df3.nix;
+        revNum = 0;
+        sha256 = "59b4d79cf8430653995113d5c33368612f2536466f141e5c3a1f6e6e5ac30df3";
+      };
+      default = "r0";
+    };
+  };
   "0.3.0.0" = {
     sha256 = "19ea678d1c92e617f003a20f8516f427e07b8398ed799bbd8ee13a0248e64de9";
     revisions = {

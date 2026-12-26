@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.1.2.2" = {
+    sha256 = "14d0d45b5e1c2ba1256e5b9fc5d8a5507688c25ad99a5a60cc6639b59fc8757a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cerulean-storage-0.1.2.2-r0-c757b208643621f54e132cc65cd1dd4592380265e05f4d44fd47cbb88e7fbc16.nix;
+        revNum = 0;
+        sha256 = "c757b208643621f54e132cc65cd1dd4592380265e05f4d44fd47cbb88e7fbc16";
+      };
+      default = "r0";
+    };
+  };
 }

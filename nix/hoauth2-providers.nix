@@ -142,4 +142,15 @@
       default = "r0";
     };
   };
+  "0.9.4" = {
+    sha256 = "6efd22fc7f515cd4763691d710e8e2ce59b1404e51f4e66fa5fe2f2be1dfc325";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hoauth2-providers-0.9.4-r0-98d6cf193a78fffc9faa4dc10ca89bbc51006bbae7136a7c72aa926436ac4d9b.nix;
+        revNum = 0;
+        sha256 = "98d6cf193a78fffc9faa4dc10ca89bbc51006bbae7136a7c72aa926436ac4d9b";
+      };
+      default = "r0";
+    };
+  };
 }

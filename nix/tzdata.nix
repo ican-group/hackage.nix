@@ -395,4 +395,15 @@
       default = "r0";
     };
   };
+  "0.2.20261027.0" = {
+    sha256 = "91ec8916c00f787776e9e253c7afa04c975fd1356ecd49f1f1b11545b9e424e3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tzdata-0.2.20261027.0-r0-6a534faa58d448523cb108b3725b3baea548424f5e4cdf2478763afc91749dbd.nix;
+        revNum = 0;
+        sha256 = "6a534faa58d448523cb108b3725b3baea548424f5e4cdf2478763afc91749dbd";
+      };
+      default = "r0";
+    };
+  };
 }

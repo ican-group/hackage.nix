@@ -284,4 +284,15 @@
       default = "r0";
     };
   };
+  "0.9.1" = {
+    sha256 = "5280d9d73ee0518b5f0dfcf289d735524538bd3f1a1585065ab20ae737b694bd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/network-run-0.9.1-r0-71d4316d85b2ef86dedc9402bf43ab1163515840e5310ac32679e5bc699bea09.nix;
+        revNum = 0;
+        sha256 = "71d4316d85b2ef86dedc9402bf43ab1163515840e5310ac32679e5bc699bea09";
+      };
+      default = "r0";
+    };
+  };
 }

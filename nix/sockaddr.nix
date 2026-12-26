@@ -29,7 +29,12 @@
         revNum = 0;
         sha256 = "f5ae3bc22e07e31e5fc8343e8c251cb635aba1659eee92bf24a7e69992b8569e";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/sockaddr-0.1.0-r1-2cc24f0ad1388a24f8225944c6a1edea373aad831a5a6d1e27c0ba01e91a3846.nix;
+        revNum = 1;
+        sha256 = "2cc24f0ad1388a24f8225944c6a1edea373aad831a5a6d1e27c0ba01e91a3846";
+      };
+      default = "r1";
     };
   };
 }
