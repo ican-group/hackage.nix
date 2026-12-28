@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "1.1.2" = {
+    sha256 = "d1328fc81cf5537518f5f69a0a6c8ebd3208624be2d7d24191c47155e1f6a3cd";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasql-generate-1.1.2-r0-00404d6a686f3a30f571e1dc30c660f6f5b1fcb732cf821457a34d8663f4d2a9.nix;
+        revNum = 0;
+        sha256 = "00404d6a686f3a30f571e1dc30c660f6f5b1fcb732cf821457a34d8663f4d2a9";
+      };
+      default = "r0";
+    };
+  };
 }

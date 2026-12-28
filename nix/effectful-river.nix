@@ -43,4 +43,26 @@
       default = "r0";
     };
   };
+  "0.5.0.0" = {
+    sha256 = "7749a5b1f15b6564e9f2f13d14ada352b72a26c82236118e1429a076629ae1f7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-river-0.5.0.0-r0-883fdb78de18dd575f59fac9043a341806466cfb0445ad6bc7c265c6a04c3a3d.nix;
+        revNum = 0;
+        sha256 = "883fdb78de18dd575f59fac9043a341806466cfb0445ad6bc7c265c6a04c3a3d";
+      };
+      default = "r0";
+    };
+  };
+  "0.6.0.0" = {
+    sha256 = "8296b16dcea9fadd335493a49466ee601075edd9e29583d79ca0a72bff1d637e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-river-0.6.0.0-r0-40589613cab9bf681808887d83d73d843cdfab94bbe3400899ac1393933ff58f.nix;
+        revNum = 0;
+        sha256 = "40589613cab9bf681808887d83d73d843cdfab94bbe3400899ac1393933ff58f";
+      };
+      default = "r0";
+    };
+  };
 }

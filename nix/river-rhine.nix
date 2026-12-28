@@ -54,4 +54,37 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "365e5293efe2aace57c15d9990703ff04be7f45c6158dc1750daff67c150c372";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/river-rhine-0.4.0.0-r0-e9f8b5fe4e021ea238d9edcb0a6e7adcc3bcb17795fe67aa076f7d6362dac7a4.nix;
+        revNum = 0;
+        sha256 = "e9f8b5fe4e021ea238d9edcb0a6e7adcc3bcb17795fe67aa076f7d6362dac7a4";
+      };
+      default = "r0";
+    };
+  };
+  "0.5.0.0" = {
+    sha256 = "1bbac4022b97fe08ee892f4f515d5aaa29ef7ab8e30b0298da4be366c27c0f78";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/river-rhine-0.5.0.0-r0-93da55908502ea65665f89e94537b421e63ac9773bf6a43055ecd9854840bc8d.nix;
+        revNum = 0;
+        sha256 = "93da55908502ea65665f89e94537b421e63ac9773bf6a43055ecd9854840bc8d";
+      };
+      default = "r0";
+    };
+  };
+  "0.6.0.0" = {
+    sha256 = "ec4b32b542be3b5a7c13efbc583c775556caa88c5133f4ba61a164baad41c0a6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/river-rhine-0.6.0.0-r0-e5007cfc6d6b02bb7a22fb0f7c3e26e46f71b46aebdaaee1b31ab85796003008.nix;
+        revNum = 0;
+        sha256 = "e5007cfc6d6b02bb7a22fb0f7c3e26e46f71b46aebdaaee1b31ab85796003008";
+      };
+      default = "r0";
+    };
+  };
 }

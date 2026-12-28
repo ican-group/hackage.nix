@@ -32,4 +32,26 @@
       default = "r0";
     };
   };
+  "0.3.0.0" = {
+    sha256 = "be232a9ec73a51f37d5a7136d398f48c7dc9d597336cce2671ca123e43d180ab";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-wayland-0.3.0.0-r0-8a5b692aeb376f7f751d66084160b85b546ef7711d85c1a1694888fbb9746a33.nix;
+        revNum = 0;
+        sha256 = "8a5b692aeb376f7f751d66084160b85b546ef7711d85c1a1694888fbb9746a33";
+      };
+      default = "r0";
+    };
+  };
+  "0.4.0.0" = {
+    sha256 = "050f22bc9725d6d45443edf82d4f4209819ba384678f179cd500a2fc277b0f7c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-wayland-0.4.0.0-r0-05da1db62319a5954ddf48f098f80ef8f511e9384cd0272447a2885441ecc237.nix;
+        revNum = 0;
+        sha256 = "05da1db62319a5954ddf48f098f80ef8f511e9384cd0272447a2885441ecc237";
+      };
+      default = "r0";
+    };
+  };
 }

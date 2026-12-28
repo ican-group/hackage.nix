@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.4.0.0" = {
+    sha256 = "b339f987b8970163132c6be350a37ef0db96dd91e8c1192d5e8f983ff1996a48";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/baikai-agent-0.4.0.0-r0-8c775591d2aed86a4b294757e8b4556a236a68b06d7181283fbf4afe9a6796ad.nix;
+        revNum = 0;
+        sha256 = "8c775591d2aed86a4b294757e8b4556a236a68b06d7181283fbf4afe9a6796ad";
+      };
+      default = "r0";
+    };
+  };
 }

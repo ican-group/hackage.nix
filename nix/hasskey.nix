@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "1.1.0.2" = {
+    sha256 = "cdac3b99fc08a42a4c12a5dedc89f1afbfa635633f2fc5b0a0c6069266a1fed0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hasskey-1.1.0.2-r0-840760f6fdbf4dde1235b70be53abd14b7e0c2c56ad296bdc154a0b7f7a2e0f1.nix;
+        revNum = 0;
+        sha256 = "840760f6fdbf4dde1235b70be53abd14b7e0c2c56ad296bdc154a0b7f7a2e0f1";
+      };
+      default = "r0";
+    };
+  };
 }

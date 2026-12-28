@@ -10,6 +10,17 @@
       default = "r0";
     };
   };
+  "2026.12.25" = {
+    sha256 = "41993e983c81682144db22c14374f7b6acec885df590709de72a5c0ff6b3a019";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/concierge-2026.12.25-r0-c3d05cbaf3a80eaabaefed7cf332dca4ae413a4e53f09a16014c077246ca696b.nix;
+        revNum = 0;
+        sha256 = "c3d05cbaf3a80eaabaefed7cf332dca4ae413a4e53f09a16014c077246ca696b";
+      };
+      default = "r0";
+    };
+  };
   "2026.12.5.0" = {
     sha256 = "b53b5ee9a93132376b70e1d8e7b6f5b691bc27d7d9d60bdf44d2fe37fafff4eb";
     revisions = {

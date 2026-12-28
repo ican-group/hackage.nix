@@ -246,6 +246,17 @@
       default = "r0";
     };
   };
+  "16.0.2" = {
+    sha256 = "39b1b66d1b8cbaa11899753651c7db7838cfde41b3e624e84fe1ed0248b253e0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/language-docker-16.0.2-r0-15fafd81b70ef8cf121e85b50dc30c20070caa1d4cdaeb3d8de2b0c699f41485.nix;
+        revNum = 0;
+        sha256 = "15fafd81b70ef8cf121e85b50dc30c20070caa1d4cdaeb3d8de2b0c699f41485";
+      };
+      default = "r0";
+    };
+  };
   "2.0.0" = {
     sha256 = "dbf1cc48cc5d9a1243bbfab8b1292aabef87c3f83d1c47795a5ebfa6d304bdae";
     revisions = {

@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "e5a2da94f1fdccc40944b04ffba9c3d5662656a2f32d09d9789bf95dfa8664f2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/exchangealgebra-simulation-0.1.1.0-r0-0e3a7215de27c95930d1a2e1a15ce22c73b23c39b170d8f02ec473211c02fe5a.nix;
+        revNum = 0;
+        sha256 = "0e3a7215de27c95930d1a2e1a15ce22c73b23c39b170d8f02ec473211c02fe5a";
+      };
+      default = "r0";
+    };
+  };
 }

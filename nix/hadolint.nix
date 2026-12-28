@@ -659,6 +659,17 @@
       default = "r0";
     };
   };
+  "2.18.0" = {
+    sha256 = "a2af02a2233897ff637048a2ce95e34b22acd48951c6ed0aed3acf5ea3de544d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hadolint-2.18.0-r0-2ef7cbfc8826b989f81d95f198feba4d679353abb11b7c381698dd99110813de.nix;
+        revNum = 0;
+        sha256 = "2ef7cbfc8826b989f81d95f198feba4d679353abb11b7c381698dd99110813de";
+      };
+      default = "r0";
+    };
+  };
   "2.2.0" = {
     sha256 = "ece526282364a5a0cb5510e8399a3205f898e2583a1392d6b9779f2369a0978e";
     revisions = {

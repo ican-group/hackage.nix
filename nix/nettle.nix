@@ -160,4 +160,15 @@
       default = "r0";
     };
   };
+  "0.4.3" = {
+    sha256 = "3a420f73ad5f8b3d7ec23165e169471e2b50559cfe3670bc90d1dbf16d233812";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/nettle-0.4.3-r0-56a4f1d2673fd9246244474a940c162486cbaf2064630d95beb1112e5785a503.nix;
+        revNum = 0;
+        sha256 = "56a4f1d2673fd9246244474a940c162486cbaf2064630d95beb1112e5785a503";
+      };
+      default = "r0";
+    };
+  };
 }

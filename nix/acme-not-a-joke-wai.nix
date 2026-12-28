@@ -20,4 +20,31 @@
       default = "r2";
     };
   };
+  "0.1.0.1" = {
+    sha256 = "d55a3615cb50a5c81eb0e70c6cdc29a73163aeb77e0f92dadf155d0015871cac";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/acme-not-a-joke-wai-0.1.0.1-r0-d3579e915ac20426883b8e2866bdfa3a55b3b3910507d511769597a32f58e6f1.nix;
+        revNum = 0;
+        sha256 = "d3579e915ac20426883b8e2866bdfa3a55b3b3910507d511769597a32f58e6f1";
+      };
+      r1 = {
+        nix = import ../hackage/acme-not-a-joke-wai-0.1.0.1-r1-de9700fb26167a0366c1dc5615fb0563c9ff461396c3b4f416d5466c7e357c3c.nix;
+        revNum = 1;
+        sha256 = "de9700fb26167a0366c1dc5615fb0563c9ff461396c3b4f416d5466c7e357c3c";
+      };
+      default = "r1";
+    };
+  };
+  "0.1.0.2" = {
+    sha256 = "bc083a668e7938d2b8eb0814d41d4a0a1e935f2d144a0c3414f8510e89ad9d09";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/acme-not-a-joke-wai-0.1.0.2-r0-dacacee583c088b5b3ecd5283e945792d3d18c25581506d2e678761355905637.nix;
+        revNum = 0;
+        sha256 = "dacacee583c088b5b3ecd5283e945792d3d18c25581506d2e678761355905637";
+      };
+      default = "r0";
+    };
+  };
 }

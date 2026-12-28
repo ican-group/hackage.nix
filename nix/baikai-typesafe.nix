@@ -32,4 +32,15 @@
       default = "r0";
     };
   };
+  "0.1.0.3" = {
+    sha256 = "3a79431a886d0bebf16c428ae79fcaee3f4bde3fbae950e4ff3fa33d6a96660e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/baikai-typesafe-0.1.0.3-r0-eda082e3805544dcecafc7bce3a2cef0c7b4aea7affe962fec1881c74d016974.nix;
+        revNum = 0;
+        sha256 = "eda082e3805544dcecafc7bce3a2cef0c7b4aea7affe962fec1881c74d016974";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.1.0.2" = {
+    sha256 = "f1141a5a7d300d0731e8cf0d37af1969c955b9341834f48ec2dc9f8d0cb59df6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/baikai-mcp-0.1.0.2-r0-9b803207afe063c2da2c485ad3708e1a2696154aff014647116fd198ec55305d.nix;
+        revNum = 0;
+        sha256 = "9b803207afe063c2da2c485ad3708e1a2696154aff014647116fd198ec55305d";
+      };
+      default = "r0";
+    };
+  };
 }

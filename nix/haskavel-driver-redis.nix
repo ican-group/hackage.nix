@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.3.0.2" = {
+    sha256 = "d89b5ef612f08983d463044f7f45853369dbc04fcad5311e14ecf3299d146403";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskavel-driver-redis-0.3.0.2-r0-476bff866e79681c2f44c0f59e1e57263e835ceee30f6e7a00b7e6aa0272df10.nix;
+        revNum = 0;
+        sha256 = "476bff866e79681c2f44c0f59e1e57263e835ceee30f6e7a00b7e6aa0272df10";
+      };
+      default = "r0";
+    };
+  };
 }

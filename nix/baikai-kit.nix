@@ -131,4 +131,15 @@
       default = "r0";
     };
   };
+  "0.5.0.0" = {
+    sha256 = "98aba2e10719ea16afa42518bef587812d417d428d05b9eeffaeb6ce59225b6b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/baikai-kit-0.5.0.0-r0-08b2ec1fa79ec1515eb07cd82b205f86840d7a41329aa08b080afc1f5215d4d1.nix;
+        revNum = 0;
+        sha256 = "08b2ec1fa79ec1515eb07cd82b205f86840d7a41329aa08b080afc1f5215d4d1";
+      };
+      default = "r0";
+    };
+  };
 }

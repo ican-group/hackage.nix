@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.3.0.2" = {
+    sha256 = "6e21c7c770227524385593cdeb3af634d70faec48e91d4cfe2c66b97fa4b7aad";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskavel-inertia-0.3.0.2-r0-43f5b9cf01de9afc9454af734c34dfcbece86e06027bbf8f0eec600be3731173.nix;
+        revNum = 0;
+        sha256 = "43f5b9cf01de9afc9454af734c34dfcbece86e06027bbf8f0eec600be3731173";
+      };
+      default = "r0";
+    };
+  };
 }

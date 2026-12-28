@@ -549,6 +549,17 @@
       default = "r0";
     };
   };
+  "1.16.0.0" = {
+    sha256 = "10f83810534fe5346c0ca58cef144772f204a66bd0999d89c841a6949152f659";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/miso-1.16.0.0-r0-2cfb3bbfe4912c7b34ef4d66a9bfc1d531dcafadec417144b5de44ba15b4bed3.nix;
+        revNum = 0;
+        sha256 = "2cfb3bbfe4912c7b34ef4d66a9bfc1d531dcafadec417144b5de44ba15b4bed3";
+      };
+      default = "r0";
+    };
+  };
   "1.2.0.0" = {
     sha256 = "c224712081c23397499ba351e6ff2a18e9d3631d527c2f066bf8eddc61c9d023";
     revisions = {

@@ -131,4 +131,15 @@
       default = "r0";
     };
   };
+  "0.4.1.3" = {
+    sha256 = "4ea013d4b681b499f53a198a6463bd96d7749ae48dd9a9f14ce2562ff9bf7f6b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/baikai-trace-otel-0.4.1.3-r0-063cf7f4af621ac5d8c81efb5137b9a4075f37285927c458c2ddbb12441df328.nix;
+        revNum = 0;
+        sha256 = "063cf7f4af621ac5d8c81efb5137b9a4075f37285927c458c2ddbb12441df328";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -17,7 +17,12 @@
         revNum = 2;
         sha256 = "e0af570700d9d3cd18518a1f84cb87b420b21b493cbcf14baa03d9c7242e1520";
       };
-      default = "r2";
+      r3 = {
+        nix = import ../hackage/parsable-0.1.0.0-r3-7dc51a77309153e496f9c696e0b164b949cd3bbf3a6b98a65dcd24f64ea828b9.nix;
+        revNum = 3;
+        sha256 = "7dc51a77309153e496f9c696e0b164b949cd3bbf3a6b98a65dcd24f64ea828b9";
+      };
+      default = "r3";
     };
   };
 }

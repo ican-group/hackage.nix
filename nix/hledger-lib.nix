@@ -1582,6 +1582,17 @@
       default = "r1";
     };
   };
+  "1.52.5" = {
+    sha256 = "56aaf7a60a6600dd5f54878dcae90f0cea6c1d067345a7ca6ff6a39f7d4ba97a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-lib-1.52.5-r0-92c426b69ea4e79920ff1b53c14b0187889665c623cfb59abd1445c460408b3f.nix;
+        revNum = 0;
+        sha256 = "92c426b69ea4e79920ff1b53c14b0187889665c623cfb59abd1445c460408b3f";
+      };
+      default = "r0";
+    };
+  };
   "1.9" = {
     sha256 = "017f70d903a048b94304f57458f85f36ced42734cf720000aeb2fb2e7fdba42e";
     revisions = {
@@ -1648,6 +1659,17 @@
         nix = import ../hackage/hledger-lib-2.0.2-r0-0b4eca2430b1daaa0198bd8ba6dc0d237a7b472f69f3e90f2a3aa5001027c28e.nix;
         revNum = 0;
         sha256 = "0b4eca2430b1daaa0198bd8ba6dc0d237a7b472f69f3e90f2a3aa5001027c28e";
+      };
+      default = "r0";
+    };
+  };
+  "2.0.3" = {
+    sha256 = "fe1cd9becff332588db0a278b9d4eafe75b9618549ef59ac6ce40c98722b956a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-lib-2.0.3-r0-694d620388b1cb7366038b2317c66d6f599728d72e4dca1ee071de41731d6314.nix;
+        revNum = 0;
+        sha256 = "694d620388b1cb7366038b2317c66d6f599728d72e4dca1ee071de41731d6314";
       };
       default = "r0";
     };

@@ -1,4 +1,15 @@
 {
+  "10.0.0" = {
+    sha256 = "8af2a23da804867a262279c562cfaa9bcd9cac1330cd082b73b8711fe9caf4e0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/megaparsec-10.0.0-r0-2337f029e8302c7d24bbe337bc45624abf84de5f728dbe47fb58ee0bd51c480d.nix;
+        revNum = 0;
+        sha256 = "2337f029e8302c7d24bbe337bc45624abf84de5f728dbe47fb58ee0bd51c480d";
+      };
+      default = "r0";
+    };
+  };
   "4.0.0" = {
     sha256 = "4e8a0cbd888aac62c25984280075f0b84b7a52f572e80c011f3934c68e339677";
     revisions = {

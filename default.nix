@@ -10168,6 +10168,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "jalaali" = import ./nix/jalaali.nix;
   "jalla" = import ./nix/jalla.nix;
   "jammittools" = import ./nix/jammittools.nix;
+  "janus" = import ./nix/janus.nix;
   "japanese-calendar" = import ./nix/japanese-calendar.nix;
   "japanese-holidays" = import ./nix/japanese-holidays.nix;
   "jarfind" = import ./nix/jarfind.nix;
@@ -11778,6 +11779,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "miso-fluent" = import ./nix/miso-fluent.nix;
   "miso-from-html" = import ./nix/miso-from-html.nix;
   "miso-optics" = import ./nix/miso-optics.nix;
+  "miso-slides" = import ./nix/miso-slides.nix;
   "miss" = import ./nix/miss.nix;
   "miss-porcelain" = import ./nix/miss-porcelain.nix;
   "missing-foreign" = import ./nix/missing-foreign.nix;
@@ -14345,6 +14347,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "pure-sum-aeson" = import ./nix/pure-sum-aeson.nix;
   "pure-zlib" = import ./nix/pure-zlib.nix;
   "pureMD5" = import ./nix/pure_M_D5.nix;
+  "purebred" = import ./nix/purebred.nix;
   "purebred-email" = import ./nix/purebred-email.nix;
   "purekell" = import ./nix/purekell.nix;
   "purenix" = import ./nix/purenix.nix;
@@ -18449,6 +18452,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "uAgda" = import ./nix/u_Agda.nix;
   "ua-parser" = import ./nix/ua-parser.nix;
   "uacpid" = import ./nix/uacpid.nix;
+  "uart" = import ./nix/uart.nix;
   "uber" = import ./nix/uber.nix;
   "uberlast" = import ./nix/uberlast.nix;
   "ucam-webauth" = import ./nix/ucam-webauth.nix;

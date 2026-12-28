@@ -175,4 +175,15 @@
       default = "r0";
     };
   };
+  "0.8.0.0" = {
+    sha256 = "761fbda0cec665547dad595d6a907f9f8fb7558875764d26b21d17f3430f6f97";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/baikai-openai-0.8.0.0-r0-155e153d1b72fa508771b0f700f553cd8fbdc874e54b0ccdef23411e5a4a803c.nix;
+        revNum = 0;
+        sha256 = "155e153d1b72fa508771b0f700f553cd8fbdc874e54b0ccdef23411e5a4a803c";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -164,4 +164,15 @@
       default = "r0";
     };
   };
+  "0.23.0" = {
+    sha256 = "69bff12a0aac8372f01bcb5ca349eae80a5b4f4d67b9516f31d8f03288ad98eb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/libasterix-0.23.0-r0-f9e84303d31e062cf8115b22c088da8308cb92af7bfcf6a7002da7ed6ee37c80.nix;
+        revNum = 0;
+        sha256 = "f9e84303d31e062cf8115b22c088da8308cb92af7bfcf6a7002da7ed6ee37c80";
+      };
+      default = "r0";
+    };
+  };
 }

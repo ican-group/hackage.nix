@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.3.0.2" = {
+    sha256 = "14aae23bec28461066d7661e3186722006cae6c009602715eb89f74f55177710";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskavel-contract-0.3.0.2-r0-97e8f78fac2448a615ebf30a058029b96ebd0d73da731358c735cd9f6ac59252.nix;
+        revNum = 0;
+        sha256 = "97e8f78fac2448a615ebf30a058029b96ebd0d73da731358c735cd9f6ac59252";
+      };
+      default = "r0";
+    };
+  };
 }

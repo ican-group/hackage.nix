@@ -1933,6 +1933,22 @@
       default = "r0";
     };
   };
+  "1.10.4" = {
+    sha256 = "08dfe4510fff75d8a32fc942aa64fd56da65ce04ab32a8d7509c2ef08e2fc954";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tidal-1.10.4-r0-f9ec1b283b05337eac9a41cc04dc9771270fdc91683acce796b8197338c75c9b.nix;
+        revNum = 0;
+        sha256 = "f9ec1b283b05337eac9a41cc04dc9771270fdc91683acce796b8197338c75c9b";
+      };
+      r1 = {
+        nix = import ../hackage/tidal-1.10.4-r1-e3b99503b6acb7cb103996516473b185382df1ddd900ce2d7f1321c4522c3a13.nix;
+        revNum = 1;
+        sha256 = "e3b99503b6acb7cb103996516473b185382df1ddd900ce2d7f1321c4522c3a13";
+      };
+      default = "r1";
+    };
+  };
   "1.2.0" = {
     sha256 = "51ecd2d7a441b34ccac972c537c679eceb5934670e4abc6f96a2878ac687b794";
     revisions = {

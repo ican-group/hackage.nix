@@ -32,6 +32,17 @@
       default = "r0";
     };
   };
+  "1.10.4" = {
+    sha256 = "bb2b8a7736c68f25b52f61618ac2b73cb0f68d7f792d394778330a0bdb28f6fa";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tidal-core-1.10.4-r0-542a6f227d40f570862c4e3b3e9215085a4268372effb6febdbbce17620aafc9.nix;
+        revNum = 0;
+        sha256 = "542a6f227d40f570862c4e3b3e9215085a4268372effb6febdbbce17620aafc9";
+      };
+      default = "r0";
+    };
+  };
   "1.9.6" = {
     sha256 = "71bcdfbdf6100aa41e526b539e24a14f4432643fd42d4e390ba6efcc8a4bde52";
     revisions = {

@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.3.0.2" = {
+    sha256 = "c1e9424e394aaafd68305fcf6d172787061ae12b54924584548af23a0f423bdb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskavel-core-0.3.0.2-r0-194e1afabf3ff758cecb6209657f799820b18abdfd66788db743cf581c2a3336.nix;
+        revNum = 0;
+        sha256 = "194e1afabf3ff758cecb6209657f799820b18abdfd66788db743cf581c2a3336";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -243,4 +243,15 @@
       default = "r1";
     };
   };
+  "0.9.0.0" = {
+    sha256 = "5e49d92d59edac9b88381b0136e3aceaba134a03e063debe6bbbc631e68b6aa7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/reflex-dom-core-0.9.0.0-r0-5f27353bfa7f8c5aca9255d03ba9d575f9dc41563b8042b4e0be24fc9939bef2.nix;
+        revNum = 0;
+        sha256 = "5f27353bfa7f8c5aca9255d03ba9d575f9dc41563b8042b4e0be24fc9939bef2";
+      };
+      default = "r0";
+    };
+  };
 }

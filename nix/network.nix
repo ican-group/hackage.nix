@@ -1503,4 +1503,26 @@
       default = "r0";
     };
   };
+  "4.0.1.0" = {
+    sha256 = "ac91c54fc6010b3106e8912ba7c01883353652aa3f88a78fcadc3bce0c0736bc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/network-4.0.1.0-r0-05a5e9d5c460fc5117d2b8dcab7b564aba49527e84d9ea4a01bbb062edea3800.nix;
+        revNum = 0;
+        sha256 = "05a5e9d5c460fc5117d2b8dcab7b564aba49527e84d9ea4a01bbb062edea3800";
+      };
+      default = "r0";
+    };
+  };
+  "4.0.2.0" = {
+    sha256 = "7231ccdb504aad14e111355e2bb56e73735615026f05e6ead868d34adc71d191";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/network-4.0.2.0-r0-2367dbd549c7bb9ab6730137af07fd94b23eb832c5eaedba56028a9b3087a3ed.nix;
+        revNum = 0;
+        sha256 = "2367dbd549c7bb9ab6730137af07fd94b23eb832c5eaedba56028a9b3087a3ed";
+      };
+      default = "r0";
+    };
+  };
 }
