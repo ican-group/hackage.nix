@@ -230,4 +230,15 @@
       default = "r0";
     };
   };
+  "0.5.6.0" = {
+    sha256 = "37a6aa367f4ba7838212393afd7d9fcefc354a7635aec8c56411431718632a34";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/scripths-0.5.6.0-r0-c97c4b3ea9847ee604bfc406b90879f8ab46cc67514127d15d95840c86097b56.nix;
+        revNum = 0;
+        sha256 = "c97c4b3ea9847ee604bfc406b90879f8ab46cc67514127d15d95840c86097b56";
+      };
+      default = "r0";
+    };
+  };
 }

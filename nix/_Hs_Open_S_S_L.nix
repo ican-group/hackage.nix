@@ -986,7 +986,12 @@
         revNum = 0;
         sha256 = "d04d57342c8af431f9b53d74448428d71818b3ea564af2e871a28dfb31a0d88d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/HsOpenSSL-0.11.7.11-r1-036bd7f5bef7f3f80155fde8d6e89831998e307197c5b209e701e24a0ae74865.nix;
+        revNum = 1;
+        sha256 = "036bd7f5bef7f3f80155fde8d6e89831998e307197c5b209e701e24a0ae74865";
+      };
+      default = "r1";
     };
   };
   "0.11.7.2" = {

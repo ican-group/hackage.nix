@@ -80,7 +80,12 @@
         revNum = 6;
         sha256 = "7f39384e9c436d262996f7aad9d150bdeea69138a8ca1216dceed5af6f120e9a";
       };
-      default = "r6";
+      r7 = {
+        nix = import ../hackage/conferer-aeson-1.1.0.2-r7-6893d708d67517c2b7d965f659e58c6a4540598606ab3a39a8ad82e61bb721c7.nix;
+        revNum = 7;
+        sha256 = "6893d708d67517c2b7d965f659e58c6a4540598606ab3a39a8ad82e61bb721c7";
+      };
+      default = "r7";
     };
   };
 }

@@ -142,4 +142,15 @@
       default = "r0";
     };
   };
+  "0.1.5.0" = {
+    sha256 = "cd774c589825eef201328ee06be62c85ca2f0c08816c545a0df6d6c4b66b0f10";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/shikumi-cache-postgres-0.1.5.0-r0-6a4a0a0364199db4deffffeeaaa1c444bc4fb57127c8fb5959629adef15c27ea.nix;
+        revNum = 0;
+        sha256 = "6a4a0a0364199db4deffffeeaaa1c444bc4fb57127c8fb5959629adef15c27ea";
+      };
+      default = "r0";
+    };
+  };
 }

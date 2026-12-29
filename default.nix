@@ -1499,6 +1499,8 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "adaptive-cubature" = import ./nix/adaptive-cubature.nix;
   "adaptive-tuple" = import ./nix/adaptive-tuple.nix;
   "adb" = import ./nix/adb.nix;
+  "adbc" = import ./nix/adbc.nix;
+  "adbc-drivers" = import ./nix/adbc-drivers.nix;
   "adblock2privoxy" = import ./nix/adblock2privoxy.nix;
   "add-dependent-file" = import ./nix/add-dependent-file.nix;
   "addLicenseInfo" = import ./nix/add_License_Info.nix;
@@ -1694,6 +1696,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "ally-invest" = import ./nix/ally-invest.nix;
   "almost-fix" = import ./nix/almost-fix.nix;
   "alms" = import ./nix/alms.nix;
+  "alpaca-market-data-api" = import ./nix/alpaca-market-data-api.nix;
+  "alpaca-market-data-client" = import ./nix/alpaca-market-data-client.nix;
+  "alpaca-market-data-demo" = import ./nix/alpaca-market-data-demo.nix;
   "alpaca-netcode" = import ./nix/alpaca-netcode.nix;
   "alpha" = import ./nix/alpha.nix;
   "alphachar" = import ./nix/alphachar.nix;
@@ -4359,6 +4364,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "coroutine-iteratee" = import ./nix/coroutine-iteratee.nix;
   "coroutine-object" = import ./nix/coroutine-object.nix;
   "coscad" = import ./nix/coscad.nix;
+  "cose" = import ./nix/cose.nix;
   "cost-per-decade" = import ./nix/cost-per-decade.nix;
   "cot" = import ./nix/cot.nix;
   "couch-hs" = import ./nix/couch-hs.nix;
@@ -4829,6 +4835,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "dataframe-parquet-th" = import ./nix/dataframe-parquet-th.nix;
   "dataframe-parsing" = import ./nix/dataframe-parsing.nix;
   "dataframe-persistent" = import ./nix/dataframe-persistent.nix;
+  "dataframe-sql" = import ./nix/dataframe-sql.nix;
   "dataframe-th" = import ./nix/dataframe-th.nix;
   "dataframe-viz" = import ./nix/dataframe-viz.nix;
   "datalog" = import ./nix/datalog.nix;
@@ -7891,6 +7898,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "handsy" = import ./nix/handsy.nix;
   "handwriting" = import ./nix/handwriting.nix;
   "hangman" = import ./nix/hangman.nix;
+  "hanmoto-api" = import ./nix/hanmoto-api.nix;
+  "hanmoto-client" = import ./nix/hanmoto-client.nix;
+  "hanmoto-core" = import ./nix/hanmoto-core.nix;
   "hannahci" = import ./nix/hannahci.nix;
   "hans" = import ./nix/hans.nix;
   "hans-pcap" = import ./nix/hans-pcap.nix;

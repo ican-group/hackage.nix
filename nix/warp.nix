@@ -4040,6 +4040,17 @@
       default = "r0";
     };
   };
+  "3.4.23" = {
+    sha256 = "8bfc09a19fe2d8db1f99f0ae24ccf8a4f30d2fb5a849100de7b43cd8c88ca124";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/warp-3.4.23-r0-cd9d2c3adae6a57a72ef95b8af3cd120b9604b230a470e7bbd20cabcfe95c100.nix;
+        revNum = 0;
+        sha256 = "cd9d2c3adae6a57a72ef95b8af3cd120b9604b230a470e7bbd20cabcfe95c100";
+      };
+      default = "r0";
+    };
+  };
   "3.4.3" = {
     sha256 = "0631b003b96873c8cc3fc1b3d346d24ae491dcf561640347cbd21385ea1acfbc";
     revisions = {
@@ -4124,6 +4135,17 @@
         nix = import ../hackage/warp-3.5.0-r0-7aaf461d1179342f3523261408511dc236510f29473352191bd3c38bf1bd1094.nix;
         revNum = 0;
         sha256 = "7aaf461d1179342f3523261408511dc236510f29473352191bd3c38bf1bd1094";
+      };
+      default = "r0";
+    };
+  };
+  "3.5.1" = {
+    sha256 = "4a6926f68eee31d0ec7d2a3edd4ea00b74d0a9a896265596323730cd9d0c2d2f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/warp-3.5.1-r0-adcae64444f480f134e09f46e99bab30b2c3323081ab46b66ff15d96910bcb22.nix;
+        revNum = 0;
+        sha256 = "adcae64444f480f134e09f46e99bab30b2c3323081ab46b66ff15d96910bcb22";
       };
       default = "r0";
     };

@@ -86,4 +86,15 @@
       default = "r1";
     };
   };
+  "1.3.0.0" = {
+    sha256 = "15985d19cb23c88cc96b2e1545a30137e5f1ace4f86b1459491b0e4e37e31522";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-arrow-bridge-1.3.0.0-r0-56be0383df2a3fcdf4a43904a05a56a67930ab098a442a823be8d8a3b9165900.nix;
+        revNum = 0;
+        sha256 = "56be0383df2a3fcdf4a43904a05a56a67930ab098a442a823be8d8a3b9165900";
+      };
+      default = "r0";
+    };
+  };
 }

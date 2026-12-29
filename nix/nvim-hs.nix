@@ -422,7 +422,12 @@
         revNum = 0;
         sha256 = "58c0dfe40f842d90bc86fff6f7fc9f046766201c6537ffbf91420a6cfe0fc4ff";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/nvim-hs-2.3.2.6-r1-486d21245eb8c1c4a241118abf70103ffe4075511372ffa035be6586fb223afb.nix;
+        revNum = 1;
+        sha256 = "486d21245eb8c1c4a241118abf70103ffe4075511372ffa035be6586fb223afb";
+      };
+      default = "r1";
     };
   };
 }

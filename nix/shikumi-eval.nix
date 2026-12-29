@@ -131,4 +131,15 @@
       default = "r0";
     };
   };
+  "0.3.2.0" = {
+    sha256 = "59ee14176f7cd7e26c238d6ca2e74839781d5a73661087f4b481494a957909b4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/shikumi-eval-0.3.2.0-r0-9393a721600a73414ace6cc5b245d882e5024305662b33f72e58ceedd6bb4fe0.nix;
+        revNum = 0;
+        sha256 = "9393a721600a73414ace6cc5b245d882e5024305662b33f72e58ceedd6bb4fe0";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -483,4 +483,15 @@
       default = "r0";
     };
   };
+  "8.0.3" = {
+    sha256 = "2f1a0dee1fd4d3a709759ce496708a290bcdf8e4a885022517535cd3cd5a6406";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/grid-8.0.3-r0-8766057d607013b2f9e53e0149cf89722dd8333bed2e7bed1ccf31209bc6b91b.nix;
+        revNum = 0;
+        sha256 = "8766057d607013b2f9e53e0149cf89722dd8333bed2e7bed1ccf31209bc6b91b";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -87,4 +87,15 @@
       default = "r0";
     };
   };
+  "0.1.4.0" = {
+    sha256 = "e3e5a1f3f63890a1af25c8ac1b83f6bb49646aa43b364b53f5a85a13907f018c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/shikumi-trace-otel-0.1.4.0-r0-27ada08145ba6d12cd7156b16d08d084c18c30e4333cb7968ed1dd27e4644721.nix;
+        revNum = 0;
+        sha256 = "27ada08145ba6d12cd7156b16d08d084c18c30e4333cb7968ed1dd27e4644721";
+      };
+      default = "r0";
+    };
+  };
 }

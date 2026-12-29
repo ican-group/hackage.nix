@@ -109,6 +109,17 @@
       default = "r0";
     };
   };
+  "0.14.2.0" = {
+    sha256 = "5653d91a71d0d69b911edf931ec28802efad9e30c998dc197538a4850487e2de";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/unicode-tricks-0.14.2.0-r0-9f192bff4d33085bf80d34b5dc86d07d712dee9de6f83067fe128e34a8d1c9c4.nix;
+        revNum = 0;
+        sha256 = "9f192bff4d33085bf80d34b5dc86d07d712dee9de6f83067fe128e34a8d1c9c4";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "c3ca529753b1dd840d505cd7d387c27466eac691564bbe41bf70b1ba77db5665";
     revisions = {

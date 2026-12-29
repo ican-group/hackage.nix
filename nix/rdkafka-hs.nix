@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "1.2.0.0" = {
+    sha256 = "17247ae6f5dd6e2bea04a4c1a676a35c7f488da1324514a3b1025519c827bbb3";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/rdkafka-hs-1.2.0.0-r0-0bb52c127eb4b1c59b7d2a71dedae929b4e8ca1c6ba95d40fe7d72e7464cb930.nix;
+        revNum = 0;
+        sha256 = "0bb52c127eb4b1c59b7d2a71dedae929b4e8ca1c6ba95d40fe7d72e7464cb930";
+      };
+      default = "r0";
+    };
+  };
 }

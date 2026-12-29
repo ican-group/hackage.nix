@@ -240,7 +240,12 @@
         revNum = 0;
         sha256 = "445cec7c951156775c29ad9967657cf068841aaf0fd98e11d72ce973ed40f0d4";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/mmark-ext-0.3.0.1-r1-d8402888fa1d169d6278dfc09660581840faf50fb08c177a53b40dfcc266f8db.nix;
+        revNum = 1;
+        sha256 = "d8402888fa1d169d6278dfc09660581840faf50fb08c177a53b40dfcc266f8db";
+      };
+      default = "r1";
     };
   };
 }

@@ -454,4 +454,15 @@
       default = "r0";
     };
   };
+  "1.0.0.1" = {
+    sha256 = "30483a86390bad91573f897da0eca7b3c257a31dea7a09ff68d523dc2122ee3b";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/modern-uri-1.0.0.1-r0-c8ac8d39040f5cceb2ba31a1bf6bb0cdeae61ee0641fae279428f8cb59513307.nix;
+        revNum = 0;
+        sha256 = "c8ac8d39040f5cceb2ba31a1bf6bb0cdeae61ee0641fae279428f8cb59513307";
+      };
+      default = "r0";
+    };
+  };
 }

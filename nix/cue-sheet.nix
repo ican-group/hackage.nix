@@ -166,4 +166,15 @@
       default = "r5";
     };
   };
+  "2.1.0" = {
+    sha256 = "66c9ca9f9e0d58a5b6c2593829e2fbcd75b1c620c20932ae65b3da4cc3dedc38";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/cue-sheet-2.1.0-r0-b1235635f4f188a20e52936086756b5bb71719d81b7da55b407427b0b73a48cd.nix;
+        revNum = 0;
+        sha256 = "b1235635f4f188a20e52936086756b5bb71719d81b7da55b407427b0b73a48cd";
+      };
+      default = "r0";
+    };
+  };
 }

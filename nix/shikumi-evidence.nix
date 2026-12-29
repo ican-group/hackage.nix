@@ -10,4 +10,15 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "7ba341dc3d96875cbb2628f9f03ab4311b0fdfe24d26d1554d0e7c9daf91128f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/shikumi-evidence-0.1.1.0-r0-b7f561f2cb0ca3a244634d2c9cbe7edb172d3bbc8f16f8bdbf31cad8ad5f365b.nix;
+        revNum = 0;
+        sha256 = "b7f561f2cb0ca3a244634d2c9cbe7edb172d3bbc8f16f8bdbf31cad8ad5f365b";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -152,7 +152,12 @@
         revNum = 3;
         sha256 = "8fb721151e7f2f382de6dbecb59519d2c183794763399b732a6d4da97ca23fee";
       };
-      default = "r3";
+      r4 = {
+        nix = import ../hackage/openssl-streams-1.2.3.0-r4-e26d0191951100cb2880dbd2289d1eee33c40cb325846b2e34d1eb798dd67b90.nix;
+        revNum = 4;
+        sha256 = "e26d0191951100cb2880dbd2289d1eee33c40cb325846b2e34d1eb798dd67b90";
+      };
+      default = "r4";
     };
   };
 }

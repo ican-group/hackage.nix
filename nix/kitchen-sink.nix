@@ -53,4 +53,15 @@
       default = "r0";
     };
   };
+  "0.5.0.0" = {
+    sha256 = "3551bf29bc5267000a4ad1a0ddd575109fa5872107d3071edf49ff3bae1bf373";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/kitchen-sink-0.5.0.0-r0-724a7d4dfe263e89ede01f379721ba3db41e12f4121b49f06978e0e07be11d9a.nix;
+        revNum = 0;
+        sha256 = "724a7d4dfe263e89ede01f379721ba3db41e12f4121b49f06978e0e07be11d9a";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -92,4 +92,15 @@
       default = "r0";
     };
   };
+  "1.5.0.0" = {
+    sha256 = "84fb002d321fdc488f041f65f10c445becc2f2c4bc397e8232efcd709fad54e7";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-csv-th-1.5.0.0-r0-26aa7f9aba691b69bb40d8a768acc5e3e3955d950d32be075eecf2bf5ea0f348.nix;
+        revNum = 0;
+        sha256 = "26aa7f9aba691b69bb40d8a768acc5e3e3955d950d32be075eecf2bf5ea0f348";
+      };
+      default = "r0";
+    };
+  };
 }

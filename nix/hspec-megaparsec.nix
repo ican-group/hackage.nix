@@ -182,4 +182,15 @@
       default = "r0";
     };
   };
+  "2.3.0" = {
+    sha256 = "89a69bb51a1bf2d9f311ef1753b0e64c368c9c6c773b0fa59eec941bca873cd0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hspec-megaparsec-2.3.0-r0-c23e18318e7d77f9de3a789443f339ceb7566acd7a9deedbf2bb5ab226259d23.nix;
+        revNum = 0;
+        sha256 = "c23e18318e7d77f9de3a789443f339ceb7566acd7a9deedbf2bb5ab226259d23";
+      };
+      default = "r0";
+    };
+  };
 }

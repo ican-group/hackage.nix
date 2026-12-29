@@ -1260,6 +1260,17 @@
       default = "r0";
     };
   };
+  "3.4.21" = {
+    sha256 = "e238da5fc47b97cb3f37c105604571ab8429e44a1b5c71d5d678daba175258f2";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/warp-tls-3.4.21-r0-13117b2ef11043a06d00aa9e763e0016a43b5f0edc32efe6579bf2b2a50b9205.nix;
+        revNum = 0;
+        sha256 = "13117b2ef11043a06d00aa9e763e0016a43b5f0edc32efe6579bf2b2a50b9205";
+      };
+      default = "r0";
+    };
+  };
   "3.4.3" = {
     sha256 = "4d82c2f8b63428d7dca252d912ae42e58330b9a39979890fdd218b7e5a638dba";
     revisions = {

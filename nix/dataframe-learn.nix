@@ -228,4 +228,15 @@
       default = "r0";
     };
   };
+  "2.8.0.0" = {
+    sha256 = "7a2323e8417d2ecbe68eedb22ee2e2deba221a11ef47c8c94fb39b3dc108cba9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/dataframe-learn-2.8.0.0-r0-1e0fa7e48b699d4ddfc0df6828dd1f833f05464733cbb82503783edbd0d777a7.nix;
+        revNum = 0;
+        sha256 = "1e0fa7e48b699d4ddfc0df6828dd1f833f05464733cbb82503783edbd0d777a7";
+      };
+      default = "r0";
+    };
+  };
 }

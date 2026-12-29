@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.2.3.0" = {
+    sha256 = "7bfe40e595161168e2ac519cb8b1b34355350ed326c58309422ceeb10d47f31c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/shikumi-okf-0.2.3.0-r0-a9a7839fd9c441bb82d48db3fdbe130f571787d2b6bc519527f699c713648f4f.nix;
+        revNum = 0;
+        sha256 = "a9a7839fd9c441bb82d48db3fdbe130f571787d2b6bc519527f699c713648f4f";
+      };
+      default = "r0";
+    };
+  };
 }

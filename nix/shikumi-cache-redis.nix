@@ -131,4 +131,15 @@
       default = "r0";
     };
   };
+  "0.1.5.0" = {
+    sha256 = "895cc28d88c0c14aa90bcc6c1824f161f5aefee61e858a2576c8fce8be18c418";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/shikumi-cache-redis-0.1.5.0-r0-bc1e319ecab7d3a922f413a03db49a795ad710eed786f7a0f35c1a4826dc248c.nix;
+        revNum = 0;
+        sha256 = "bc1e319ecab7d3a922f413a03db49a795ad710eed786f7a0f35c1a4826dc248c";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -615,7 +615,12 @@
         revNum = 7;
         sha256 = "195b368dddc1fcc5dc4cc642f476cfd32625b7009bc8bb15256276f83a92a84a";
       };
-      default = "r7";
+      r8 = {
+        nix = import ../hackage/io-streams-1.5.2.2-r8-7ae75887667d535bf93acee716c345256919ee21f0bab8505d2106a388d2ceea.nix;
+        revNum = 8;
+        sha256 = "7ae75887667d535bf93acee716c345256919ee21f0bab8505d2106a388d2ceea";
+      };
+      default = "r8";
     };
   };
 }
