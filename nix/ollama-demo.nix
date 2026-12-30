@@ -10,4 +10,26 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "95f7ed5d3f133ecf95f36db6f0550aae8789956ce254bf3dcaf3f28925545b03";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ollama-demo-0.1.1.0-r0-21dddfcebed4101d34feb490de7e9dceccb09908fcd18800a9a424b2fbad71a1.nix;
+        revNum = 0;
+        sha256 = "21dddfcebed4101d34feb490de7e9dceccb09908fcd18800a9a424b2fbad71a1";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.1.1" = {
+    sha256 = "89287b7f3e6af76106584b055a47313f3cdae80373f9402ee80b08b2d8d5d5a6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ollama-demo-0.1.1.1-r0-b9d63add2d4351d56a67873752770157b747a6ff471bf64bc8ce0ac94fe1a86e.nix;
+        revNum = 0;
+        sha256 = "b9d63add2d4351d56a67873752770157b747a6ff471bf64bc8ce0ac94fe1a86e";
+      };
+      default = "r0";
+    };
+  };
 }

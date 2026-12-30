@@ -1255,7 +1255,12 @@
         revNum = 6;
         sha256 = "ef0fa6639a972869445fb2c92dafa09bca5628b8ba03d52f17673745e73261c0";
       };
-      default = "r6";
+      r7 = {
+        nix = import ../hackage/snap-server-1.1.2.1-r7-4747f44073ec7ea33b700297abbfb1b72f17f6c93975fd8022b042b40f4e7d6f.nix;
+        revNum = 7;
+        sha256 = "4747f44073ec7ea33b700297abbfb1b72f17f6c93975fd8022b042b40f4e7d6f";
+      };
+      default = "r7";
     };
   };
 }

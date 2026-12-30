@@ -200,7 +200,12 @@
         revNum = 0;
         sha256 = "9f9a796feb6f58224ac22dbe1f4ce706c8738e59f72c17dac2b81ea6de374b01";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/http-io-streams-0.1.7.2-r1-076f4a55cfec7c20743a50604d43a607a14f2eab311e55d62b698fa42beed319.nix;
+        revNum = 1;
+        sha256 = "076f4a55cfec7c20743a50604d43a607a14f2eab311e55d62b698fa42beed319";
+      };
+      default = "r1";
     };
   };
 }

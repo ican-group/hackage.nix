@@ -1525,4 +1525,15 @@
       default = "r0";
     };
   };
+  "4.0.3.0" = {
+    sha256 = "1526e54be34adf944f9cfa0c12a6a98701ca50b003b20def85b619dbff0751a6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/network-4.0.3.0-r0-1cb8730edd01018a175d6a59c18d35a01b9d1f4166cdeca451b67fed4acdc78d.nix;
+        revNum = 0;
+        sha256 = "1cb8730edd01018a175d6a59c18d35a01b9d1f4166cdeca451b67fed4acdc78d";
+      };
+      default = "r0";
+    };
+  };
 }

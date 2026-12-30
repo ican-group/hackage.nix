@@ -147,4 +147,15 @@
       default = "r0";
     };
   };
+  "0.4.1.0" = {
+    sha256 = "d59d355ae32ca0726a953c446e2270c071288bc0ed3de8b17ba904fe5c2fa14f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/pandoc-stylefrommeta-0.4.1.0-r0-f99bd812332d2a623f3f30868ed49a8cae2ac7e40d1d8f8e8534bc361d20adfa.nix;
+        revNum = 0;
+        sha256 = "f99bd812332d2a623f3f30868ed49a8cae2ac7e40d1d8f8e8534bc361d20adfa";
+      };
+      default = "r0";
+    };
+  };
 }

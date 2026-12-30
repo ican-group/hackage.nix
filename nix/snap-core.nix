@@ -1079,7 +1079,12 @@
         revNum = 7;
         sha256 = "d587753a34518a6a932e7d473503661e8d96a22681dad98d8f5865229b1e5c9e";
       };
-      default = "r7";
+      r8 = {
+        nix = import ../hackage/snap-core-1.0.5.1-r8-fc4d9f487d74faf6430c1c5ecc57ab89d3710ca70529c48a4102a10b75120146.nix;
+        revNum = 8;
+        sha256 = "fc4d9f487d74faf6430c1c5ecc57ab89d3710ca70529c48a4102a10b75120146";
+      };
+      default = "r8";
     };
   };
 }

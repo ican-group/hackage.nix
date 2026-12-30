@@ -59,7 +59,12 @@
         revNum = 6;
         sha256 = "cc7867f81c6eb3f1924bbb1029757af6e3b67a3c224c1faa329be3ea70ad729c";
       };
-      default = "r6";
+      r7 = {
+        nix = import ../hackage/network-bsd-2.8.1.0-r7-2e7e829f13473b1e0e8dd80843f1588e3561d1a24e1792d984af7d4bce08ace7.nix;
+        revNum = 7;
+        sha256 = "2e7e829f13473b1e0e8dd80843f1588e3561d1a24e1792d984af7d4bce08ace7";
+      };
+      default = "r7";
     };
   };
 }

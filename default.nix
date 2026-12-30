@@ -1700,6 +1700,9 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "alpaca-market-data-client" = import ./nix/alpaca-market-data-client.nix;
   "alpaca-market-data-demo" = import ./nix/alpaca-market-data-demo.nix;
   "alpaca-netcode" = import ./nix/alpaca-netcode.nix;
+  "alpaca-trading-api" = import ./nix/alpaca-trading-api.nix;
+  "alpaca-trading-client" = import ./nix/alpaca-trading-client.nix;
+  "alpaca-trading-demo" = import ./nix/alpaca-trading-demo.nix;
   "alpha" = import ./nix/alpha.nix;
   "alphachar" = import ./nix/alphachar.nix;
   "alpino-tools" = import ./nix/alpino-tools.nix;
@@ -3731,6 +3734,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "cipher-rc5" = import ./nix/cipher-rc5.nix;
   "ciphersaber2" = import ./nix/ciphersaber2.nix;
   "circ" = import ./nix/circ.nix;
+  "circa" = import ./nix/circa.nix;
   "circe" = import ./nix/circe.nix;
   "circle" = import ./nix/circle.nix;
   "circle-packing" = import ./nix/circle-packing.nix;
@@ -4567,6 +4571,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "ctrie" = import ./nix/ctrie.nix;
   "cube" = import ./nix/cube.nix;
   "cube-hs" = import ./nix/cube-hs.nix;
+  "cube-sudoku-benchmark" = import ./nix/cube-sudoku-benchmark.nix;
   "cubical" = import ./nix/cubical.nix;
   "cubicbezier" = import ./nix/cubicbezier.nix;
   "cubicspline" = import ./nix/cubicspline.nix;
@@ -13969,6 +13974,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "postgrest" = import ./nix/postgrest.nix;
   "postgrest-ws" = import ./nix/postgrest-ws.nix;
   "postie" = import ./nix/postie.nix;
+  "postillon" = import ./nix/postillon.nix;
   "postmark" = import ./nix/postmark.nix;
   "postmark-streams" = import ./nix/postmark-streams.nix;
   "postmaster" = import ./nix/postmaster.nix;
@@ -15969,6 +15975,15 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "shivers-cfg" = import ./nix/shivers-cfg.nix;
   "shoap" = import ./nix/shoap.nix;
   "shodan" = import ./nix/shodan.nix;
+  "shoko-cli" = import ./nix/shoko-cli.nix;
+  "shoko-core" = import ./nix/shoko-core.nix;
+  "shoko-email-adapter" = import ./nix/shoko-email-adapter.nix;
+  "shoko-event-store" = import ./nix/shoko-event-store.nix;
+  "shoko-event-store-sql" = import ./nix/shoko-event-store-sql.nix;
+  "shoko-http-adapter" = import ./nix/shoko-http-adapter.nix;
+  "shoko-kafka-adapter" = import ./nix/shoko-kafka-adapter.nix;
+  "shoko-kiroku-adapter" = import ./nix/shoko-kiroku-adapter.nix;
+  "shoko-postgres-adapter" = import ./nix/shoko-postgres-adapter.nix;
   "shomei-client" = import ./nix/shomei-client.nix;
   "shomei-core" = import ./nix/shomei-core.nix;
   "shomei-jwt" = import ./nix/shomei-jwt.nix;
@@ -16682,6 +16697,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "steambrowser" = import ./nix/steambrowser.nix;
   "steeloverseer" = import ./nix/steeloverseer.nix;
   "stego-uuid" = import ./nix/stego-uuid.nix;
+  "stella" = import ./nix/stella.nix;
   "stemmer" = import ./nix/stemmer.nix;
   "stemmer-german" = import ./nix/stemmer-german.nix;
   "step-function" = import ./nix/step-function.nix;

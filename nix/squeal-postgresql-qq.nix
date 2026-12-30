@@ -109,4 +109,15 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "46ee7b264f8af0cdd02ff3c3f39e46e68b12a004c7c2ab0417308944d6eda1eb";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/squeal-postgresql-qq-0.2.0.0-r0-aa93da4c16183e4b8f1b867ab96d0ee3d446030b7ca96edeafe10ef0b26d4ee4.nix;
+        revNum = 0;
+        sha256 = "aa93da4c16183e4b8f1b867ab96d0ee3d446030b7ca96edeafe10ef0b26d4ee4";
+      };
+      default = "r0";
+    };
+  };
 }

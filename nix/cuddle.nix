@@ -18,7 +18,12 @@
         revNum = 0;
         sha256 = "1cda2c2cbf18cc08cb041bbcd7aea6c9daa39bc8ddd1c63bf7d5a0a3fd84deb7";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.0.0.0-r1-0295edf7f9ac46d08c6c166eaa69084d4be599a4fda330f23bf5ba23847920d9.nix;
+        revNum = 1;
+        sha256 = "0295edf7f9ac46d08c6c166eaa69084d4be599a4fda330f23bf5ba23847920d9";
+      };
+      default = "r1";
     };
   };
   "1.1.0.0" = {
@@ -29,7 +34,12 @@
         revNum = 0;
         sha256 = "ceb3c460e64fb873fe5da00f2ff9bcf287894c9f1d473f66dd79ff7c26b28707";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.1.0.0-r1-a99edffca1e244605a3a81b0242155269e49b3f33f1757387e4ecaa1cb5cce81.nix;
+        revNum = 1;
+        sha256 = "a99edffca1e244605a3a81b0242155269e49b3f33f1757387e4ecaa1cb5cce81";
+      };
+      default = "r1";
     };
   };
   "1.1.1.0" = {
@@ -40,7 +50,12 @@
         revNum = 0;
         sha256 = "161890cfa18188d90c167ed65b3aaa673b7bbaaae1aee4259d2bcaeb4360c74e";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.1.1.0-r1-6d8605b2ce27aeb010b5b713b27e3d12316c0ac42819b8d3bc8b25c146146ac6.nix;
+        revNum = 1;
+        sha256 = "6d8605b2ce27aeb010b5b713b27e3d12316c0ac42819b8d3bc8b25c146146ac6";
+      };
+      default = "r1";
     };
   };
   "1.1.2.0" = {
@@ -51,7 +66,12 @@
         revNum = 0;
         sha256 = "86df1774e868883aabd1c8f4ad3c2fc7955cc2d2dbbf16e4911c8b03f4565286";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.1.2.0-r1-17657c32c4d94382adb8380d0afd7c50c2ed7819e8523eed438b4b735d94f342.nix;
+        revNum = 1;
+        sha256 = "17657c32c4d94382adb8380d0afd7c50c2ed7819e8523eed438b4b735d94f342";
+      };
+      default = "r1";
     };
   };
   "1.2.0.0" = {
@@ -62,7 +82,12 @@
         revNum = 0;
         sha256 = "9c17b7cce635fdd83f6d904236a0d1292de470ad84d983ecb174445d28ed0a78";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.2.0.0-r1-8d0feb0fb20ca6f51041e532ad0948aa1cf9a52b4df80be304192cfee13a9958.nix;
+        revNum = 1;
+        sha256 = "8d0feb0fb20ca6f51041e532ad0948aa1cf9a52b4df80be304192cfee13a9958";
+      };
+      default = "r1";
     };
   };
   "1.3.0.0" = {
@@ -73,7 +98,12 @@
         revNum = 0;
         sha256 = "e70c5b90fa321cbfbdfaf12e1a710d17b87ba87fd4d26fd831f084f6a2e12f38";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.3.0.0-r1-7c7986c18a9793ae43cf86a012fcea55c8e58b7b71704246ae296b699c335288.nix;
+        revNum = 1;
+        sha256 = "7c7986c18a9793ae43cf86a012fcea55c8e58b7b71704246ae296b699c335288";
+      };
+      default = "r1";
     };
   };
   "1.4.0.0" = {
@@ -84,7 +114,12 @@
         revNum = 0;
         sha256 = "933cdbdebcafcef08324df852ed87518b686df10dc62cb20d5359712a09bc78d";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.4.0.0-r1-1423e9d21e04a9928138f3a1d5cd78c1ac4c9bdb5a58af7f79031b966aa661d5.nix;
+        revNum = 1;
+        sha256 = "1423e9d21e04a9928138f3a1d5cd78c1ac4c9bdb5a58af7f79031b966aa661d5";
+      };
+      default = "r1";
     };
   };
   "1.5.0.0" = {
@@ -100,7 +135,12 @@
         revNum = 1;
         sha256 = "3557a09d4c3f0f9dc68b73d1ff65d2d00a74af9795401f86b1e937cbf5ba9250";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/cuddle-1.5.0.0-r2-ac338011411d38003e7826a52661aba45e9232af2357fba6c59f6ea742e8ed32.nix;
+        revNum = 2;
+        sha256 = "ac338011411d38003e7826a52661aba45e9232af2357fba6c59f6ea742e8ed32";
+      };
+      default = "r2";
     };
   };
   "1.6.0.0" = {
@@ -111,7 +151,12 @@
         revNum = 0;
         sha256 = "38fa079a0f1cbc16f8e82dc1eb62351d9f44abf8284c51b0251f92cf792e8b5e";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.6.0.0-r1-af297b717d03299051ee41a27916444402eb0dfef4767fe3ba3accd665e9bb60.nix;
+        revNum = 1;
+        sha256 = "af297b717d03299051ee41a27916444402eb0dfef4767fe3ba3accd665e9bb60";
+      };
+      default = "r1";
     };
   };
   "1.7.0.0" = {
@@ -122,7 +167,12 @@
         revNum = 0;
         sha256 = "0cb6e29f2aea24b12e0e61983d725ae691874fe5923857242ffa80ae2b085d1f";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.7.0.0-r1-9073dba586628a2c243fe0c63a8aaf41329a15f0d61f60a1a2285e9a16adb118.nix;
+        revNum = 1;
+        sha256 = "9073dba586628a2c243fe0c63a8aaf41329a15f0d61f60a1a2285e9a16adb118";
+      };
+      default = "r1";
     };
   };
   "1.8.0.0" = {
@@ -133,7 +183,12 @@
         revNum = 0;
         sha256 = "1aa4a0dc95aa5c194d869aaa406ba3fd8bd16c6f82acb18fb1c34a3b7964e06a";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.8.0.0-r1-fead1f330f727d6ef4439124a180756c3162e346d02c892c254dd103764906bb.nix;
+        revNum = 1;
+        sha256 = "fead1f330f727d6ef4439124a180756c3162e346d02c892c254dd103764906bb";
+      };
+      default = "r1";
     };
   };
   "1.8.1.0" = {
@@ -144,7 +199,12 @@
         revNum = 0;
         sha256 = "f6e5ccc356ace4688787da54f0e84f7d9458f1da2dc66d65e18abb36238666c2";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/cuddle-1.8.1.0-r1-8da698a5e630daf4f2e59c277abea2e4c665de1d9ef9256283ca63dd0b41c41d.nix;
+        revNum = 1;
+        sha256 = "8da698a5e630daf4f2e59c277abea2e4c665de1d9ef9256283ca63dd0b41c41d";
+      };
+      default = "r1";
     };
   };
 }

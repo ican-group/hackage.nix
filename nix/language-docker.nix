@@ -257,6 +257,28 @@
       default = "r0";
     };
   };
+  "16.1.0" = {
+    sha256 = "32b9ff725cc335dd46794f4fe5095e44ceebce7214fdae35b67099edb6ef70b5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/language-docker-16.1.0-r0-1fb79e15ce9dce40a3f2ad5e13d5aa8bc6c0f95157c3f1676256ddf3ec64ce61.nix;
+        revNum = 0;
+        sha256 = "1fb79e15ce9dce40a3f2ad5e13d5aa8bc6c0f95157c3f1676256ddf3ec64ce61";
+      };
+      default = "r0";
+    };
+  };
+  "16.1.1" = {
+    sha256 = "29e17382187b29d48ab301e30e78c100082c3c3d27b276aa202b00ec3119b5c1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/language-docker-16.1.1-r0-0d73ada7b3400d3b47c4d680f694ce7dc91e06c92e6381fb3e8aa0ee376244f3.nix;
+        revNum = 0;
+        sha256 = "0d73ada7b3400d3b47c4d680f694ce7dc91e06c92e6381fb3e8aa0ee376244f3";
+      };
+      default = "r0";
+    };
+  };
   "2.0.0" = {
     sha256 = "dbf1cc48cc5d9a1243bbfab8b1292aabef87c3f83d1c47795a5ebfa6d304bdae";
     revisions = {

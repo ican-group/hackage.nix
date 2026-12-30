@@ -120,7 +120,12 @@
         revNum = 9;
         sha256 = "0237f69ea11f7f15eaaf5a1cf8a183ab2dfe4357c4bea506ba2a0607b68f5ff1";
       };
-      default = "r9";
+      r10 = {
+        nix = import ../hackage/io-streams-haproxy-1.0.1.0-r10-5fa965906b0d9210bea45b54954510f06016c4d97c4ddc357826fad02593ae6c.nix;
+        revNum = 10;
+        sha256 = "5fa965906b0d9210bea45b54954510f06016c4d97c4ddc357826fad02593ae6c";
+      };
+      default = "r10";
     };
   };
 }

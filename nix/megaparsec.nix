@@ -10,6 +10,17 @@
       default = "r0";
     };
   };
+  "10.0.1" = {
+    sha256 = "3717f91b7915e5fbc71abe2d15ddb7dcd41a313300db72b0bd5c5a718bbc0c4f";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/megaparsec-10.0.1-r0-9d8461b7528e1bfac58ebea4e4bc35e99e00900552d34862f272ce9cd6b0143f.nix;
+        revNum = 0;
+        sha256 = "9d8461b7528e1bfac58ebea4e4bc35e99e00900552d34862f272ce9cd6b0143f";
+      };
+      default = "r0";
+    };
+  };
   "4.0.0" = {
     sha256 = "4e8a0cbd888aac62c25984280075f0b84b7a52f572e80c011f3934c68e339677";
     revisions = {

@@ -581,4 +581,15 @@
       default = "r0";
     };
   };
+  "2.6.0" = {
+    sha256 = "f43a9227b765b0bec475b98d75cafa1fedf420b6ee98319596329ff6c869c3e0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/stache-2.6.0-r0-c249878a4b0a6585a5f9246756bef7270c5f27cfcc3b5d113fbff8e72f53c5db.nix;
+        revNum = 0;
+        sha256 = "c249878a4b0a6585a5f9246756bef7270c5f27cfcc3b5d113fbff8e72f53c5db";
+      };
+      default = "r0";
+    };
+  };
 }
