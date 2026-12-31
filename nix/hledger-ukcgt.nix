@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "0.8.1.1" = {
+    sha256 = "689604a61da3c6eeacf751e8980883ece20510f5c50240ade95139a293d4d893";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-ukcgt-0.8.1.1-r0-4b87b5e0179e59769704723032e86bdb1cae60e34d8fd4ef11df2a7bdb5349d7.nix;
+        revNum = 0;
+        sha256 = "4b87b5e0179e59769704723032e86bdb1cae60e34d8fd4ef11df2a7bdb5349d7";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.4.2" = {
+    sha256 = "bd3460f737ba4f7892585eb65148b2b928f74649c44c10bf90e0d8b2ae35c3e6";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/spirv-reflect-ffi-0.4.2-r0-13e854a869eb339f68bf89b833e64c968a62edb835fcdbc30247af6e33b56870.nix;
+        revNum = 0;
+        sha256 = "13e854a869eb339f68bf89b833e64c968a62edb835fcdbc30247af6e33b56870";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "1.1.1" = {
+    sha256 = "0d064b567252b2178ff9ce1f1d1df08a9c035821e179939004d43931e3a43955";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/miso-fluent-1.1.1-r0-7802b481d642603be89233a824ed1f3c8e3796a4f6f7768882f81cedee92035e.nix;
+        revNum = 0;
+        sha256 = "7802b481d642603be89233a824ed1f3c8e3796a4f6f7768882f81cedee92035e";
+      };
+      default = "r0";
+    };
+  };
 }

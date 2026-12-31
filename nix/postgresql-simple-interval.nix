@@ -120,4 +120,15 @@
       default = "r0";
     };
   };
+  "1.0.1.4" = {
+    sha256 = "00b3990575f885dfb8ed96f8499cb552c12647c5f5cbe87b4b9dc8b602c366a0";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/postgresql-simple-interval-1.0.1.4-r0-25caab5ec7c510d6d6d8c81b339234fdd3c0eb9565b44be71e159501e9c00e4c.nix;
+        revNum = 0;
+        sha256 = "25caab5ec7c510d6d6d8c81b339234fdd3c0eb9565b44be71e159501e9c00e4c";
+      };
+      default = "r0";
+    };
+  };
 }

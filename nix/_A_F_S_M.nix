@@ -87,4 +87,26 @@
       default = "r0";
     };
   };
+  "0.2.0.0" = {
+    sha256 = "e9e608c18d7281acd8c29fcf68c95653fb1bb676835ebbde357dc3d56de3fead";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/AFSM-0.2.0.0-r0-9017f93e3d844680f70a1329bdefc27a3ece15d3976eaf137f426c5ac254a035.nix;
+        revNum = 0;
+        sha256 = "9017f93e3d844680f70a1329bdefc27a3ece15d3976eaf137f426c5ac254a035";
+      };
+      default = "r0";
+    };
+  };
+  "0.5.0.0" = {
+    sha256 = "663a3ba1d1efaabc8720d19541e5c3cf84dc22b99ede593cc8bf72066b45747e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/AFSM-0.5.0.0-r0-4df2ac6d046e8b901226ddb3827db87c511ae0474dd6ab9aba467018f9460dfb.nix;
+        revNum = 0;
+        sha256 = "4df2ac6d046e8b901226ddb3827db87c511ae0474dd6ab9aba467018f9460dfb";
+      };
+      default = "r0";
+    };
+  };
 }

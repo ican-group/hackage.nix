@@ -85,4 +85,15 @@
       default = "r1";
     };
   };
+  "1.1.0.0" = {
+    sha256 = "804602c77ef2266054327500176e13115264465fc6fcb1a48e2895ae109e1113";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/overloaded-records-1.1.0.0-r0-9ee02a3cec81d14ef2959549300688cbb19d295630714ded58535a2aca9484c8.nix;
+        revNum = 0;
+        sha256 = "9ee02a3cec81d14ef2959549300688cbb19d295630714ded58535a2aca9484c8";
+      };
+      default = "r0";
+    };
+  };
 }

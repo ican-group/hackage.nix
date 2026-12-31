@@ -43,4 +43,15 @@
       default = "r0";
     };
   };
+  "0.1.6.0" = {
+    sha256 = "b208d0afdd8eaa1768b43e20ed960bf3f61c26bd1dcffba8afefda47ef2ca538";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/powerdeck-0.1.6.0-r0-f865fa943b61b03982119e9dc793f38224e21cf38f36ccb3e0437232d13dbba6.nix;
+        revNum = 0;
+        sha256 = "f865fa943b61b03982119e9dc793f38224e21cf38f36ccb3e0437232d13dbba6";
+      };
+      default = "r0";
+    };
+  };
 }

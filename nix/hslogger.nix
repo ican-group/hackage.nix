@@ -577,7 +577,12 @@
         revNum = 0;
         sha256 = "a59a0b4fe64e490915da0503a3039d2464f99ee61c25699d9d1310ea2ac92ab2";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/hslogger-1.3.2.0-r1-8ca9ea487c150f9fabc61931004f59ef8ae6563993059c31ec9c8b91d701853d.nix;
+        revNum = 1;
+        sha256 = "8ca9ea487c150f9fabc61931004f59ef8ae6563993059c31ec9c8b91d701853d";
+      };
+      default = "r1";
     };
   };
 }

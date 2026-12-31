@@ -1838,4 +1838,15 @@
       default = "r0";
     };
   };
+  "2.0.4" = {
+    sha256 = "c6aa46fedff42608916f0edc2da1743ab522cbc59fcc53054eb76f8235561299";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-2.0.4-r0-cff381aa51e9de544158d5a9242cd14c38e51fd301d0a257bca87ac5f6fa78ba.nix;
+        revNum = 0;
+        sha256 = "cff381aa51e9de544158d5a9242cd14c38e51fd301d0a257bca87ac5f6fa78ba";
+      };
+      default = "r0";
+    };
+  };
 }

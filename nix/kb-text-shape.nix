@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.3.0.1" = {
+    sha256 = "72422a2eebbe911490bcdb601537254ffce7a7055454b08d06e3c93c51fc8555";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/kb-text-shape-0.3.0.1-r0-8ccd6721de9d97c34d07c19c87aa7bb49b74e95e172210be631855020cd173e0.nix;
+        revNum = 0;
+        sha256 = "8ccd6721de9d97c34d07c19c87aa7bb49b74e95e172210be631855020cd173e0";
+      };
+      default = "r0";
+    };
+  };
 }

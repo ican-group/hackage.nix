@@ -2199,6 +2199,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "appendful-persistent" = import ./nix/appendful-persistent.nix;
   "appendmap" = import ./nix/appendmap.nix;
   "apple" = import ./nix/apple.nix;
+  "appliance-cost" = import ./nix/appliance-cost.nix;
   "applicable" = import ./nix/applicable.nix;
   "applicative-extras" = import ./nix/applicative-extras.nix;
   "applicative-fail" = import ./nix/applicative-fail.nix;
@@ -3439,6 +3440,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "camfort" = import ./nix/camfort.nix;
   "camh" = import ./nix/camh.nix;
   "caml-parser" = import ./nix/caml-parser.nix;
+  "camp-battery" = import ./nix/camp-battery.nix;
   "campfire" = import ./nix/campfire.nix;
   "can-i-haz" = import ./nix/can-i-haz.nix;
   "canadian-income-tax" = import ./nix/canadian-income-tax.nix;
@@ -6685,6 +6687,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "gamgee" = import ./nix/gamgee.nix;
   "gamma" = import ./nix/gamma.nix;
   "gang-of-threads" = import ./nix/gang-of-threads.nix;
+  "garden-volume" = import ./nix/garden-volume.nix;
   "garepinoh" = import ./nix/garepinoh.nix;
   "garfield" = import ./nix/garfield.nix;
   "gargamelle-core" = import ./nix/gargamelle-core.nix;
@@ -11300,6 +11303,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "lsql-csv" = import ./nix/lsql-csv.nix;
   "lss" = import ./nix/lss.nix;
   "lsystem" = import ./nix/lsystem.nix;
+  "lt-namedays" = import ./nix/lt-namedays.nix;
   "ltext" = import ./nix/ltext.nix;
   "lti13" = import ./nix/lti13.nix;
   "ltiv1p1" = import ./nix/ltiv1p1.nix;
@@ -15572,6 +15576,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "secure-sockets" = import ./nix/secure-sockets.nix;
   "secureUDP" = import ./nix/secure_U_D_P.nix;
   "securemem" = import ./nix/securemem.nix;
+  "security-txt" = import ./nix/security-txt.nix;
   "sednaDBXML" = import ./nix/sedna_D_B_X_M_L.nix;
   "seihou-cli" = import ./nix/seihou-cli.nix;
   "seihou-core" = import ./nix/seihou-core.nix;
@@ -19412,6 +19417,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "workflow-pure" = import ./nix/workflow-pure.nix;
   "workflow-types" = import ./nix/workflow-types.nix;
   "workflow-windows" = import ./nix/workflow-windows.nix;
+  "workshop-units" = import ./nix/workshop-units.nix;
   "world-peace" = import ./nix/world-peace.nix;
   "worldturtle" = import ./nix/worldturtle.nix;
   "wp-archivebot" = import ./nix/wp-archivebot.nix;

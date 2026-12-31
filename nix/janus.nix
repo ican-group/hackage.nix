@@ -21,4 +21,15 @@
       default = "r0";
     };
   };
+  "2026.12.30" = {
+    sha256 = "c7cc6595d826960c808ab28c7abd22921350b98693832cea37ad5feaca3c47b8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/janus-2026.12.30-r0-9778b954cc06f4bf3a575976d5fed00b2a7db47609ef60f6d6dbaa54694b1f1a.nix;
+        revNum = 0;
+        sha256 = "9778b954cc06f4bf3a575976d5fed00b2a7db47609ef60f6d6dbaa54694b1f1a";
+      };
+      default = "r0";
+    };
+  };
 }

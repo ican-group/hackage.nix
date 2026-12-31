@@ -18,7 +18,22 @@
         revNum = 0;
         sha256 = "8345d5fda00c8f24089cff5b03aba4d7b09eee2c390f08a170f55b2a999522f2";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/sec-edgar-demo-0.1.1.0-r1-0d7a1ded1d542251b96485c3e2eecbf5aa9ed017235e88d2a36f45113d194f97.nix;
+        revNum = 1;
+        sha256 = "0d7a1ded1d542251b96485c3e2eecbf5aa9ed017235e88d2a36f45113d194f97";
+      };
+      r2 = {
+        nix = import ../hackage/sec-edgar-demo-0.1.1.0-r2-c78d902f0a04a13ac6786cd4f05c3fb480ae0b6ccbd3c131bb5151cc7763c0f6.nix;
+        revNum = 2;
+        sha256 = "c78d902f0a04a13ac6786cd4f05c3fb480ae0b6ccbd3c131bb5151cc7763c0f6";
+      };
+      r3 = {
+        nix = import ../hackage/sec-edgar-demo-0.1.1.0-r3-a6c785d0673ad280f8c50722eb9b538c62fa07e127bfa07aa5194a0a94899c3b.nix;
+        revNum = 3;
+        sha256 = "a6c785d0673ad280f8c50722eb9b538c62fa07e127bfa07aa5194a0a94899c3b";
+      };
+      default = "r3";
     };
   };
 }

@@ -65,4 +65,15 @@
       default = "r0";
     };
   };
+  "0.7.0.0" = {
+    sha256 = "4bd6eb8dafcdddd67668492b622176eef269f9c58db309c8e2de2ee3ee2676d8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/effectful-river-0.7.0.0-r0-464cef7eba8828520bcc0b5b6dc0a3b1ac950a7d81fc09b2b5b59a7a5269708c.nix;
+        revNum = 0;
+        sha256 = "464cef7eba8828520bcc0b5b6dc0a3b1ac950a7d81fc09b2b5b59a7a5269708c";
+      };
+      default = "r0";
+    };
+  };
 }

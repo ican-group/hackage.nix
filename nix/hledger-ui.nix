@@ -1421,4 +1421,15 @@
       default = "r0";
     };
   };
+  "2.0.4" = {
+    sha256 = "e498997198d37b81e8bfc4a5956a418a1b3ef2252ffaa4857e8157e057a43943";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hledger-ui-2.0.4-r0-9eeb0b4db0922b24ef9a6d0ce60714bfdd0c874eaac5db4b5ddb1e81f022b014.nix;
+        revNum = 0;
+        sha256 = "9eeb0b4db0922b24ef9a6d0ce60714bfdd0c874eaac5db4b5ddb1e81f022b014";
+      };
+      default = "r0";
+    };
+  };
 }

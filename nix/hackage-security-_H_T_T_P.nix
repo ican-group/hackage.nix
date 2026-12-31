@@ -138,7 +138,12 @@
         revNum = 1;
         sha256 = "bc55f5ae2474704cba5431a989f25124db1636957c316d94455eb9df2a1c342b";
       };
-      default = "r1";
+      r2 = {
+        nix = import ../hackage/hackage-security-HTTP-0.1.1.3-r2-c66362763aa69fecf1f4959a325ba0c67377f7584d56308ee049f1b3345fdec4.nix;
+        revNum = 2;
+        sha256 = "c66362763aa69fecf1f4959a325ba0c67377f7584d56308ee049f1b3345fdec4";
+      };
+      default = "r2";
     };
   };
 }

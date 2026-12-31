@@ -213,4 +213,15 @@
       default = "r0";
     };
   };
+  "0.8.1.2" = {
+    sha256 = "892b1d72fe3681d0fee30af6cc39e67a1ca31356c8e4b474efce20dfee3456cf";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/exchangealgebra-0.8.1.2-r0-8c4b42f49e893e08463f135b42f6e406f1978a75684856490dc34df7cfe2a3f7.nix;
+        revNum = 0;
+        sha256 = "8c4b42f49e893e08463f135b42f6e406f1978a75684856490dc34df7cfe2a3f7";
+      };
+      default = "r0";
+    };
+  };
 }

@@ -151,4 +151,15 @@
       default = "r1";
     };
   };
+  "0.12.4" = {
+    sha256 = "16cc8c21ab0241cae75cfc51359c55a0faf9d1713876e5e29fbe3699a4618fb1";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/tasty-expected-failure-0.12.4-r0-458066435636f202c1a1b7d9d69a3a6441058452f23c62541a31ec2e716fb068.nix;
+        revNum = 0;
+        sha256 = "458066435636f202c1a1b7d9d69a3a6441058452f23c62541a31ec2e716fb068";
+      };
+      default = "r0";
+    };
+  };
 }

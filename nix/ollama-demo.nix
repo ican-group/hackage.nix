@@ -29,7 +29,12 @@
         revNum = 0;
         sha256 = "b9d63add2d4351d56a67873752770157b747a6ff471bf64bc8ce0ac94fe1a86e";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/ollama-demo-0.1.1.1-r1-cac4d1e148956decbe8fc214e2db7437e32243422839cea2309cb32baf931e88.nix;
+        revNum = 1;
+        sha256 = "cac4d1e148956decbe8fc214e2db7437e32243422839cea2309cb32baf931e88";
+      };
+      default = "r1";
     };
   };
 }

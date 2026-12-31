@@ -18,6 +18,33 @@
         revNum = 0;
         sha256 = "765d6455b3b61a9e9d8a1f1218def80db7f4f63099b4b39e7cc72ecd11b9eaa8";
       };
+      r1 = {
+        nix = import ../hackage/sec-edgar-api-0.1.1.0-r1-b909ed552dc595587466a281aebc3ef99bc812c10edb700d5439e71c792f4116.nix;
+        revNum = 1;
+        sha256 = "b909ed552dc595587466a281aebc3ef99bc812c10edb700d5439e71c792f4116";
+      };
+      default = "r1";
+    };
+  };
+  "0.1.2.0" = {
+    sha256 = "477e5a0e93578f75c250f750c87a59882895a37121f853e08b2039d99e104d24";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sec-edgar-api-0.1.2.0-r0-45d693d5ef0a608aae698c133d34fd8622638be558113c63c1f9ca44c9f84e46.nix;
+        revNum = 0;
+        sha256 = "45d693d5ef0a608aae698c133d34fd8622638be558113c63c1f9ca44c9f84e46";
+      };
+      default = "r0";
+    };
+  };
+  "0.1.3.0" = {
+    sha256 = "9172111b064d5c3c762634e81c3ddc06e2256e19f08bc7ac5cfc6b5515eb9a82";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sec-edgar-api-0.1.3.0-r0-f65f88349bc7a2f006f07ff681bc24d4bab33d33086d3d25cf5d5ae58db6953e.nix;
+        revNum = 0;
+        sha256 = "f65f88349bc7a2f006f07ff681bc24d4bab33d33086d3d25cf5d5ae58db6953e";
+      };
       default = "r0";
     };
   };

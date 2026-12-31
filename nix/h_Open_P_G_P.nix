@@ -1923,6 +1923,61 @@
       default = "r0";
     };
   };
+  "3.7.30" = {
+    sha256 = "6e07e0df65271383a62f13a418ab56fd84b2ece26b7867359f4afa10f6bef5cc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.30-r0-7e99b16bba0500b472e1ce5766e8b70b72d603601b159e645b7aca50b49aa681.nix;
+        revNum = 0;
+        sha256 = "7e99b16bba0500b472e1ce5766e8b70b72d603601b159e645b7aca50b49aa681";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.31" = {
+    sha256 = "0b64a07c4a00b48abe7606f3c4479dfa12334b4263a0a51aef98f6ab009eecb5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.31-r0-b163e2a1e9afb4da9dda9f47a630d2967eae4c6c744bdc82bbbead8cf5eb269b.nix;
+        revNum = 0;
+        sha256 = "b163e2a1e9afb4da9dda9f47a630d2967eae4c6c744bdc82bbbead8cf5eb269b";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.32" = {
+    sha256 = "f25457d757c8f8c7dd1f0042b5069b77ef2e465875dc968a11e0f6e743bd9ff8";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.32-r0-cee8b17a8e0a5e06e5230660b56d505b755262496559620cd4fc622ee32bcbdc.nix;
+        revNum = 0;
+        sha256 = "cee8b17a8e0a5e06e5230660b56d505b755262496559620cd4fc622ee32bcbdc";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.33" = {
+    sha256 = "8d048ca42c9ac5b4559c5bf9c11ae909aa721e839380dcb7210051908a7a3561";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.33-r0-8f61cdbbb19d558c4f8869754d9e35db9937ee1bfc330cadbcc1e14576a6a0c1.nix;
+        revNum = 0;
+        sha256 = "8f61cdbbb19d558c4f8869754d9e35db9937ee1bfc330cadbcc1e14576a6a0c1";
+      };
+      default = "r0";
+    };
+  };
+  "3.7.34" = {
+    sha256 = "4ab23f42c5ee268172caf3c66ed6d33e36e7ebc6fcbda1996316253de14c5edf";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.34-r0-44528f076c684c5ece21b86b963ebf21dd5255fff93d4c451702b690d6efde7c.nix;
+        revNum = 0;
+        sha256 = "44528f076c684c5ece21b86b963ebf21dd5255fff93d4c451702b690d6efde7c";
+      };
+      default = "r0";
+    };
+  };
   "3.7.4" = {
     sha256 = "20e365f13b3f020af86296543e4b27dfa3cd13b2a030d691bd6323151e47e135";
     revisions = {

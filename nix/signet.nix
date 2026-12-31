@@ -65,4 +65,48 @@
       default = "r0";
     };
   };
+  "1.0.0.1" = {
+    sha256 = "afa03f9891cd916056844a7b663f16f8311fbe3b3a1c96102fa1abadc9b61443";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/signet-1.0.0.1-r0-2f0e4489f2a8d567f90dfdc8b0852217d9b26ab99a2b946301b9b8cab254367a.nix;
+        revNum = 0;
+        sha256 = "2f0e4489f2a8d567f90dfdc8b0852217d9b26ab99a2b946301b9b8cab254367a";
+      };
+      default = "r0";
+    };
+  };
+  "1.0.0.2" = {
+    sha256 = "703a3e7ab92d062dc7ca4d4d7dd329c2ec9ce748cd40d82befd0e6a55058a0dc";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/signet-1.0.0.2-r0-37d20e6d4fd90f4b0bfc42776c1648bfce8eb17a541ac4aeab1902bcec9b151d.nix;
+        revNum = 0;
+        sha256 = "37d20e6d4fd90f4b0bfc42776c1648bfce8eb17a541ac4aeab1902bcec9b151d";
+      };
+      default = "r0";
+    };
+  };
+  "1.0.1.0" = {
+    sha256 = "df066dca624543a70c1f8c6c335c77c937af82dd0a1432ca699bfdaa26c8d16c";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/signet-1.0.1.0-r0-26069f04094b0bd5940ac5fa20bcf67fd8778aa91e04953b78be87d258f4c45c.nix;
+        revNum = 0;
+        sha256 = "26069f04094b0bd5940ac5fa20bcf67fd8778aa91e04953b78be87d258f4c45c";
+      };
+      default = "r0";
+    };
+  };
+  "1.1.0.0" = {
+    sha256 = "ff37b2b4b90f5a94df9328a3ffe721ce43560ba4d65cbfd49b7c7275dc6d43c4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/signet-1.1.0.0-r0-6a28773a27ce765d40cd8ee3695a080ce6fd43e21c83bdefcebbcbfcacf110c9.nix;
+        revNum = 0;
+        sha256 = "6a28773a27ce765d40cd8ee3695a080ce6fd43e21c83bdefcebbcbfcacf110c9";
+      };
+      default = "r0";
+    };
+  };
 }

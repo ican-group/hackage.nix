@@ -407,7 +407,12 @@
         revNum = 0;
         sha256 = "5a189c0bbce669d957043a83dcae91d7e142aebb83335061d1643a9265aab4e8";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/IPv6Addr-3.0.0.1-r1-5c8d9e63698a8e2ac6c7dd901a45f9af9c47e665f6eca414dc9ba9827987ab1a.nix;
+        revNum = 1;
+        sha256 = "5c8d9e63698a8e2ac6c7dd901a45f9af9c47e665f6eca414dc9ba9827987ab1a";
+      };
+      default = "r1";
     };
   };
 }
