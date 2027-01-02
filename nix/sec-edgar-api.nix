@@ -48,4 +48,15 @@
       default = "r0";
     };
   };
+  "0.1.3.1" = {
+    sha256 = "d6a1bf163d3430dd5fe39fbec6607d1d80c35ef74b18656a2bd2be2be541e581";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/sec-edgar-api-0.1.3.1-r0-385692664dddb99d732fa39ebd38e8cb4c55b677f68614195b955f47a0d73cb0.nix;
+        revNum = 0;
+        sha256 = "385692664dddb99d732fa39ebd38e8cb4c55b677f68614195b955f47a0d73cb0";
+      };
+      default = "r0";
+    };
+  };
 }

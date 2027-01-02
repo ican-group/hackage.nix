@@ -158,4 +158,15 @@
       default = "r1";
     };
   };
+  "0.9.0.0" = {
+    sha256 = "7ee280f7c7ab7107ce294c2a51b8c7b021566a5939af24c295ab3bbf1dc05f53";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/oidc-client-0.9.0.0-r0-b2613316092b0221ff2b06c07d8d933fbdc00dd3d25a55156df09a6e906bdf89.nix;
+        revNum = 0;
+        sha256 = "b2613316092b0221ff2b06c07d8d933fbdc00dd3d25a55156df09a6e906bdf89";
+      };
+      default = "r0";
+    };
+  };
 }

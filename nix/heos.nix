@@ -54,4 +54,15 @@
       default = "r0";
     };
   };
+  "0.6.0.0" = {
+    sha256 = "47978114092aac6ce6aafdc740aadb78e874a671943b09211d143043c492c6c9";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/heos-0.6.0.0-r0-fc6438dfc8a7e3102547f2b453e6409d0aad597dd075f83d8c4bc566a3f0c10f.nix;
+        revNum = 0;
+        sha256 = "fc6438dfc8a7e3102547f2b453e6409d0aad597dd075f83d8c4bc566a3f0c10f";
+      };
+      default = "r0";
+    };
+  };
 }

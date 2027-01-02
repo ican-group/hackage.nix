@@ -101,4 +101,15 @@
       default = "r0";
     };
   };
+  "0.1.1" = {
+    sha256 = "263484d4df1ff911cfdb0302c4be7a94e9ba89922f0538540a66e5c0c3c6b554";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/warp-quic-0.1.1-r0-779c13619ce5246bb941928ce898d0879e4d4a61e26aee41af846565fcbebcdb.nix;
+        revNum = 0;
+        sha256 = "779c13619ce5246bb941928ce898d0879e4d4a61e26aee41af846565fcbebcdb";
+      };
+      default = "r0";
+    };
+  };
 }

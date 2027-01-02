@@ -321,6 +321,17 @@
       default = "r0";
     };
   };
+  "2.16.0.0" = {
+    sha256 = "ea0903ecee025aa202f7a1067f077bf4dc0bc5d6afff3dfea2980c429d5f8baa";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hls-plugin-api-2.16.0.0-r0-21c753ec2ab2378a050cfa24ac76a6e88ba53fa8f195a81477b9ba64b2dfb03b.nix;
+        revNum = 0;
+        sha256 = "21c753ec2ab2378a050cfa24ac76a6e88ba53fa8f195a81477b9ba64b2dfb03b";
+      };
+      default = "r0";
+    };
+  };
   "2.2.0.0" = {
     sha256 = "810e0356c6a7b8ce4f538033bf882389f0d15d94569d5a4fe722ed6d42782549";
     revisions = {

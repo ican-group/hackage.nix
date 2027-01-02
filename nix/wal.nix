@@ -26,4 +26,15 @@
       default = "r0";
     };
   };
+  "0.1.1.0" = {
+    sha256 = "a4e83f3401c8f5ff9b7f0800d63bb60d382bb16e19455b3e46ec970d8aaca417";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wal-0.1.1.0-r0-20d024d95b12a2f7d404bdd54ce7981a37840da8277a6b22e95a11f550b377cf.nix;
+        revNum = 0;
+        sha256 = "20d024d95b12a2f7d404bdd54ce7981a37840da8277a6b22e95a11f550b377cf";
+      };
+      default = "r0";
+    };
+  };
 }

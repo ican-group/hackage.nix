@@ -7,7 +7,12 @@
         revNum = 0;
         sha256 = "45df24a5cc855c431590e9c1f6e9cde361c89e6bece1e6afd135759087dbabdf";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/vulkan-init-glfw-0.1.0.0-r1-dcc5bbbd6e3af727284283a557dc757aa92dba8a0e91a898506fa15132407ea8.nix;
+        revNum = 1;
+        sha256 = "dcc5bbbd6e3af727284283a557dc757aa92dba8a0e91a898506fa15132407ea8";
+      };
+      default = "r1";
     };
   };
 }

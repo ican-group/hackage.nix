@@ -142,6 +142,17 @@
       default = "r0";
     };
   };
+  "0.10.12.0" = {
+    sha256 = "24987044713e8ccd14f85f923d6e2b27ed5ac10a8e906347c56fef7967483e75";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/swish-0.10.12.0-r0-c354d6150cb3cd5c283dedd3091bc72054d9c97b55c4106f22e2d1fcfb19f0c3.nix;
+        revNum = 0;
+        sha256 = "c354d6150cb3cd5c283dedd3091bc72054d9c97b55c4106f22e2d1fcfb19f0c3";
+      };
+      default = "r0";
+    };
+  };
   "0.10.2.0" = {
     sha256 = "a82a48b1ddae2956be32ea2f04983e6c6608f7f4f4264a24b6f4539fa6c15a98";
     revisions = {

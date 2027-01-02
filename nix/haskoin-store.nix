@@ -3909,4 +3909,15 @@
       default = "r0";
     };
   };
+  "4.0.0" = {
+    sha256 = "c7fabf81f6d28ca565396713b3dc7113ae049283d04d78c4c7346c55000634ce";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskoin-store-4.0.0-r0-c679cdcd142e912b8607b6fe5630f9ca8a6f0a5bfcd3aa9d406da2d5f3f38493.nix;
+        revNum = 0;
+        sha256 = "c679cdcd142e912b8607b6fe5630f9ca8a6f0a5bfcd3aa9d406da2d5f3f38493";
+      };
+      default = "r0";
+    };
+  };
 }

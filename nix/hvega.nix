@@ -142,6 +142,17 @@
       default = "r0";
     };
   };
+  "0.12.0.8" = {
+    sha256 = "99b3818346193a3ff3bb4de967455c3790cdbf7b6fbe5e9a271c0d08b44de1b5";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hvega-0.12.0.8-r0-3ac23489c88b41d15e5ac7e287d6138901b1fd0b48807b5abcbeb6c701b67357.nix;
+        revNum = 0;
+        sha256 = "3ac23489c88b41d15e5ac7e287d6138901b1fd0b48807b5abcbeb6c701b67357";
+      };
+      default = "r0";
+    };
+  };
   "0.2.0.0" = {
     sha256 = "3349bf9ec03c584bad7c873d1d0932fc8adacdac6c7e9d3d27e3673545d5d61f";
     revisions = {

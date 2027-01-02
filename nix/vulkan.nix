@@ -774,6 +774,17 @@
       default = "r1";
     };
   };
+  "3.28" = {
+    sha256 = "4e6308a6071022d834bed752d1457fc2a567b3299d008318f9dcb74c816f664e";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/vulkan-3.28-r0-66176a18c6f3b8b1a7b8fe05dd1c80874b1edd2d444f868852244016376c2694.nix;
+        revNum = 0;
+        sha256 = "66176a18c6f3b8b1a7b8fe05dd1c80874b1edd2d444f868852244016376c2694";
+      };
+      default = "r0";
+    };
+  };
   "3.3" = {
     sha256 = "33c0ff3485e8e269cfa4b9514ab64b5edc55c7f3c7a0deb7b3d376a25d82aca3";
     revisions = {

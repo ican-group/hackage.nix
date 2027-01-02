@@ -263,6 +263,17 @@
       default = "r0";
     };
   };
+  "2.0.1.19" = {
+    sha256 = "ec0de257050fa938153cfcb04b9a567a191802c1fff8f2267e0745501220db97";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/burrito-2.0.1.19-r0-39d864e72e71adc1d0594b8d90f299d89e1eea57b605dd86e3fac5c24e053ea2.nix;
+        revNum = 0;
+        sha256 = "39d864e72e71adc1d0594b8d90f299d89e1eea57b605dd86e3fac5c24e053ea2";
+      };
+      default = "r0";
+    };
+  };
   "2.0.1.2" = {
     sha256 = "cd798bf66e6d5c0e01a92768ae695ebb0e076611b4228051793f58c229ed8eab";
     revisions = {

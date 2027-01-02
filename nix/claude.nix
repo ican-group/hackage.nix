@@ -87,4 +87,15 @@
       default = "r0";
     };
   };
+  "1.5.1" = {
+    sha256 = "ef19db58bf458f99deb254144e2434d8483ef2cf11dd0dd0debf781cdf0bb9f4";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/claude-1.5.1-r0-a0843a2d048cd26fcca47546902aaa095f79068f0fa033e2f4919498e477030e.nix;
+        revNum = 0;
+        sha256 = "a0843a2d048cd26fcca47546902aaa095f79068f0fa033e2f4919498e477030e";
+      };
+      default = "r0";
+    };
+  };
 }

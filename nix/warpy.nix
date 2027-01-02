@@ -15,4 +15,15 @@
       default = "r1";
     };
   };
+  "0.2.0" = {
+    sha256 = "b386c66c9fdfc50b8afc1cb50a25a3220a00dc9da56b519f7fa6f78259252801";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/warpy-0.2.0-r0-3531cbdac3b0e53ddb90193e6ecc6d71e145113e2adc5a071b5f4c7a7b5bb062.nix;
+        revNum = 0;
+        sha256 = "3531cbdac3b0e53ddb90193e6ecc6d71e145113e2adc5a071b5f4c7a7b5bb062";
+      };
+      default = "r0";
+    };
+  };
 }

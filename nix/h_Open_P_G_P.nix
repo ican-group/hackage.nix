@@ -1978,6 +1978,17 @@
       default = "r0";
     };
   };
+  "3.7.35" = {
+    sha256 = "2bdfd697aac66a2965c89149b6c64b8631c615e1f1aac559b13fc6508afc4073";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/hOpenPGP-3.7.35-r0-3a336a0a11b8ca872242efc41c9d4abc6d3ccaac892bfab9b6c79e0790f7972f.nix;
+        revNum = 0;
+        sha256 = "3a336a0a11b8ca872242efc41c9d4abc6d3ccaac892bfab9b6c79e0790f7972f";
+      };
+      default = "r0";
+    };
+  };
   "3.7.4" = {
     sha256 = "20e365f13b3f020af86296543e4b27dfa3cd13b2a030d691bd6323151e47e135";
     revisions = {

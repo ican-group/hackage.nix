@@ -263,4 +263,15 @@
       default = "r0";
     };
   };
+  "0.5.0.8" = {
+    sha256 = "e4a6f03ee844b1a3194464bb8a7982015f36f3bebdb15cd898013fa619fbf3af";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/ihaskell-hvega-0.5.0.8-r0-208f7f7886fe3d904c318348a2d98aefb45512c9b6214265ad2f3ecec015ea51.nix;
+        revNum = 0;
+        sha256 = "208f7f7886fe3d904c318348a2d98aefb45512c9b6214265ad2f3ecec015ea51";
+      };
+      default = "r0";
+    };
+  };
 }

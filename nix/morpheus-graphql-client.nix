@@ -373,4 +373,15 @@
       default = "r0";
     };
   };
+  "0.28.6" = {
+    sha256 = "69ad3bc80316d59239e9ccd57f9b57f2993c923ce62902fc4840bee8d5cb0c8a";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/morpheus-graphql-client-0.28.6-r0-6949c292d7a71f50ee81c6fae76ee67bed0d2c863ef59f695c0b15e1c274879a.nix;
+        revNum = 0;
+        sha256 = "6949c292d7a71f50ee81c6fae76ee67bed0d2c863ef59f695c0b15e1c274879a";
+      };
+      default = "r0";
+    };
+  };
 }

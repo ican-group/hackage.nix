@@ -360,6 +360,17 @@
       default = "r1";
     };
   };
+  "2.16.0.0" = {
+    sha256 = "0dbd5b9ea93a4465016d7805272793f16ca26bb3e49e12d53bb1169a3aad5900";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/haskell-language-server-2.16.0.0-r0-db53da728a169b77c147112dfd0efdf3e207bc663668e22aa96231c0eb9c6850.nix;
+        revNum = 0;
+        sha256 = "db53da728a169b77c147112dfd0efdf3e207bc663668e22aa96231c0eb9c6850";
+      };
+      default = "r0";
+    };
+  };
   "2.2.0.0" = {
     sha256 = "beee1d709e3fa245a5ef0d8e5c237a4eccc787a6c460f89fbe75cadc4c942621";
     revisions = {

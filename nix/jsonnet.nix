@@ -76,4 +76,15 @@
       default = "r0";
     };
   };
+  "0.6.0.0" = {
+    sha256 = "dce56ba5ee5ef6c180dc0af542a4f137a0b952120ef66989864dadbef0084105";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/jsonnet-0.6.0.0-r0-79a109c41ec843e3b133b6d2b4330337af62c331747deb7cbeaa0c4dda89cd4b.nix;
+        revNum = 0;
+        sha256 = "79a109c41ec843e3b133b6d2b4330337af62c331747deb7cbeaa0c4dda89cd4b";
+      };
+      default = "r0";
+    };
+  };
 }

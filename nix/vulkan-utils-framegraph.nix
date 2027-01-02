@@ -7,7 +7,12 @@
         revNum = 0;
         sha256 = "0d7950bf06db89479de3791f3d6ec0f93bc75800fcc060d13100d0ca7eeca5ca";
       };
-      default = "r0";
+      r1 = {
+        nix = import ../hackage/vulkan-utils-framegraph-0.1.0.0-r1-ad934178ab232fcd6e6b80c39a987cad74cb1ae13d771175b901d01339f6c4e5.nix;
+        revNum = 1;
+        sha256 = "ad934178ab232fcd6e6b80c39a987cad74cb1ae13d771175b901d01339f6c4e5";
+      };
+      default = "r1";
     };
   };
 }

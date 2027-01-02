@@ -737,6 +737,17 @@
       default = "r0";
     };
   };
+  "0.25.4" = {
+    sha256 = "031c0dcd5be9a73d515c7bcecc03f67b4d8a9927fd637035cf5436f7d551025d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/aws-0.25.4-r0-01ab7a45dc071b5dd7eeede9d9e068838b829d189af83a9c5b4fa2ee7f99ac24.nix;
+        revNum = 0;
+        sha256 = "01ab7a45dc071b5dd7eeede9d9e068838b829d189af83a9c5b4fa2ee7f99ac24";
+      };
+      default = "r0";
+    };
+  };
   "0.3" = {
     sha256 = "a2259b66ae8feda2484ce220e41209f0edc4b777d1bacac20874e73943e16ab1";
     revisions = {

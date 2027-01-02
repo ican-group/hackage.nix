@@ -1373,6 +1373,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "abcnotation" = import ./nix/abcnotation.nix;
   "abeson" = import ./nix/abeson.nix;
   "abides" = import ./nix/abides.nix;
+  "abliteration" = import ./nix/abliteration.nix;
   "abnf" = import ./nix/abnf.nix;
   "abstract-deque" = import ./nix/abstract-deque.nix;
   "abstract-deque-tests" = import ./nix/abstract-deque-tests.nix;
@@ -3284,6 +3285,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "bytestringreadp" = import ./nix/bytestringreadp.nix;
   "bytetrie" = import ./nix/bytetrie.nix;
   "byteunits" = import ./nix/byteunits.nix;
+  "bytewise" = import ./nix/bytewise.nix;
   "bytezap" = import ./nix/bytezap.nix;
   "bz2" = import ./nix/bz2.nix;
   "bz3" = import ./nix/bz3.nix;
@@ -6059,6 +6061,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "fast-combinatorics" = import ./nix/fast-combinatorics.nix;
   "fast-digits" = import ./nix/fast-digits.nix;
   "fast-downward" = import ./nix/fast-downward.nix;
+  "fast-html" = import ./nix/fast-html.nix;
   "fast-logger" = import ./nix/fast-logger.nix;
   "fast-math" = import ./nix/fast-math.nix;
   "fast-mult" = import ./nix/fast-mult.nix;
@@ -8209,8 +8212,10 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "haskmon" = import ./nix/haskmon.nix;
   "haskoin" = import ./nix/haskoin.nix;
   "haskoin-bitcoind" = import ./nix/haskoin-bitcoind.nix;
+  "haskoin-client" = import ./nix/haskoin-client.nix;
   "haskoin-core" = import ./nix/haskoin-core.nix;
   "haskoin-crypto" = import ./nix/haskoin-crypto.nix;
+  "haskoin-indexer" = import ./nix/haskoin-indexer.nix;
   "haskoin-node" = import ./nix/haskoin-node.nix;
   "haskoin-protocol" = import ./nix/haskoin-protocol.nix;
   "haskoin-script" = import ./nix/haskoin-script.nix;
@@ -10536,6 +10541,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "kiroku-store-migrations" = import ./nix/kiroku-store-migrations.nix;
   "kit" = import ./nix/kit.nix;
   "kitchen-sink" = import ./nix/kitchen-sink.nix;
+  "kitty-graphics" = import ./nix/kitty-graphics.nix;
   "kleene" = import ./nix/kleene.nix;
   "kleene-list" = import ./nix/kleene-list.nix;
   "kleisli" = import ./nix/kleisli.nix;
@@ -15577,6 +15583,7 @@ with builtins; mapAttrs (_: mapAttrs (_: data: rec {
   "secureUDP" = import ./nix/secure_U_D_P.nix;
   "securemem" = import ./nix/securemem.nix;
   "security-txt" = import ./nix/security-txt.nix;
+  "sediment" = import ./nix/sediment.nix;
   "sednaDBXML" = import ./nix/sedna_D_B_X_M_L.nix;
   "seihou-cli" = import ./nix/seihou-cli.nix;
   "seihou-core" = import ./nix/seihou-core.nix;

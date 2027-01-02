@@ -197,4 +197,15 @@
       default = "r0";
     };
   };
+  "0.7.0" = {
+    sha256 = "2424ff4d8069e1471dbe6a476c2271b7c7d439f8c7bb6b2ddce7b713a5513d6d";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/claferIG-0.7.0-r0-1fbb5ea7e308125dc373a837fcfce7aa41609c0fe411a9e149ec95618375b7d0.nix;
+        revNum = 0;
+        sha256 = "1fbb5ea7e308125dc373a837fcfce7aa41609c0fe411a9e149ec95618375b7d0";
+      };
+      default = "r0";
+    };
+  };
 }

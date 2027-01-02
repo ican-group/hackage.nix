@@ -494,4 +494,15 @@
       default = "r0";
     };
   };
+  "2.0.2.8" = {
+    sha256 = "406da053b1d0d390411beb57978c6352720e04e004e6b16e3e6e7f49bcf445ca";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/wuss-2.0.2.8-r0-8cb0e650d845b8e42bfa853f7f77acb0016466e461d761c5dedea96408737687.nix;
+        revNum = 0;
+        sha256 = "8cb0e650d845b8e42bfa853f7f77acb0016466e461d761c5dedea96408737687";
+      };
+      default = "r0";
+    };
+  };
 }

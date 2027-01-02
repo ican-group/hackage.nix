@@ -1788,4 +1788,15 @@
       default = "r0";
     };
   };
+  "3.6.0.4" = {
+    sha256 = "246c0bc2b5cc829050cfaaff5cb782c387f11c423f60ff2a6488b3cbcbdfd609";
+    revisions = {
+      r0 = {
+        nix = import ../hackage/esqueleto-3.6.0.4-r0-aac574024693b1687ec4ae62e434c4f75ef30a171c38be63508d4dad7681bff1.nix;
+        revNum = 0;
+        sha256 = "aac574024693b1687ec4ae62e434c4f75ef30a171c38be63508d4dad7681bff1";
+      };
+      default = "r0";
+    };
+  };
 }
